@@ -1,0 +1,4 @@
+interface:
+  display_name: "天际线2轨道与换乘"
+  short_description: "铁路、地铁、电车轨道、站场、场段和综合换乘的规划核验。"
+  default_prompt: "使用 $cities2-transit 完成本次都市天际线2任务，先规划，再分块实施并核验。"

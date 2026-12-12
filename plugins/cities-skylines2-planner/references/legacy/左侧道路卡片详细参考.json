@@ -1,0 +1,324 @@
+{
+  "title": "左侧道路工具卡片",
+  "scope": "截图与安装版本代码学习；不等于全部按钮已实际切换",
+  "screenshot": "left-road-card.png",
+  "sources": [
+    "当前游戏截图",
+    "安装的Anarchy.mjs",
+    "本机Game.Tools.NetToolSystem",
+    "本机Game.UI.InGame.ToolUISystem"
+  ],
+  "controls": [
+    {
+      "name": "顶部 Anarchy 区",
+      "purpose": "显示 Mod 标题及齿轮、工具、地球形入口。图标具体提示尚未逐项核对。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "header"
+    },
+    {
+      "name": "数据包筛选",
+      "purpose": "选择道路资产的内容包范围；影响候选列表，不等于修改已建设道路。当前显示星号、方块、叶片及 RB 标识。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "filters",
+      "pending": "每个筛选项的实际名称、单选或多选及组合效果"
+    },
+    {
+      "name": "工具模式",
+      "purpose": "本机网络工具定义 Straight、SimpleCurve、ComplexCurve、Continuous、Grid、Replace，另有特定资源使用的 Point。当前可见六个按钮。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "modes",
+      "pending": "六个按钮各自的本地化提示及操作步骤"
+    },
+    {
+      "name": "高度",
+      "purpose": "调节当前道路绘制标高；截图当前为0米。当前资产、地下变体及模式会影响可用范围。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "elevation"
+    },
+    {
+      "name": "高度调整幅度",
+      "purpose": "控制升降标高的步长；截图为10.0。本机 Anarchy 滑块定义范围为0.01至25；该范围是步长范围，不能理解为允许的道路总高度。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "elevation",
+      "source": "Anarchy.mjs FloatSliderField + tool.setElevationStep"
+    },
+    {
+      "name": "并列模式",
+      "purpose": "并列生成道路并调节偏移。本机原版代码排除Grid和Replace，并要求网络支持该功能。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "parallel"
+    },
+    {
+      "name": "对齐／吸附",
+      "purpose": "普通绘制、替换、地下等状态使用不同吸附集合。当前七个图标尚未逐一对应提示。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "snapping"
+    },
+    {
+      "name": "地形图标",
+      "purpose": "用于地形相关显示，图案与等高线一致；本机工具代码存在全局等高线开关。实际悬停提示与点击结果待核对。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "terrain"
+    },
+    {
+      "name": "左侧：替换升级策略",
+      "purpose": "开启后，替换模式按当前选中的升级增删设施；关闭时尽可能保留已有升级。该按钮也可能按上下文隐藏。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "ReplaceLeftUpgrade"
+    },
+    {
+      "name": "左侧：自行车道",
+      "purpose": "自行车道附加选项",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "BikeLane",
+      "side": "Left",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "左侧：自行车通行限制",
+      "purpose": "自行车交通限制选项",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "BikeRestriction",
+      "side": "Left",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "左侧：宽人行道",
+      "purpose": "道路一侧的宽人行道升级",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "WideSidewalk",
+      "side": "Left",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "左侧：草带",
+      "purpose": "道路一侧的绿化带",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "GrassStrip",
+      "side": "Left",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "左侧：树木",
+      "purpose": "道路一侧树木升级",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "Trees",
+      "side": "Left",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "左侧：隔音屏障",
+      "purpose": "道路一侧隔音设施",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "SoundBarrier",
+      "side": "Left",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "左侧：堤岸",
+      "purpose": "道路一侧堤岸选项",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "Quay",
+      "side": "Left",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "左侧：挡土墙",
+      "purpose": "道路一侧挡土墙选项",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "RetainingWall",
+      "side": "Left",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "右侧：替换升级策略",
+      "purpose": "开启后，替换模式按当前选中的升级增删设施；关闭时尽可能保留已有升级。该按钮也可能按上下文隐藏。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "ReplaceRightUpgrade"
+    },
+    {
+      "name": "右侧：自行车道",
+      "purpose": "自行车道附加选项",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "BikeLane",
+      "side": "Right",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "右侧：自行车通行限制",
+      "purpose": "自行车交通限制选项",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "BikeRestriction",
+      "side": "Right",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "右侧：宽人行道",
+      "purpose": "道路一侧的宽人行道升级",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "WideSidewalk",
+      "side": "Right",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "右侧：草带",
+      "purpose": "道路一侧的绿化带",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "GrassStrip",
+      "side": "Right",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "右侧：树木",
+      "purpose": "道路一侧树木升级",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "Trees",
+      "side": "Right",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "右侧：隔音屏障",
+      "purpose": "道路一侧隔音设施",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "SoundBarrier",
+      "side": "Right",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "右侧：堤岸",
+      "purpose": "道路一侧堤岸选项",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "Quay",
+      "side": "Right",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "右侧：挡土墙",
+      "purpose": "道路一侧挡土墙选项",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "sides",
+      "key": "RetainingWall",
+      "side": "Right",
+      "availability": "由当前网络支持的升级掩码决定，所有选项不一定同时出现",
+      "orientation": "道路定义中的左右侧，不可直接等同于屏幕左右；实际方向需结合道路绘制方向核对"
+    },
+    {
+      "name": "常规：替换构成策略",
+      "purpose": "控制替换模式是否按选中的常规构成修改网络，或尽可能保留现有升级。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "general",
+      "key": "ReplaceComposition"
+    },
+    {
+      "name": "常规：地面",
+      "purpose": "强制地形跟随新放置网络，通常应能产生分区；可能改变道路周边地形。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "general",
+      "key": "Ground",
+      "availability": "上下文相关，当前截图只显示其中一部分"
+    },
+    {
+      "name": "常规：高架",
+      "purpose": "选择高架网络构造；桥面、支撑与净空需另行核验。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "general",
+      "key": "Elevated",
+      "availability": "上下文相关，当前截图只显示其中一部分"
+    },
+    {
+      "name": "常规：隧道",
+      "purpose": "选择隧道网络构造；入口、标高及地形适配仍需校验。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "general",
+      "key": "Tunnel",
+      "availability": "上下文相关，当前截图只显示其中一部分"
+    },
+    {
+      "name": "常规：恒定坡度",
+      "purpose": "使新放置网络从起点A到终点B使用恒定坡度，不表示道路水平。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "general",
+      "key": "ConstantSlope",
+      "availability": "上下文相关，当前截图只显示其中一部分"
+    },
+    {
+      "name": "常规：扩展标高范围",
+      "purpose": "本机Anarchy脚本说明可把范围扩展到-1000至1000；这是Mod选项说明，不表示启用状态或任意标高都可合法施工。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "general",
+      "key": "ExpandedElevationRange",
+      "availability": "上下文相关，当前截图只显示其中一部分"
+    },
+    {
+      "name": "常规：宽中央分隔带",
+      "purpose": "本机说明是把宽人行道升级应用到中央分隔带，以形成宽混凝土中央带。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "general",
+      "key": "WideMedian",
+      "availability": "上下文相关，当前截图只显示其中一部分"
+    },
+    {
+      "name": "常规：中央树木",
+      "purpose": "常规构成中的树木选项，与左右侧树木为不同组。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "general",
+      "key": "Trees",
+      "availability": "上下文相关，当前截图只显示其中一部分"
+    },
+    {
+      "name": "常规：中央草带",
+      "purpose": "常规构成中的草带选项；实际外观取决于当前道路支持情况。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "general",
+      "key": "GrassStrip",
+      "availability": "上下文相关，当前截图只显示其中一部分"
+    },
+    {
+      "name": "常规：照明",
+      "purpose": "道路照明构成选项；适用性与实际效果待验证。",
+      "evidence": "本机界面与代码核对；未逐项切换",
+      "group": "general",
+      "key": "Lighting",
+      "availability": "上下文相关，当前截图只显示其中一部分"
+    }
+  ],
+  "remaining": [
+    "所有图标逐项悬停确认中文提示",
+    "每个开关的实际状态与互斥关系",
+    "选择不同道路后的显示变化",
+    "操作前后截图与状态回读",
+    "左右侧相对于道路绘制方向的实测确认"
+  ]
+}

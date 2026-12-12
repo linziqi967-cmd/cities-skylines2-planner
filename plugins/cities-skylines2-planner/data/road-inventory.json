@@ -1,0 +1,429 @@
+[
+  {
+    "group": "原生",
+    "name": "直线、简单曲线、复杂曲线、连续曲线",
+    "use": "主线定轴、单弯、复合线形和连续布路。匝道先定入口与出口切向，再调中段控制点。",
+    "evidence": "官方道路工具说明及本机道路手册",
+    "source": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools"
+  },
+  {
+    "group": "原生",
+    "name": "平行模式 Parallel",
+    "use": "同步画等间距道路，适合分离式高速；落地后分别查两幅行车方向。",
+    "evidence": "官方道路工具说明及本机道路手册",
+    "source": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools"
+  },
+  {
+    "group": "原生",
+    "name": "网格模式 Grid",
+    "use": "一次铺设成组街坊，先固定骨干路和街坊进深。",
+    "evidence": "官方道路工具说明及本机道路手册",
+    "source": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools"
+  },
+  {
+    "group": "原生",
+    "name": "替换与升级",
+    "use": "改已有路段的断面，或给适用道路添加中央分隔、行道树、草带、照明及公共交通设施。",
+    "evidence": "官方道路工具说明及本机道路手册",
+    "source": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools"
+  },
+  {
+    "group": "原生",
+    "name": "高程、桥梁、隧道",
+    "use": "沿纵断面调整地面、高架和地下段，桥位另查桥墩、梁底和坡脚。",
+    "evidence": "官方道路工具说明及本机道路手册",
+    "source": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools"
+  },
+  {
+    "group": "原生",
+    "name": "预制交叉口、环岛",
+    "use": "选择互通资产或在平交节点放置环岛，检查各入口方向、占地及排队长度。",
+    "evidence": "官方道路工具说明及本机道路手册",
+    "source": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools"
+  },
+  {
+    "group": "原生",
+    "name": "道路服务与管制",
+    "use": "按节点设置红绿灯、停车标志、人行横道或转向限制，按路段检查可用升级。",
+    "evidence": "官方道路工具说明及本机道路手册",
+    "source": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools"
+  },
+  {
+    "group": "原生",
+    "name": "道路等级与对外联系",
+    "use": "用高速承接过境流，干路分配流量，支路服务沿街地块；在城市边界核对对外道路连接。",
+    "evidence": "官方道路工具说明及本机道路手册",
+    "source": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools"
+  },
+  {
+    "group": "原生",
+    "name": "公交、慢行和路侧空间",
+    "use": "组合公交专用道、电车轨道、步行通道与站点，复核换乘和过街动线。",
+    "evidence": "官方道路工具说明及本机道路手册",
+    "source": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools"
+  },
+  {
+    "group": "原生",
+    "name": "吸附与辅助线",
+    "use": "按意图选择既有几何、直线方向、单元长度、对象边缘、辅助线、分区网格或等高线。",
+    "evidence": "本机面板记录，ExistingGeometry 切换已回读",
+    "source": "references/practice-advanced.md"
+  },
+  {
+    "group": "原生",
+    "name": "交通量、流畅度、停车与路线视图",
+    "use": "用交通量和流畅度定位瓶颈，用停车使用情况查路侧需求，选中车辆、道路或建筑查看交通路线。",
+    "evidence": "官方功能说明",
+    "source": "https://www.paradoxinteractive.com/games/cities-skylines-ii/news/detailers-patch-2"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "RoadBuilder",
+    "use": "定制道路横断面、车道及排列，先确定断面再编辑路口。",
+    "evidence": "本次会话已载入程序集 0.8.0.0",
+    "source": "https://mods.paradoxplaza.com/mods/87190/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "StreetBuilder",
+    "use": "按建筑目录组织沿街建筑和转角资产，处理街道两侧界面。",
+    "evidence": "本次会话已载入程序集 1.0.3.0",
+    "source": "https://mods.paradoxplaza.com/mods/163841/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "InterchangeBuilder",
+    "use": "立交布置工具，读取可用单向路和车道宽度；具体模板与地形适配须在面板复核。",
+    "evidence": "本次会话已载入程序集 1.0.0.0",
+    "source": "https://mods.paradoxplaza.com/mods/167425/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "BridgeBuilder",
+    "use": "组合桥梁构件，日志另有轨道几何接缝修复路径。",
+    "evidence": "本次会话已载入程序集 26.11.18.0",
+    "source": "台式机游戏 Logs/BridgeBuilder.log"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "BridgeEngineer",
+    "use": "处理桥跨、支承、桥墩及桥梁外观，检查既有桥段保留设置。",
+    "evidence": "本次会话已载入程序集 2.0.9.0",
+    "source": "https://mods.paradoxplaza.com/mods/164700/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "Traffic",
+    "use": "编辑路口的逐车道连接和优先权。Road Builder 改动对应道路后应复查连接和优先权。",
+    "evidence": "本次会话已载入程序集 0.2.13.0",
+    "source": "https://mods.paradoxplaza.com/mods/80095/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "MoveIt",
+    "use": "筛选节点或对象后移动、旋转、调高，适合局部顺线。",
+    "evidence": "本次会话已载入程序集 0.5.16.0",
+    "source": "https://mods.paradoxplaza.com/mods/74324/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "Anarchy",
+    "use": "按需放宽放置限制，处理相邻构件冲突；放置后单独查净空和通路。",
+    "evidence": "本次会话已载入程序集 1.8.0.0",
+    "source": "https://mods.paradoxplaza.com/mods/74604/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "BetterBulldozer",
+    "use": "限定目标类别或选取子对象，精拆路边部件。",
+    "evidence": "本次会话已载入程序集 1.3.19.0",
+    "source": "https://mods.paradoxplaza.com/mods/75250/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "FindIt",
+    "use": "按名称和类别查道路、桥梁及路边资产。",
+    "evidence": "本次会话已载入程序集 2.0.0.0",
+    "source": "https://mods.paradoxplaza.com/mods/77240/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "LineTool",
+    "use": "沿线、曲线或规则间距排列树木与道具。",
+    "evidence": "本次会话已载入程序集 1.2.3.0",
+    "source": "https://mods.paradoxplaza.com/mods/75816/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "MapOverlay",
+    "use": "叠加底图辅助对齐走廊、桥位和街区边界。",
+    "evidence": "本次会话已载入程序集 1.0.0.0",
+    "source": "https://mods.paradoxplaza.com/mods/166606/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "Placemaker",
+    "use": "组织公园与停车场用地，处理路侧剩余地块。",
+    "evidence": "本次会话已载入程序集 1.5.0.0",
+    "source": "https://mods.paradoxplaza.com/mods/163638/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "Unsquare",
+    "use": "调整建筑轮廓与街道的贴合，用于斜交街角。",
+    "evidence": "本次会话已载入程序集 1.1.0.0",
+    "source": "https://mods.paradoxplaza.com/mods/165185/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "TollPlaza",
+    "use": "收费广场相关设施，收费行为及车辆选择仍需实测。",
+    "evidence": "本次会话已载入程序集 0.1.0.0",
+    "source": "https://mods.paradoxplaza.com/mods/164944/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "GTZRoadAccess",
+    "use": "调整特定建筑资产的道路接入标志，本机日志有高铁站实例。",
+    "evidence": "本次会话已载入程序集 1.0.0.0",
+    "source": "https://mods.paradoxplaza.com/mods/146876/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "OneWayInvisiblePedestrianPath",
+    "use": "单向隐形步行路径，用于从街道补行人接驳。",
+    "evidence": "本次会话已载入程序集 1.0.0.0",
+    "source": "https://mods.paradoxplaza.com/mods/145688/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "MultiStoreyParkingAssetPack",
+    "use": "立体停车建筑资产，规划车辆出入口和步行出口。",
+    "evidence": "本次会话已载入程序集 1.0.0.0",
+    "source": "https://mods.paradoxplaza.com/mods/114138/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "extrabridges_AssetPack",
+    "use": "增加桥梁资产选择，具体可用跨径按预制件查询。",
+    "evidence": "本次会话已载入程序集 1.0.0.0",
+    "source": "https://mods.paradoxplaza.com/mods/115063/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "BetterTransitView",
+    "use": "辅助查看公共交通网络，配合路侧站点、公交走廊检查。",
+    "evidence": "本次会话已载入程序集 1.5.2.0",
+    "source": "https://mods.paradoxplaza.com/mods/139595/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "FreeRangeCamera",
+    "use": "扩大镜头自由度，检查互通俯视与桥下视角。",
+    "evidence": "本次会话已载入程序集 1.0.0.3",
+    "source": "https://mods.paradoxplaza.com/mods/75749/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "FirstPersonCameraContinued",
+    "use": "从近地或车辆视角检查驾驶视线和匝道转折。",
+    "evidence": "本次会话已载入程序集 1.7.0.0",
+    "source": "https://mods.paradoxplaza.com/mods/79237/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "CityWeaverMCP",
+    "use": "独立的只读城市查询桥，可辅助规划数据采集。",
+    "evidence": "本次会话已载入程序集 1.37.5.0",
+    "source": "https://mods.paradoxplaza.com/mods/159998/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "FiveTwentyNineTiles",
+    "use": "地块范围管理，规划长距离走廊时先核对可建用地。",
+    "evidence": "本次会话已载入程序集 1.3.2.0",
+    "source": "https://mods.paradoxplaza.com/mods/74328/Windows"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "CrosswalkWidth",
+    "use": "调整人行横道宽度，既往日志记录了过街车道预制件处理。",
+    "evidence": "仅找到既往运行日志，本次程序集未检出",
+    "source": "台式机游戏 Logs/CrosswalkWidth.log"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "ParkingLotTool",
+    "use": "停车场布置，入口回堵和步行接入需要现场检查。",
+    "evidence": "仅找到既往运行日志，本次程序集未检出",
+    "source": "台式机游戏 Logs/ParkingLotTool.Mod.log"
+  },
+  {
+    "group": "Mod 或资产",
+    "name": "StairBuilder",
+    "use": "布置台阶，适用于步行高差衔接，连通性须独立检查。",
+    "evidence": "仅找到既往运行日志，本次程序集未检出",
+    "source": "台式机游戏 Logs/StairBuilder.log"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_terrain",
+    "use": "测地形高程，确定纵断面和桥头坡脚。",
+    "evidence": "已实测",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_external_connections",
+    "use": "检查边界连接类型与方向。",
+    "evidence": "部分实测",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_road_design_brief",
+    "use": "建立道路设计任务书。",
+    "evidence": "已实测",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_visual_casebook",
+    "use": "按街道、互通等主题找设计案例。",
+    "evidence": "可检索",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_fiveway_site_plan",
+    "use": "五口地形方案俯视和斜视图。",
+    "evidence": "地形概念图",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_fiveway_geometry_check",
+    "use": "五口方案曲率、纵坡、分合流及交越审查。",
+    "evidence": "几何审查",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_asset_index",
+    "use": "按名称筛道路与桥梁资产。",
+    "evidence": "已实测",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_prefab_info",
+    "use": "回读选定资产信息。",
+    "evidence": "已实测",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_left_road_card_guide",
+    "use": "查看道路左侧工具卡说明。",
+    "evidence": "未验证",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_live_tool_options",
+    "use": "查看当前面板实际可见选项。",
+    "evidence": "部分实测",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_mod_control_index",
+    "use": "查询重点 Mod 控件、快捷键与设置声明。",
+    "evidence": "已实测",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_build_road",
+    "use": "建道路段。",
+    "evidence": "未验证",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_replace_road",
+    "use": "替换既有路段。",
+    "evidence": "未验证",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_connect_road",
+    "use": "接合路网。",
+    "evidence": "未验证",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_upgrade_road",
+    "use": "设置道路升级。",
+    "evidence": "未验证",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_set_junction_control",
+    "use": "设置节点管制。",
+    "evidence": "未验证",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_road_graph",
+    "use": "回读路网节点和边以核验方向。",
+    "evidence": "已实测",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_traffic",
+    "use": "读取交通状态。",
+    "evidence": "未验证",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_vehicles",
+    "use": "查询车辆以辅助实际运行观察。",
+    "evidence": "未验证",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_compare_access_routes",
+    "use": "比较路径可达性。",
+    "evidence": "离线路径量测",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_site_service_check",
+    "use": "检查地块服务及配套提示。",
+    "evidence": "实机读回",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_review_road_design",
+    "use": "审查道路设计方案。",
+    "evidence": "已实测",
+    "source": "data/capabilities.json"
+  },
+  {
+    "group": "MCP",
+    "name": "cs2_ui_action",
+    "use": "按当前快照操作可见按钮。",
+    "evidence": "未验证",
+    "source": "data/capabilities.json"
+  }
+]

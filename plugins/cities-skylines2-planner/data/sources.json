@@ -1,0 +1,1437 @@
+[
+  {
+    "id": "nacto-streets",
+    "title": "NACTO Urban Street Design Guide",
+    "url": "https://nacto.org/publication/urban-street-design-guide/",
+    "kind": "reference",
+    "access": "正文与目录已读取",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "nacto-speed",
+    "title": "NACTO Design Speed",
+    "url": "https://nacto.org/publication/urban-street-design-guide/design-controls/design-speed/",
+    "kind": "reference",
+    "access": "正文已读取",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "nacto-corner",
+    "title": "NACTO Corner Radii",
+    "url": "https://nacto.org/publication/urban-street-design-guide/intersection-design-elements/corner-radii/",
+    "kind": "reference",
+    "access": "正文已读取",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "fhwa-access",
+    "title": "FHWA Corridor Access Management",
+    "url": "https://highways.fhwa.dot.gov/safety/intersection-safety/cam",
+    "kind": "reference",
+    "access": "发布机构正文已读取",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "fhwa-roundabouts",
+    "title": "FHWA Roundabouts",
+    "url": "https://highways.fhwa.dot.gov/safety/proven-safety-countermeasures/roundabouts",
+    "kind": "reference",
+    "access": "发布机构正文已读取；交通方向按场景调整",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "massdot-interchanges",
+    "title": "MassDOT Chapter 7 Interchanges",
+    "url": "https://www.mass.gov/info-details/pddg-chapter-7-interchanges",
+    "kind": "reference",
+    "access": "车道平衡、辅助车道及交织章节已读取",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "shanghai-walk",
+    "title": "上海市慢行交通规划设计导则发布说明",
+    "url": "https://jtw.sh.gov.cn/xydt/20210907/07a0b45326a240fcb89a78e72ac50c24.html",
+    "kind": "reference",
+    "access": "官方发布说明已读取；未宣称读完导则全文",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "beijing-streets",
+    "title": "北京街道更新治理城市设计导则发布说明",
+    "url": "https://www.beijing.gov.cn/ywdt/gzdt/202007/t20200720_1951859.html",
+    "kind": "reference",
+    "access": "官方说明已读取；非全文规范检索",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "game-roads",
+    "title": "CS2 Official Road Tools",
+    "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools",
+    "kind": "reference",
+    "access": "正文已读取；早期介绍，细节以本机版本为准",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "game-traffic",
+    "title": "CS2 Official Traffic AI",
+    "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/traffic-ai",
+    "kind": "reference",
+    "access": "正文已读取；不替代本机运行测试",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "game-bridges",
+    "title": "CS2 Bridges & Ports: Bridges",
+    "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/news/bridges-and-ports-dev-diary-bridges",
+    "kind": "reference",
+    "access": "正文已读取",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "cpp-sb22",
+    "title": "City Planner Plays: How to fix gridlock like a professional city planner! | SB 22",
+    "url": "https://www.youtube.com/watch?v=7tth1EvuPrM",
+    "kind": "reference",
+    "access": "已取得自动英文字幕；阅读04:23–07:28、15:58–17:27、45:55–47:14等关键段落；未逐帧看完整片",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "ben-profile",
+    "title": "citybuilderben: Japanese Road Systems",
+    "url": "https://citybuilderben.com/dispatch/japanese-road-systems-cs2/",
+    "kind": "reference",
+    "access": "作者全文与对比图已查看；部分地域及法律概括不作为事实规则采纳",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "ben-station",
+    "title": "citybuilderben: Japanese cities in CS2",
+    "url": "https://citybuilderben.com/engineering/japanese-city-cities-skylines-2/",
+    "kind": "reference",
+    "access": "作者规划教程已读取；风格参考而非日本城市的统一规则",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "infrastructurist",
+    "title": "Infrastructurist: Realistic tram neighborhood and highway interchanges",
+    "url": "https://www.youtube.com/watch?v=D7-ifqC9SdE",
+    "kind": "reference",
+    "access": "读到作者索引简介与作品主题；未取得解说字幕，分析仅限主题，不声称细部观看",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "bicycledutch",
+    "title": "Bicycle Dutch: Junction design in the Netherlands",
+    "url": "https://bicycledutch.wordpress.com/2014/02/23/junction-design-in-the-netherlands/",
+    "kind": "reference",
+    "access": "作者图文解释已读取；路口图单独加载超时，不声称已看完整视频",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "times-square",
+    "title": "Snøhetta: Times Square",
+    "url": "https://www.snohetta.com/projects/times-square",
+    "kind": "reference",
+    "access": "设计团队正文与实景图已查看",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "bicycle-snake",
+    "title": "Dissing+Weitling: Bicycle Snake",
+    "url": "https://www.dissingweitling.com/en/project/bicycle-snake",
+    "kind": "reference",
+    "access": "设计团队正文已读取；曲率与结构分析以其说明为依据",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "prior_research_record",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "video-moveit-czardus",
+    "title": "Czardus: How to use Move It - Cities Skylines 2 Mod Tutorial",
+    "url": "https://www.youtube.com/watch?v=i4xojbwqEMs",
+    "kind": "video",
+    "duration": "约5分钟（搜索页取整）",
+    "transcriptRange": "0:07–4:54",
+    "versionScope": "教程中的默认键与当时故障不能代替本机 Move It 0.5.16.0 验证",
+    "notes": "可用旁白全文已读。提炼单选、框选、过滤、节点与路段区别；旋转演示当时遇到异常，未泛化到当前版本。建筑改高可能引发地形适配，不能把对象对齐解释为地形绝不变化。",
+    "sections": [
+      {
+        "time": "0:30–1:45",
+        "topic": "选择模式和过滤器"
+      },
+      {
+        "time": "1:45–2:26",
+        "topic": "节点与路段"
+      },
+      {
+        "time": "2:26–3:51",
+        "topic": "对齐高度、旋转与当时异常"
+      },
+      {
+        "time": "3:51–4:54",
+        "topic": "设置和快捷键"
+      }
+    ],
+    "reviewStatus": "available_transcript_reviewed",
+    "transcriptReviewedFull": true,
+    "framesReviewed": false,
+    "videoFullyReviewed": false,
+    "reviewedAt": "2026-11-18",
+    "currentGameRuntimeVerified": false
+  },
+  {
+    "id": "video-bulldozer-cosmicfox",
+    "title": "CosmicFox: BetterBulldozer Mod Explained in Cities Skylines 2",
+    "url": "https://www.youtube.com/watch?v=YSJPjV8mHu0",
+    "kind": "video",
+    "duration": "8:14",
+    "transcriptRange": "0:08–8:09",
+    "versionScope": "对照 Better Bulldozer 1.3.19.0；视频组合工具栏可能含其他 Mod",
+    "notes": "可用旁白全文已读。普通过滤与子元素工具分开；精确匹配和相似类别范围不同；内部路径、标记、区域与实体装饰不能等同。教程的车辆/市民半径操作不泛化为通用拆除笔刷。",
+    "sections": [
+      {
+        "time": "0:40–2:37",
+        "topic": "组合工具栏归属及普通过滤"
+      },
+      {
+        "time": "2:37–4:35",
+        "topic": "子元素匹配和主体/扩建范围"
+      },
+      {
+        "time": "4:35–5:33",
+        "topic": "模拟对象与跳过确认"
+      },
+      {
+        "time": "5:33–7:44",
+        "topic": "网络车道、标记、表面与区域"
+      }
+    ],
+    "reviewStatus": "available_transcript_reviewed",
+    "transcriptReviewedFull": true,
+    "framesReviewed": false,
+    "videoFullyReviewed": false,
+    "reviewedAt": "2026-11-18",
+    "currentGameRuntimeVerified": false
+  },
+  {
+    "id": "video-traffic-czardus",
+    "title": "Czardus: How To Use The Traffic Mod In Cities Skylines 2",
+    "url": "https://www.youtube.com/watch?v=vfzh9l7Ocs4",
+    "kind": "video",
+    "duration": "5:09",
+    "transcriptRange": "0:06–5:01",
+    "versionScope": "对照 Traffic 0.2.13.0；不将 CS1 TM:PE 或独立信号相位 Mod 功能混入",
+    "notes": "可用旁白全文已读。先确定各流向，再编辑连接；恢复原生、清空连接、移除不安全连接是不同操作；优先权的车道组/单车道范围需明确，路口原生信号状态要一起核验。",
+    "sections": [
+      {
+        "time": "0:23–2:24",
+        "topic": "车道连接和恢复工具"
+      },
+      {
+        "time": "2:24–3:10",
+        "topic": "所需方向与标线变化"
+      },
+      {
+        "time": "3:10–4:06",
+        "topic": "停车、让行、优先权"
+      },
+      {
+        "time": "4:06–4:53",
+        "topic": "单车道范围与信号状态"
+      }
+    ],
+    "reviewStatus": "available_transcript_reviewed",
+    "transcriptReviewedFull": true,
+    "framesReviewed": false,
+    "videoFullyReviewed": false,
+    "reviewedAt": "2026-11-18",
+    "currentGameRuntimeVerified": false
+  },
+  {
+    "id": "video-roadbuilder-czardus",
+    "title": "Czardus: How to use Road Builder - Cities Skylines 2 Mod Tutorial",
+    "url": "https://www.youtube.com/watch?v=0roX35xOsuE",
+    "kind": "video",
+    "duration": "约5分钟（搜索页取整）",
+    "transcriptRange": "0:08–4:58",
+    "versionScope": "对照 Road Builder 0.8.0.0；混合轨道与站台功能仍需本机原生核验",
+    "notes": "可用旁白全文已读。学习道路命名、横断面、类别、限速、人行道/路肩、方向与存档依赖。示例中有轨道与站台外观，不能据此证明形成可停靠车站或支持任意混轨。",
+    "sections": [
+      {
+        "time": "0:22–2:16",
+        "topic": "基础路段、断面和分类"
+      },
+      {
+        "time": "2:16–2:46",
+        "topic": "存档与跨城市依赖"
+      },
+      {
+        "time": "2:46–4:17",
+        "topic": "轨道、类别和站台外观"
+      },
+      {
+        "time": "4:17–4:58",
+        "topic": "相对高度及屏障选项"
+      }
+    ],
+    "reviewStatus": "available_transcript_reviewed",
+    "transcriptReviewedFull": true,
+    "framesReviewed": false,
+    "videoFullyReviewed": false,
+    "reviewedAt": "2026-11-18",
+    "currentGameRuntimeVerified": false
+  },
+  {
+    "id": "ui-bridge-protocol2",
+    "title": "UI 协议 2 的原生上下文、观察和操作回执实现",
+    "kind": "local_evidence",
+    "file": "ui-protocol.json",
+    "reviewStatus": "source_and_offline_checks",
+    "notes": "已检查 UI 上下文策略、DOM 观察与持久回执实现。离线检查不证明 Cohtml 回调线程、前台窗口检测或各按钮在当前游戏实际有效。",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "official-transit",
+    "title": "CS2 官方公共和货物运输说明",
+    "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/public-cargo-transportation",
+    "kind": "official",
+    "reviewStatus": "author_page_read",
+    "versionScope": "2023 基础机制，需对照 1.6.4 当前版本",
+    "notes": "车场、站点、网络、线路的依赖关系；客货运输与线路面板。",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "roadbuilder-author",
+    "title": "Road Builder 作者说明",
+    "url": "https://github.com/JadHajjar/RoadBuilder-CSII",
+    "kind": "author",
+    "reviewStatus": "author_page_read",
+    "versionScope": "仓库显示 v0.8.0；本机 0.8.0.0",
+    "notes": "基础网络、断面拖放、模板与全部实例、保存依赖、混合地铁及桥梁限制。",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "traffic-author",
+    "title": "Traffic 作者说明",
+    "url": "https://github.com/krzychu124/Traffic",
+    "kind": "author",
+    "reviewStatus": "author_page_read",
+    "versionScope": "仓库代码 v0.2.13；本机 0.2.13.0",
+    "notes": "核心工具为车道连接和优先权；道路替换、方向变更和电车升级后的重置问题。",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "bulldozer-author",
+    "title": "Better Bulldozer 作者说明（二代）",
+    "url": "https://github.com/yenyang/BetterBulldozer",
+    "kind": "author",
+    "reviewStatus": "author_page_read",
+    "versionScope": "README 与本机 1.3.19.0 UI 分别核对",
+    "notes": "单体、精确匹配、相似类别、资产重置、内部网络和持续移除边界。",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "moveit-author",
+    "title": "Move It 作者仓库（二代）",
+    "url": "https://github.com/Quboid/CS2-MoveIt",
+    "kind": "author",
+    "reviewStatus": "repository_identity_read",
+    "versionScope": "仓库 README 简略且较旧；本机为 0.5.16.0",
+    "notes": "不能凭此 README 宣称全部功能；本机 UI 包和日志作为功能限定依据。",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "cityweaver",
+    "title": "CityWeaver 规划与分阶段建设说明",
+    "url": "https://github.com/TNJ2026/CityWeaverMCP",
+    "kind": "author",
+    "reviewStatus": "author_page_read",
+    "versionScope": "借鉴规划方法；未安装或迁移到该桥接",
+    "notes": "场地调查、分层规划图、原生预览与永久工程分开、分阶段回读。",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "nacto-transit",
+    "title": "NACTO Transit Street Design Guide",
+    "url": "https://nacto.org/publication/transit-street-design-guide/",
+    "kind": "design_reference",
+    "reviewStatus": "overview_and_contents_read",
+    "versionScope": "国外方法参考，不作中国规范符合性依据",
+    "notes": "已核对站点配置、站台、步行接入、专用路权、交叉口及网络策略目录；不将目录阅读冒称逐章精读。",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "ai-capy",
+    "title": "capyots: i let ai build a city in cities skylines 2",
+    "url": "https://www.youtube.com/watch?v=t5oKy3pvcj8",
+    "kind": "video",
+    "reviewStatus": "available_transcript_reviewed",
+    "duration": "25:17",
+    "videoFullyReviewed": false,
+    "transcriptStatus": "台式机 Chrome 原生显示文字稿已读可用全文",
+    "notes": "实际方法是截图反馈与逐步修改，没有展示完整分区规划页面。仅借鉴分批建设、反馈与复盘；不照搬固定路网、财政数值或污染选址。画面和缩时施工尚未逐帧核对。",
+    "publishedAt": "2026-03-10",
+    "transcriptReviewedFull": true,
+    "framesReviewed": false,
+    "transcriptRange": "0:07–25:06",
+    "sections": [
+      {
+        "time": "0:58–3:58",
+        "topic": "初始布局与滨水高压线冲突"
+      },
+      {
+        "time": "6:48–10:42",
+        "topic": "方向性扩展、集散路与截图反馈"
+      },
+      {
+        "time": "15:48–20:17",
+        "topic": "过大网格、到达距离与分块修改"
+      },
+      {
+        "time": "20:21–24:45",
+        "topic": "公共空间、步道和公交接入"
+      }
+    ],
+    "reviewedAt": "2026-11-18"
+  },
+  {
+    "id": "ai-cityweaver-video",
+    "title": "让 AI 从零建一座城市，它能做到吗？",
+    "url": "https://www.bilibili.com/video/BV1WPhU6XEPV/",
+    "kind": "video",
+    "reviewStatus": "video_page_read",
+    "videoFullyReviewed": false,
+    "notes": "简介指向 CityWeaver；本轮进一步核对其作者文档，未声称看完视频。",
+    "reviewedAt": "2026-11-18"
+  },
+  {
+    "id": "moveit-local",
+    "title": "本机 Move It UI 与加载日志",
+    "kind": "local_evidence",
+    "file": "mod-ui-catalog.json",
+    "reviewStatus": "local_evidence_read",
+    "reviewedAt": "2026-11-18",
+    "notes": "历史实测和当前安装证据；不是游戏关闭后的实时加载状态。",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "bulldozer-local",
+    "title": "本机 Better Bulldozer UI 与加载日志",
+    "kind": "local_evidence",
+    "file": "mod-ui-catalog.json",
+    "reviewStatus": "local_evidence_read",
+    "reviewedAt": "2026-11-18",
+    "notes": "历史实测和当前安装证据；不是游戏关闭后的实时加载状态。",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "roadbuilder-local",
+    "title": "本机 Road Builder UI、日志和道路详情",
+    "kind": "local_evidence",
+    "file": "road-details.json",
+    "reviewStatus": "local_evidence_read",
+    "reviewedAt": "2026-11-18",
+    "notes": "历史实测和当前安装证据；不是游戏关闭后的实时加载状态。",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "traffic-local",
+    "title": "本机 Traffic UI 与加载日志",
+    "kind": "local_evidence",
+    "file": "mod-ui-catalog.json",
+    "reviewStatus": "local_evidence_read",
+    "reviewedAt": "2026-11-18",
+    "notes": "历史实测和当前安装证据；不是游戏关闭后的实时加载状态。",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "local-assets",
+    "title": "本机资产快照",
+    "kind": "local_evidence",
+    "file": "assets.json",
+    "reviewStatus": "local_evidence_read",
+    "reviewedAt": "2026-11-18",
+    "notes": "历史实测和当前安装证据；不是游戏关闭后的实时加载状态。",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "local-ui",
+    "title": "本机原生 UI 字符串与既有截图",
+    "kind": "local_evidence",
+    "file": "ui-reference-index.json",
+    "reviewStatus": "local_evidence_read",
+    "reviewedAt": "2026-11-18",
+    "notes": "历史实测和当前安装证据；不是游戏关闭后的实时加载状态。",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "local-tests",
+    "title": "帕拉蒂尼桥测试建设、拓扑与重载记录",
+    "kind": "local_evidence",
+    "file": "network-topology-verification.json",
+    "reviewStatus": "local_evidence_read",
+    "reviewedAt": "2026-11-18",
+    "notes": "历史实测和当前安装证据；不是游戏关闭后的实时加载状态。",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "installed-mod-declarations",
+    "title": "四个已安装 Mod 的 UI 和设置程序集声明",
+    "kind": "local_evidence",
+    "file": "mod-controls.json",
+    "reviewStatus": "installed_binary_declarations_reviewed",
+    "reviewedAt": "2026-11-18",
+    "notes": "ILSpy 静态核对指定 UI/设置类型及 Move It 高度实现；保留 DLL SHA256。未运行 Mod、未证明绑定可通用调用，快捷键属性解码不完整时不猜默认键。",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "bridge-transit-source",
+    "title": "现有桥接交通线路与轨道吸附源码核对",
+    "kind": "local_evidence",
+    "file": "transit-bridge-evidence.json",
+    "reviewStatus": "source_reviewed_hash_matched",
+    "notes": "本机源码、台式机 staging 和部署前 source 备份的三份 SHA256 一致；这不是运行 DLL 反编译或轨道实测证明。",
+    "reviewedAt": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "video-tram-thunda",
+    "title": "Thunda: The Essential Tram Guide for Cities Skylines 2",
+    "url": "https://www.youtube.com/watch?v=pQg8YZ-zUzA",
+    "kind": "video",
+    "reviewStatus": "available_transcript_reviewed",
+    "transcriptReviewedFull": true,
+    "framesReviewed": false,
+    "videoFullyReviewed": false,
+    "duration": "7:22",
+    "transcriptRange": "0:02–7:15",
+    "versionScope": "旧版教程；价格、车辆容量、解锁和资产数量不直接作为当前 1.6.4 参数",
+    "notes": "已通过台式机 Chrome 原生“显示文字稿”阅读可用全文。车场接轨、道路升级、站点与途经点、往返及发车检查与官方说明交叉核对；画面和本机复现尚未完成。",
+    "sections": [
+      {
+        "time": "1:05–2:43",
+        "topic": "车场、升级与预留"
+      },
+      {
+        "time": "2:43–4:16",
+        "topic": "道路轨道升级与独立铺轨"
+      },
+      {
+        "time": "4:16–5:38",
+        "topic": "站点、往返路径与途经点"
+      },
+      {
+        "time": "5:38–6:47",
+        "topic": "线路信息与解除暂停后观察车辆"
+      }
+    ],
+    "reviewedAt": "2026-11-18"
+  },
+  {
+    "id": "video-metro-sportsmonkey",
+    "title": "Sportsmonkey: How Metros Work in Cities Skylines 2",
+    "url": "https://www.youtube.com/watch?v=3mdZ1ki0-Aw",
+    "kind": "video",
+    "publishedAt": "2023-11-05",
+    "reviewStatus": "available_transcript_reviewed",
+    "transcriptReviewedFull": true,
+    "framesReviewed": false,
+    "videoFullyReviewed": false,
+    "duration": "7:30",
+    "transcriptRange": "0:08–7:25",
+    "versionScope": "2023-11-05 教程，需对照当前版本；旁白和自动翻译存在口误",
+    "notes": "已读可用全文。提炼场段升级预留、地下接线、站台方向、车辆发出与线路详情检查。旁白说法不能证明必须物理环线，也不能把 train/shipyard 等口误当轨道类型。",
+    "sections": [
+      {
+        "time": "0:25–1:41",
+        "topic": "车辆段与升级空间"
+      },
+      {
+        "time": "1:49–3:41",
+        "topic": "车站与地下接轨"
+      },
+      {
+        "time": "3:41–5:41",
+        "topic": "车辆段、站台方向与线路闭合"
+      },
+      {
+        "time": "5:41–7:25",
+        "topic": "观察车辆与线路信息"
+      }
+    ],
+    "reviewedAt": "2026-11-18"
+  },
+  {
+    "id": "video-rail-superkk",
+    "title": "SuperKK天际线：史诗级火车铁路布局",
+    "url": "https://www.bilibili.com/video/BV1d8tBzWEsM/",
+    "kind": "video",
+    "reviewStatus": "video_page_and_public_metadata_read",
+    "transcriptReviewedFull": false,
+    "framesReviewed": false,
+    "videoFullyReviewed": false,
+    "duration": "8:21",
+    "notes": "已在台式机浏览器核对作者、标题和 2025-08-08 发布日期。公开字幕接口返回空列表；公开媒体获取返回 HTTP 567 后停止，没有绕过或复制登录凭据；画面与旁白尚未学习。",
+    "reviewedAt": "2026-11-18"
+  },
+  {
+    "id": "video-terrain-official-toadie",
+    "title": "Cities: Skylines / ToadieZzz: How to Use the Landscaping Tools | Inspirational Builds | Cities: Skylines II",
+    "url": "https://www.youtube.com/watch?v=yg4l0cp62r0",
+    "kind": "video",
+    "publishedAt": "2023-12-21",
+    "reviewedAt": "2026-11-18",
+    "duration": "5:52（播放器）",
+    "transcriptRange": "0:05–5:38",
+    "reviewStatus": "available_transcript_reviewed",
+    "transcriptReviewedFull": true,
+    "framesReviewed": false,
+    "videoFullyReviewed": false,
+    "currentGameRuntimeVerified": false,
+    "versionScope": "2023 年旧版教程；工具名称、键位、笔刷值与隧道形成行为须对照本机版本",
+    "notes": "通过台式机 Chrome 原生文字稿阅读可用全文。提炼路堑、切坡、平台及自然过渡；大范围挖山再重建属于旧版示例，不作为默认施工方法。自动翻译存在 level/slope/soften 混淆，步骤保留模式语义并要求本机核对。",
+    "sections": [
+      {
+        "time": "0:26–1:36",
+        "topic": "铁路路堑与沿线不同高程"
+      },
+      {
+        "time": "1:40–3:55",
+        "topic": "旧版隧道入口与山体重建示例的局限"
+      },
+      {
+        "time": "4:00–4:59",
+        "topic": "切坡道路、上下平台与坡面衔接"
+      },
+      {
+        "time": "5:04–5:38",
+        "topic": "平台边缘、柔化与自然地形"
+      }
+    ]
+  },
+  {
+    "id": "video-rail-official-czardus",
+    "title": "Cities: Skylines / Czardus: Planning Your City Train Network | Inspirational Builds | Cities: Skylines II",
+    "url": "https://www.youtube.com/watch?v=kmztd9i9I8A",
+    "publishedAt": "2024-02-15",
+    "duration": "3:40（搜索页）",
+    "transcriptRange": "0:05–3:23",
+    "notes": "已通过台式机 Chrome 原生文字稿阅读可用全文：客货需求、走廊预留、地形、车场和换乘。2% 是作者经验法则，不是已核实游戏硬限制或中国标准。rail yard 的自动翻译可能误成货场，按提供车辆的车场语义记录。",
+    "sections": [
+      {
+        "time": "0:28–1:05",
+        "topic": "人口就业与工业物流决定选址"
+      },
+      {
+        "time": "1:05–1:41",
+        "topic": "预留走廊和车站空间"
+      },
+      {
+        "time": "1:49–2:49",
+        "topic": "地形、经验纵坡与车场容量"
+      },
+      {
+        "time": "2:57–3:23",
+        "topic": "公交电车步行的接驳"
+      }
+    ],
+    "kind": "video",
+    "reviewStatus": "available_transcript_reviewed",
+    "reviewedAt": "2026-11-18",
+    "transcriptReviewedFull": true,
+    "framesReviewed": false,
+    "videoFullyReviewed": false,
+    "currentGameRuntimeVerified": false,
+    "versionScope": "2023/2024 教程基础机制，需对照本机游戏及已安装内容；画面与本机复现尚未完成"
+  },
+  {
+    "id": "video-rail-thunda",
+    "title": "Thunda: Ultimate Train Infrastructure in Cities Skylines 2 | Tutorial",
+    "url": "https://www.youtube.com/watch?v=N4OG52ZCnAU",
+    "publishedAt": "2023-11-04",
+    "duration": "6:10（搜索页）",
+    "transcriptRange": "0:02–5:58（末尾含音乐与片尾）",
+    "notes": "已读可用全文。区分外部连接、车场、客货线路、线路概览和建筑升级。旧版地图特例、开发点、车辆容量、票价与升级数字不直接作为当前本机参数。旁白描述的往返闭合不证明物理轨道必须为圆环。",
+    "sections": [
+      {
+        "time": "0:25–1:00",
+        "topic": "地图外部铁路连接与可建设范围"
+      },
+      {
+        "time": "1:07–2:45",
+        "topic": "车场、客货线路与对外往返"
+      },
+      {
+        "time": "2:58–3:47",
+        "topic": "线路概览、详情和运营项"
+      },
+      {
+        "time": "3:47–5:32",
+        "topic": "车场容量、建筑升级和实际发车"
+      }
+    ],
+    "kind": "video",
+    "reviewStatus": "available_transcript_reviewed",
+    "reviewedAt": "2026-11-18",
+    "transcriptReviewedFull": true,
+    "framesReviewed": false,
+    "videoFullyReviewed": false,
+    "currentGameRuntimeVerified": false,
+    "versionScope": "2023/2024 教程基础机制，需对照本机游戏及已安装内容；画面与本机复现尚未完成"
+  },
+  {
+    "id": "studio-cs2-roads",
+    "title": "CS2 官方道路工具",
+    "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "格网、平行模式和替换模式分别解决地块、并行线位和既有道路调整。"
+    ]
+  },
+  {
+    "id": "studio-cs2-zones",
+    "title": "CS2 官方分区与标志性建筑",
+    "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/zones-signature-buildings",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "不同分区视图分别显示地块适宜性；标志性建筑有实际用途及解锁条件。"
+    ]
+  },
+  {
+    "id": "studio-cs2-transport",
+    "title": "CS2 官方客货运输",
+    "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/public-cargo-transportation",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "铁路接入地图轨道；电车可走混行或独立轨道，站台可视资产原址升级。"
+    ]
+  },
+  {
+    "id": "studio-cs2-services",
+    "title": "CS2 官方城市服务与区域",
+    "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/city-services-districts-policies",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "用服务面板查看覆盖、预算、进出口与设施工作状态。"
+    ]
+  },
+  {
+    "id": "studio-cs2-water",
+    "title": "CS2 官方电力、净水与污水",
+    "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/electricity-water",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "按设施到骨干、道路下网线或管道、建筑末端的顺序查连通。"
+    ]
+  },
+  {
+    "id": "studio-cs2-traffic",
+    "title": "CS2 官方交通模拟与数据视图",
+    "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/traffic-ai",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "交通流反映通畅度，流量反映车辆规模。联合观察才能定位瓶颈。"
+    ]
+  },
+  {
+    "id": "studio-cs2-detail",
+    "title": "CS2 官方进阶道路、交通路径与景观工具",
+    "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/news/detailers-patch-2",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "按对象看步行和车行路径，利用线性工具、树种和口袋公园完善街道。"
+    ]
+  },
+  {
+    "id": "studio-itdp",
+    "title": "ITDP 公交导向开发八原则",
+    "url": "https://tod.itdp.org/what-is-tod/eight-principles-of-tod.html",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "步行、骑行、连通、公交、混合、密度、紧凑与出行转移共同约束站区选址。"
+    ]
+  },
+  {
+    "id": "studio-singapore",
+    "title": "新加坡陆路交通总体规划 2040",
+    "url": "https://www.lta.gov.sg/content/ltagov/en/who_we_are/our_work/land_transport_master_plan_2040.html",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "用邻里短出行和全城交通两层组织服务。"
+    ]
+  },
+  {
+    "id": "studio-shanghai",
+    "title": "上海生活圈基本单元划定",
+    "url": "https://ghzyj.sh.gov.cn/nw2463/20230726/c61d343733fd43a9bc8c7f260b861c06.html",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "按慢行可达性和实际隔离边界划分公共服务范围。"
+    ]
+  },
+  {
+    "id": "studio-nyc",
+    "title": "纽约中央车站 Pershing Square 广场改造",
+    "url": "https://www.nyc.gov/html/dot/html/pr2025/complete-final-phase-square-plaza.shtml",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "在交通节点旁把街道空间重分配为广场，并同步调整过街、信号与导向。"
+    ]
+  },
+  {
+    "id": "studio-seoul",
+    "title": "首尔清溪川修复项目",
+    "url": "https://english.seoul.go.kr/service/amusement/stream/1-cheonggyecheon/",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "沿水组织步道、绿化和照明；不同标高的岸线需要反复校核入口。"
+    ]
+  },
+  {
+    "id": "studio-copenhagen",
+    "title": "哥本哈根气候适应与暴雨管理",
+    "url": "https://www.kk.dk/politik/politikker-og-indsatser/klima-miljoe-og-natur/klimatilpasning",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "按自然流向划分汇水区并保留地表安全出路。"
+    ]
+  },
+  {
+    "id": "studio-toadie",
+    "title": "ToadieZzz 地形教程配套图文",
+    "url": "https://toadiezzz.com/cities-skylines-ii-tutorials/cities-skylines-ii-landscaping-for-beginners/",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "平整取参考高度，柔化处理边缘，坡度工具先指定目标端点，再反向从另一端刷到目标。"
+    ]
+  },
+  {
+    "id": "studio-traffic-mod",
+    "title": "Traffic 作者兼容性说明",
+    "url": "https://github.com/krzychu124/Traffic/blob/main/README.md",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "Road Builder 调整道路时可能重置车道连接与优先权，先定道路断面，再设 Traffic 规则。"
+    ]
+  },
+  {
+    "id": "studio-start",
+    "title": "制作组开局指南",
+    "url": "https://news.xbox.com/en-us/2023/10/24/cities-skylines-2-helpful-tips/",
+    "kind": "reference",
+    "access": "已阅读相关段落",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "text_reviewed",
+    "videoFullyReviewed": false,
+    "findings": [
+      "先接路再按需求分区，结合配套服务和城市增长安排扩建。"
+    ]
+  },
+  {
+    "id": "studio-video-roads",
+    "title": "CS2 官方道路工具视频",
+    "url": "https://www.youtube.com/watch?v=5lt_sE16yZk",
+    "kind": "video",
+    "access": "已核对发布者简介",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "description_only",
+    "videoFullyReviewed": false,
+    "findings": [
+      "可用于观察模式切换；本轮依据配套开发日志整理动作。"
+    ]
+  },
+  {
+    "id": "studio-video-start",
+    "title": "Timeister 官方频道开局示范",
+    "url": "https://www.youtube.com/watch?v=j8QkSxavoys",
+    "kind": "video",
+    "access": "已核对发布者简介",
+    "checkedDate": "2026-11-18",
+    "reviewStatus": "description_only",
+    "videoFullyReviewed": false,
+    "findings": [
+      "本轮核对讲授范围，开局动作以制作组图文为依据。"
+    ]
+  },
+  {
+    "id": "visual073-rotterdam",
+    "title": "鹿特丹 Benthemplein 水广场",
+    "url": "https://www.urbanisten.nl/work/benthemplein",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "下沉的硬质活动空间兼做雨水储存，旱时仍能当广场使用。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-sydney",
+    "title": "悉尼 Barangaroo Reserve",
+    "url": "https://www.pwpla.com/projects/barangaroo-reserve",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "砂岩岸壁、曲折步道和原生植被强化岬角的地形特征。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-london",
+    "title": "伦敦奥林匹克公园",
+    "url": "https://www.lda-design.co.uk/kindling/long-read/the-making-of-the-olympic-park/",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "举办赛事的公园同时考虑赛后公共开放和景观遗产。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-singapore",
+    "title": "新加坡碧山宏茂桥公园",
+    "url": "https://www.pub.gov.sg/Public/Places-of-Interest/Our-Reservoirs-and-Waterways/Bishan-Ang-Mo-Kio-Park",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "加冷河自然化改造将河道和公园绿地连成一体，部分岸线在高水位时让水。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-madrid",
+    "title": "马德里 Madrid Río",
+    "url": "https://www.west8.com/projects/madrid-rio/",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "机动车道地下化后，河两岸由河滨开放空间和跨河步行连接组织。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-newyork",
+    "title": "纽约 Hunters Point South",
+    "url": "https://swabalsley.com/projects/hunters-point-south-waterfront-park/",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "海滨湿地、公共草坪和高处步道形成观景与岸线保护的多层关系。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-hamburg",
+    "title": "汉堡 HafenCity 滨水公共空间",
+    "url": "https://www.hafencity.com/en/urban-development/urban-spaces",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "水边散步层和更高的街道与建筑层通过台阶、坡道和广场连接。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-toronto",
+    "title": "多伦多 The Bentway",
+    "url": "https://www.waterfrontoronto.ca/our-projects/bentway-project-under-gardiner",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "高架桥墩把桥下空间切成连续场地，活动和通行沿较长的公共空间轴展开。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-utrecht",
+    "title": "乌得勒支 Stationsplein",
+    "url": "https://www.ectorhoogstad.com/nl/project/stationsplein-utrecht",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "铁路枢纽的自行车设施与高层步行广场分层组织入口和换乘。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-seoul",
+    "title": "首尔 Seoullo 7017",
+    "url": "https://english.seoul.go.kr/policy/urban-planning-ord/seoul-station-7017-project/1-seoul-station-7017-project/",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "废旧高架转换为城市步道，沿线用植物节点和多处垂直接入串起车站周边。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-paris",
+    "title": "巴黎 Clichy-Batignolles",
+    "url": "https://www.parisetmetropole-amenagement.fr/fr/clichy-batignolles-paris-17e",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "铁路更新区围绕大型公园布置街区、住房和公共项目。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-tokyo",
+    "title": "东京 Shibuya Stream",
+    "url": "https://www.nikken.co.jp/en/insights/expertise/shibuya2.html",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "站城更新以城市竖向公共交通核心连接不同标高和街区的步行路线。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-shanghai",
+    "title": "上海徐汇西岸",
+    "url": "https://www.westbund.com/en/index/ABOUT-WEST-BUND/Area-Overview/District-Overview.html",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "工业岸线更新后形成连续滨江空间，文化设施和原有工业记忆形成节点。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-helsinki",
+    "title": "赫尔辛基 Oodi",
+    "url": "https://ala.fi/work/helsinki-central-library/",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "前广场连入低门槛的一层，安静空间在高处由悬起的木质体量分隔。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-barcelona",
+    "title": "巴塞罗那 Sant Antoni",
+    "url": "https://lacasadelaarquitectura.es/recurso/superilla-sant-antoni/d8a9ebd0-6cfe-400e-bea5-8f71a95da48f",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "市场周边以街道重分配和较轻介入形成步行、停留和社区活动空间。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-seoulstream",
+    "title": "首尔清溪川",
+    "url": "https://english.seoul.go.kr/service/amusement/stream/1-cheonggyecheon/",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "修复后的中心城区溪渠通过多点出入与不同标高的沿岸步道接回城市。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-copenhagen",
+    "title": "哥本哈根暴雨适应",
+    "url": "https://www.kk.dk/politik/politikker-og-indsatser/klima-miljoe-og-natur/klimatilpasning",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "按自然汇水分区，以地表路线导出超出管网能力的雨水。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-vancouver",
+    "title": "温哥华 Olympic Village",
+    "url": "https://vancouver.ca/home-property-development/olympic-village.aspx",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "赛事村转为日常混合社区，公共滨水和公共用途支撑后续使用。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-detroit",
+    "title": "底特律 Riverfront",
+    "url": "https://detroitriverfront.org/riverfront",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "不同公园和绿道节点连成公共河岸，横向绿道把滨水与内部市区相连。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-boston",
+    "title": "波士顿 Rose Kennedy Greenway",
+    "url": "https://www.rosekennedygreenway.org/history/",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "旧高架交通走廊的城市地面空间被串为一系列不同用途的小公园。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-curitiba",
+    "title": "库里蒂巴 BRT",
+    "url": "https://www.curitiba.pr.gov.br/noticias/brt-completa-50-anos-em-curitiba-sistema-ganha-velocidade-e-veiculos-eletricos/75042",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "干线快速公交使用专用走廊与公交停靠设施，同城市走廊更新结合。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-medellin",
+    "title": "麦德林 Parques del Río",
+    "url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-alcaldia-de-medellin-entrego-las-obras-de-parques-del-rio-que-albergaran-nuevos-espacios-de-ciudad/",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "部分道路置入地下，在河边重获公共空间和横向连接。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-chicago",
+    "title": "芝加哥 Riverwalk",
+    "url": "https://www.sasaki.com/projects/chicago-riverwalk/",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "桥与桥之间的滨河段以不同活动和临水标高形成连续公共步道。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-auckland",
+    "title": "奥克兰 Wynyard Quarter",
+    "url": "https://ourauckland.aucklandcouncil.govt.nz/news/2021/06/wynyard-quarter-where-history-and-sustainability-walk-side-by-side/",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "港区更新保留工业身份，公共街巷、开放空间和沿岸界面串接。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-melbourne",
+    "title": "墨尔本 Federation Square",
+    "url": "https://www.batessmart.com/projects/fed-square/",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "在铁路设施上建设公共文化空间，用地形和围合组织城市广场。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-dallas",
+    "title": "达拉斯 Klyde Warren Park",
+    "url": "https://ojb-studios.com/work/klydewarrenpark/",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "在下沉高速上方修建公园以连接两侧城区，并用多种小尺度活动组织边缘。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-jurong",
+    "title": "新加坡裕廊创新区",
+    "url": "https://www.jtc.gov.sg/juronginnovationdistrict/connectivity",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "园区交通方案把公共交通、骑行步行与物流接入作为不同网络组织。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-kalundborg",
+    "title": "丹麦 Kalundborg 工业共生",
+    "url": "https://www.symbiosis.dk/en/okosystem-bag-kalundborg-symbiose/",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "多主体共享水、能源和材料流，区位关系服务于实际供需链。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-maasvlakte",
+    "title": "鹿特丹港区货运",
+    "url": "https://www.rotterdam.nl/en/maasvlakte-freight",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "港区为货车设定可识别的管控范围和货运入口。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-vauban",
+    "title": "弗赖堡 Vauban 小区",
+    "url": "https://www.freiburg.de/pb/%2CLen_US/208732.html",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "新区将电车与低车流街区、步行和骑行连接一同安排。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-eighthouse",
+    "title": "哥本哈根 8 House 住区",
+    "url": "https://css.big.dk/projects/8-house-2021",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "连续坡道和高低变化把不同住宅、公用空间与院落沿一条步行脊线组织。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-punggol",
+    "title": "新加坡 Punggol 滨水规划",
+    "url": "https://www.ura.gov.sg/guidelines/urban-design/punggol-digital-district/",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "设计导则要求开放界面、连续步骑系统和有高差变化的绿色空间。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-tottenham",
+    "title": "伦敦 Tottenham Hotspur 体育场",
+    "url": "https://populous.com/showcases/tottenham-hotspur-football-club",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "可切换比赛用途的场馆和南看台的活动空间支持不同场景。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-kallang",
+    "title": "新加坡 The Kallang 体育片区",
+    "url": "https://change.sportshub.com.sg/venues-facilities",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "多个体育设施与休闲场所分布在同一目的地，可分别使用。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-junction-basics",
+    "title": "平面路口：冲突点与转角",
+    "url": "https://nacto.org/publication/urban-street-design-guide/intersections/intersection-design-principles/",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "交叉、汇入、分流和过街共同决定冲突。收窄转弯与过街距离有助于降低速度和强化行人识别。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-single-roundabout",
+    "title": "小型单车道环岛",
+    "url": "https://highways.fhwa.dot.gov/safety/proven-safety-countermeasures/roundabouts",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "进口偏转减速，进岛让行，用低速汇分流替代部分横向冲突。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-diamond",
+    "title": "菱形立交：高速接城市集散路",
+    "url": "https://www.txdot.gov/manuals/des/rdw/chapter-15-grade-separations-and-interchanges-/15-3-types-of-interchanges.html",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "notes": "四条匝道将高速转向集中到横向道路两侧的端点路口。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "visual073-ddi",
+    "title": "变向菱形 DDI",
+    "url": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc-2/geometrics.cfm",
+    "kind": "reference",
+    "reviewStatus": "text_and_selected_visuals",
+    "notes": "横向道路在两端交叉换边，使部分进出高速转向无需穿越对向直行。",
+    "checkedDate": "2026-11-18",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "map-texture-replacer-author",
+    "title": "Map Texture Replacer 作者说明",
+    "url": "https://github.com/Cgameworld/MapTextureReplacer",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "checkedDate": "2026-11-19",
+    "notes": "整包和单项替换、地形材质类别。",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "map-texture-replacer-slots",
+    "title": "Map Texture Replacer 贴图槽及恢复机制",
+    "url": "https://github.com/Cgameworld/MapTextureReplacer/blob/master/Systems/MapTextureReplacerSystem.cs",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "checkedDate": "2026-11-19",
+    "notes": "检查 Base Pack、单项 Reset、组级 Reset 与设置保存的作用范围。",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "map-texture-replacer-editor",
+    "title": "Map Texture Replacer 编辑器预设工作流",
+    "url": "https://github.com/Cgameworld/MapTextureReplacer/wiki/Publishing-Map-Texture-Packs-to-PDXMods",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "checkedDate": "2026-11-19",
+    "notes": "现代贴图包使用游戏编辑器中的地形渲染设置资产。",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "map-texture-replacer-legacy",
+    "title": "Map Texture Replacer 旧式贴图包格式",
+    "url": "https://github.com/Cgameworld/MapTextureReplacer/wiki/Legacy-Texture-Pack-Format",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "checkedDate": "2026-11-19",
+    "notes": "核对旧式槽位文件名与贴图分辨率。",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "map-texture-replacer-far",
+    "title": "Map Texture Replacer 远距缩放版本差异",
+    "url": "https://github.com/Cgameworld/MapTextureReplacer/wiki/Far-Tiling-Breakpoints",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "checkedDate": "2026-11-19",
+    "notes": "3.0 不再支持按相机高度设置的旧式断点。",
+    "videoFullyReviewed": false
+  },
+  {
+    "id": "move-it-pdx-stable",
+    "title": "Move It 0.5.16 作者说明",
+    "url": "https://mods.paradoxplaza.com/mods/74324/Windows",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "checkedDate": "2026-11-19",
+    "videoFullyReviewed": false,
+    "notes": "核对操作模式、过滤、道路控制点、对齐和已知撤销限制。"
+  },
+  {
+    "id": "move-it-maintainer-source",
+    "title": "Move It 当前维护者源码",
+    "url": "https://github.com/yenyang/CS2-MoveIt",
+    "kind": "reference",
+    "reviewStatus": "text_reviewed",
+    "checkedDate": "2026-11-19",
+    "videoFullyReviewed": false,
+    "notes": "区分 0.5 系列安装声明和后来版本，控件沿用台式机实测版本。"
+  },
+  {
+    "id": "compact-rail-native-20261119",
+    "title": "茂林紧凑铁路改建：原生曲线与车道证据",
+    "url": "data/evidence/compact-rail-20261119.json",
+    "kind": "local_evidence",
+    "access": "实际构建回读与本地桥接实现核对",
+    "checkedDate": "2026-11-19",
+    "reviewStatus": "runtime_geometry_and_lane_graph_only",
+    "videoFullyReviewed": false,
+    "vehicleRunVerified": false
+  }
+]

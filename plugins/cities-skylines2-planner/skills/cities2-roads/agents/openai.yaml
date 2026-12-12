@@ -1,0 +1,4 @@
+interface:
+  display_name: "天际线2道路与立交"
+  short_description: "道路曲线、高程、桥梁、路口与紧凑立交的规划和核验。"
+  default_prompt: "使用 $cities2-roads 完成本次都市天际线2任务，先规划，再分块实施并核验。"

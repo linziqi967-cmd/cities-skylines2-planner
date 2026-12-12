@@ -1,0 +1,4 @@
+interface:
+  display_name: "天际线2四大Mod"
+  short_description: "按本机版本学习四个重点Mod，核对作用范围、接口与操作证据。"
+  default_prompt: "使用 $cities2-mods 完成本次都市天际线2任务，先规划，再分块实施并核验。"

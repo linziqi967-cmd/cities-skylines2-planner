@@ -1,0 +1,86 @@
+{
+  "checkedAt": "2026-11-18",
+  "scope": "本地副本、台式机 staging 与部署前 source 备份三者 SHA256 一致。仅源码行为证据，不冒称已核对运行程序集或轨道实测。",
+  "sources": [
+    {
+      "file": "RequestHandlers.Transit.cs",
+      "sha256": "ca25a479bd164d04838252070fd83408508b0562d049c85d3f7a97b76c46be01",
+      "desktopCopiesMatch": true
+    },
+    {
+      "file": "BridgeTransitToolSystem.cs",
+      "sha256": "3d15d43059a2038cc6ada22834b72fc17b2d5f6422da37e246ea3a2e33a03780",
+      "desktopCopiesMatch": true
+    },
+    {
+      "file": "RequestHandlers.Roads.cs",
+      "sha256": "53f68c29606696a313823d8fad944615f90c6800ea40551ba891a3adbb929a63",
+      "desktopCopiesMatch": true
+    }
+  ],
+  "facts": [
+    {
+      "id": "platform-selection",
+      "title": "指定站台实体，不用建筑或平面坐标代替",
+      "source": "RequestHandlers.Transit.cs",
+      "anchor": "private bool TryFindStopInStation",
+      "meaning": "建筑编号选择首个类型匹配站台；坐标按平面距离选择附近站点。在多站台或上下叠站中优先传明确站台 index:version。",
+      "line": 1124,
+      "status": "已核对源码；未完成当前游戏运行验收"
+    },
+    {
+      "id": "passenger-only",
+      "title": "现有创建线路接口只识别客运停靠点",
+      "source": "RequestHandlers.Transit.cs",
+      "anchor": "data.m_TransportType == type && data.m_PassengerTransport",
+      "meaning": "不能把 cs2_create_transit_line 的 train 参数宣称为可创建货运列车线。货站建设和货运线路创建能力分别核验。",
+      "line": 1117,
+      "status": "已核对源码；未完成当前游戏运行验收"
+    },
+    {
+      "id": "route-closure",
+      "title": "线路路径自动回到起点",
+      "source": "RequestHandlers.Transit.cs",
+      "anchor": "int next = (i + 1) % lineStops.Length",
+      "meaning": "线路的有向停靠顺序必须闭合，物理轨道不因此必需是圆环。往返线应列出回程站台并核验终端路径。",
+      "line": 606,
+      "status": "已核对源码；未完成当前游戏运行验收"
+    },
+    {
+      "id": "depot-warning",
+      "title": "车场计数不证明车场可达",
+      "source": "BridgeTransitToolSystem.cs",
+      "anchor": "depotsOfThisType = depots",
+      "meaning": "无同类车场仍可返回有效线路并附 warning；有车场的计数只核对类型，不证明其接轨、方向和车辆发出。",
+      "line": 440,
+      "status": "已核对源码；未完成当前游戏运行验收"
+    },
+    {
+      "id": "paused-dispatch",
+      "title": "暂停期间不能验收车辆发出",
+      "source": "BridgeTransitToolSystem.cs",
+      "anchor": "Vehicles are dispatched only while the simulation runs",
+      "meaning": "创建线路与运行车辆分别验收，解除暂停后观察车场、停站、终点和回程。",
+      "line": 446,
+      "status": "已核对源码；未完成当前游戏运行验收"
+    },
+    {
+      "id": "height-snapping",
+      "title": "当前吸附按平面距离筛选",
+      "source": "RequestHandlers.Roads.cs",
+      "anchor": "float nodeDistance = math.distance",
+      "meaning": "兼容网络按 xz 距离筛选接点，不按目标高度分层。重叠地铁层可能误接；需精确目标及回读，不能保证自动选对层。",
+      "line": 152,
+      "status": "已核对源码；未完成当前游戏运行验收"
+    },
+    {
+      "id": "free-end-elevation",
+      "title": "自由端相对标高与已吸附端不同",
+      "source": "RequestHandlers.Roads.cs",
+      "anchor": "start.Entity == Entity.Null && request.TryGetFloat",
+      "meaning": "e1/e2 仅修改自由端并限制在 -30 到 60；吸附端保留已有高度。中间曲线按地形调整，端点坡度不能证明全段纵断面平顺。",
+      "line": 59,
+      "status": "已核对源码；未完成当前游戏运行验收"
+    }
+  ]
+}

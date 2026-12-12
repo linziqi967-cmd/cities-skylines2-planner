@@ -1,0 +1,4951 @@
+{
+  "bridge": "0.10.1",
+  "groups": {
+    "building/Airport": [
+      {
+        "name": "InternationalAirport01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "Airport01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "WaveTerminalAirport01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "NA_AuroraAirport",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP InternationalAirport01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP Airport01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP Airport01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP Airport01_Ext02",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Battery": [
+      {
+        "name": "SolarPowerStation01 Backup Battery",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "EmergencyBatteryStation01 Diesel Generator",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "EmergencyBatteryStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP EmergencyBatteryStation01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP EmergencyBatteryStation01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP EmergencyBatteryStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "Six Battery Road Singapore",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/BusDepot": [
+      {
+        "name": "BusDepot01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "BusDepot01 Extra Garage",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP BusDepot01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP BusDepot01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/CargoTrain": [
+      {
+        "name": "CargoTrainTerminal01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CargoTrainTerminal02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CargoTrainTerminal01 Storage Warehouse",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CargoTrainTerminal02 Storage Warehouse",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CargoTrainTerminal01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CargoTrainTerminal02_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CargoTrainTerminal01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CargoTrainTerminal02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CargoTrainTerminal01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/CityHall": [
+      {
+        "name": "CityHall01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "JP_CityHall01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CN_BonusCityHall01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CN_CityHall",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CityHall01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CityHall01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CityHall01_Ext02",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Clinic": [
+      {
+        "name": "MedicalClinic02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "MedicalUniversity01 Practice Clinic",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "MedicalClinic01 Extension Wing",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "MedicalClinic01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ElementarySchool01 Childrens Clinic",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "JP_MedicalClinic01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "USSW_MedicalClinic01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ElementarySchool Childrens Clinic",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP MedicalClinic01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP MedicalClinic01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP MedicalClinic01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP MedicalClinic02",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/ExtractorAgriculture": [
+      {
+        "name": "ExtractorAgricultureGreenhouse01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorAgricultureGreenhouse02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorAgricultureGreenhouse03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorAgricultureGreenhouse04",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorAgricultureGreenhouse05",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorAgricultureGreenhouse06",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorAgricultureGreenhouse07",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorAgricultureChickenCoop01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorAgricultureChickenCoop02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorAgricultureChickenCoop03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorAgricultureCattleShed01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorAgricultureCattleShed02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorAgricultureCattleShed03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorAgricultureGreenhouse04",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorAgricultureGreenhouse03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorAgricultureCattleShed01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorAgricultureChickenCoop03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorAgricultureGreenhouse06",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorAgricultureChickenCoop02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorAgricultureGreenhouse05",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorAgricultureGreenhouse02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorAgricultureCattleShed02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorAgricultureChickenCoop01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorAgricultureGreenhouse07",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorAgricultureGreenhouse01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorAgricultureCattleShed03",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/ExtractorOil": [
+      {
+        "name": "ExtractorOilDrillingRig01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorOilDrillingRig02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorOilPump01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorOilPump02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorOilDrillingRig01_Animated",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorOilDrillingRig02_Animated",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorOilPump02_Animated",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorOilDrillingRig02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorOilPump01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorOilDrillingRig01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorOilPump01_Animated",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorOilPump02",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/ExtractorOre": [
+      {
+        "name": "ExtractorOreDriftMine01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorOreShaftMine01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorOreShaftMine02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtractorOreDriftMine02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorOreDriftMine02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorOreDriftMine01_Animated",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorOreDriftMine01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorOreShaftMine02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP ExtractorOreShaftMine01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Ferry": [],
+    "building/FireStation": [
+      {
+        "name": "FireStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "FireStation01 Disaster Response Unit",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CN_FireStation",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CN_BonusFireStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "GER_FireStation01_7x5",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "USSW_FireStation",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "USSW_FireStation_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP FireStation01_Ext02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP FireStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP FireStation01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP FireStation01_Ext03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP FireStation01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Forestry Area": [],
+    "building/Garbage": [],
+    "building/Harbor": [
+      {
+        "name": "Harbor01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CargoHarbor01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CargoHarbor01 Warehouses",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP Harbor01_Ext02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CargoHarbor01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CargoHarbor01_Ext02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP Harbor01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP Harbor01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CargoHarbor01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CargoHarbor01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SydneyHarborBridge",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Hospital": [
+      {
+        "name": "Hospital01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CN_Hospital01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "JP_Hospital01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "USSW_Hospital_16x14",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "Severance Hospital - Aster",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CSKRBentHospital01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "LiangpingPeoplesHospitalV11",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "San Diego Naval Hospital",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "UK Hospital General Infirmary",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP Hospital01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP Hospital01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP Hospital01_Ext02",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Landfill": [
+      {
+        "name": "Landfill01 Hazardous Waste Collection Point",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "Landfill01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "RealLandfill",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP Landfill01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP Landfill01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP Landfill01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/PoliceStation": [
+      {
+        "name": "PoliceStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "PoliceStation02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "PoliceStation03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CN_ModernPoliceStation",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "USSW_PoliceStation",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "GER_PoliceStation01_4x5",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP PoliceStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP PoliceStation03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP PoliceStation03_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP PoliceStation02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP PoliceStation01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/PostOffice": [
+      {
+        "name": "PostOffice01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "PostOffice01 Mail Storage Extension",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "PostOffice01 Post Van Garage",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "PostOffice02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "GaryPostOffice",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP PostOffice02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP PostOffice01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP PostOffice01_Sub02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP PostOffice02_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP PostOffice01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/PowerPlant": [
+      {
+        "name": "GeothermalPowerPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SmallCoalPowerPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "HydroelectricPowerPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CoalPowerPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "GasPowerPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "NuclearPowerPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "GeothermalPowerPlant01 Additional Transformer Station",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CoalPowerPlant01 Coal Storage Yard",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "GasPowerPlant01 Fuel Storage Extension",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CoalPowerPlant01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP GeothermalPowerPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP GeothermalPowerPlant01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP GasPowerPlant01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP GasPowerPlant01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP HydroelectricPowerPlant01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CoalPowerPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP HydroelectricPowerPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP GasPowerPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SmallCoalPowerPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP CoalPowerPlant01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP GeothermalPowerPlant01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP NuclearPowerPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/RailYard": [
+      {
+        "name": "RailYard02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "RailYard01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "RailYard02 Extra Rails",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP RailYard02_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP RailYard02_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP RailYard01_Ext02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP RailYard02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP RailYard01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP RailYard01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Recycling": [
+      {
+        "name": "RecyclingCenter01 Hazardous Waste Collection Point",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "RecyclingCenter01 Storage Extension",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "RecyclingCenter01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "JP_Recycling Center",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "Kome_jp_bookoff_recycling_center",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP RecyclingCenter01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP RecyclingCenter01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP RecyclingCenter01_Sub02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP RecyclingCenter01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Sewage": [
+      {
+        "name": "SewageOutlet01 Extra Settling Tank",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SewageOutlet01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SewageOutlet01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SewageOutlet01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Subway": [
+      {
+        "name": "SubwayStationElevated01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SubwayYard02 Maintenance Hall",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SubwayStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SubwayStation02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SubwayYard02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SubwayYard01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SubwayYard01 Maintenance Hall",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SubwayYard02 Extra Rails 01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SubwayYard02 Extra Rails 02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SubwayStationElevated02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SubwayStation03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SovietSubway1Entrance2",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SovietSubway1Entrance",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SovietSubway1",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "ModernSubwayStationCORv8",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "Pack7-StandaloneSubwayInterface01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "Modern Elevated Subway Station",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SubwayStation02_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SubwayYard02_Sub02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SubwayYard01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SubwayYard01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SubwayYard02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SubwayStation02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SubwayStation03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SubwayStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SubwayYard01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SubwayYard02_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SubwayStationElevated01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SubwayStationElevated01Pillar",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP SubwayStationElevated02",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Taxi": [
+      {
+        "name": "TaxiDepot02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "TaxiDepot01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "TaxiDepot01 Taxi Garage",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TaxiDepot01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TaxiDepot02_Ext02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TaxiDepot02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TaxiDepot01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TaxiDepot02_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Telecom": [
+      {
+        "name": "TelecomTower01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TelecomTower01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/TrainStation": [
+      {
+        "name": "TrainStationTerminus01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "TrainStation03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "TrainStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "TrainStation02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStation01_Ext03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStation01_Ext04",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStation03_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStationTerminus01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStation03_Ext02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStationTerminus01_Ext04",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStation01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStation02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStationTerminus01_Ext03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStation02_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStationTerminus01_Ext02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStationTerminus01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStation03",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TrainStation01_Ext02",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Tram": [
+      {
+        "name": "TramStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "TramStation02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "TramStationTerminus01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "TramDepot01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "“Cloudsail” 24 m Cable-Suspended Island Tram Station",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": " TramStation-45degree-exchange",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "Tram Station – 4 Track Hub",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "Tram Station - Side Platforms",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "Tram Station – Single Track",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "Tram Station – Island Platform",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "TramwithParkingLot-diagonal",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TramStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TramStationTerminus01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TramDepot01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TramDepot01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Transformer": [
+      {
+        "name": "TransformerStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "TransformerStation02",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "SolarPowerStation01 Additional Transformer Station",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "GeothermalPowerPlant01 Additional Transformer Station",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TransformerStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP TransformerStation02",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/WaterPump": [
+      {
+        "name": "GroundwaterPumpingStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "WaterPumpingStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP GroundwaterPumpingStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP GroundwaterPumpingStation01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP WaterPumpingStation01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP WaterPumpingStation01_Ext01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/WaterTreatment": [
+      {
+        "name": "WastewaterTreatmentPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "WastewaterTreatmentPlant01 Extra Processing Unit",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "WastewaterTreatmentPlant01 Advanced Filtering System",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP WastewaterTreatmentPlant01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP WastewaterTreatmentPlant01_Sub01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP WastewaterTreatmentPlant01_Sub02",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "building/Welfare": [
+      {
+        "name": "WelfareOffice01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "JP_WelfareOffice01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "CSKRAdministrativeWelfareCenter01",
+        "type": "BuildingPrefab",
+        "locked": false
+      },
+      {
+        "name": "StarQ_SP WelfareOffice01",
+        "type": "BuildingPrefab",
+        "locked": false
+      }
+    ],
+    "net/Bus": [
+      {
+        "name": "Double-decked Bus Extradosed Bridge",
+        "type": "RoadPrefab",
+        "locked": false
+      }
+    ],
+    "net/Electric": [
+      {
+        "name": "Hydroelectric_Power_Plant_01 Dam",
+        "type": "RoadPrefab",
+        "locked": false
+      }
+    ],
+    "net/Pipe": [
+      {
+        "name": "Small Sewage Pipe",
+        "type": "PipelinePrefab",
+        "locked": false
+      },
+      {
+        "name": "Large Sewage Pipe",
+        "type": "PipelinePrefab",
+        "locked": false
+      },
+      {
+        "name": "Large Water Pipe",
+        "type": "PipelinePrefab",
+        "locked": false
+      },
+      {
+        "name": "Combined Large Pipe",
+        "type": "PipelinePrefab",
+        "locked": false
+      },
+      {
+        "name": "Small Water Pipe",
+        "type": "PipelinePrefab",
+        "locked": false
+      },
+      {
+        "name": "Combined Small Pipe",
+        "type": "PipelinePrefab",
+        "locked": false
+      }
+    ],
+    "net/Power Line": [],
+    "net/Subway": [
+      {
+        "name": "Double Subway Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Oneway Subway Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Double Subway Track - Twoway",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Twoway Subway Track - Station Side",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Double Subway Track - Station Side",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Double Subway Track - Station Middle",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Twoway Subway Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP TrussArchBridge01 - Subway",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Double Deck Suspension Bridge - Subway Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Subway Track for Double-Decked Bridges",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Truss Viaduct - Subway",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Extradosed Bridge - Subway - 2 Tracks",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Truss Arch Bridge - Subway",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP ExtradosedBridge01 - Subway",
+        "type": "RoadPrefab",
+        "locked": false
+      },
+      {
+        "name": "Double-decked Subway Extradosed Bridge",
+        "type": "RoadPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Golden Gate Bridge Subway Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP ExtradosedBridge01 - Subway Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Double Deck Suspension Bridge - Subway",
+        "type": "RoadPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP ExtradosedBridge02 - Subway Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "FuchuSubwayCrossoverPort",
+        "type": "TrackPrefab",
+        "locked": false
+      }
+    ],
+    "net/Train": [
+      {
+        "name": "Double Train Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Oneway Train Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Twoway Train Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "ExtradosedBridge01 Train Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Double Train Track - Twoway",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Double Train Track - Station Side",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Twoway Train Track - Station Side",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Double Deck Suspension Bridge - Train Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Golden Gate Bridge Train Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Tied Arch Bridge - Train - 4 Tracks",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Suspension Bridge - Train - 4 Tracks",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Truss Viaduct - Train",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Extradosed Bridge - Train - 2 Tracks",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Tied Arch Bridge - Train - 4 Tracks Alternating",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Suspension Bridge - Train - 2 Tracks",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Double Deck Suspension Bridge - Train",
+        "type": "RoadPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Quad Train Track - High Speed",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Quad Train Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Quad Train Track - Alternating",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP ExtradosedBridge02 - Train Track",
+        "type": "TrackPrefab",
+        "locked": false
+      }
+    ],
+    "net/Tram": [
+      {
+        "name": "Double Tram Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Oneway Tram Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Oneway Tram Track - Inside",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP TrussArchBridge01 - Tram",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Grand Bridge - Center Tram",
+        "type": "RoadPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP ExtradosedBridge01 - Tram Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Tram Track for Double-Decked Bridges",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Truss Arch Bridge - Tram",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Extradosed Bridge - Tram - 2 Tracks",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP ExtradosedBridge01 - Tram",
+        "type": "RoadPrefab",
+        "locked": false
+      },
+      {
+        "name": "Double-decked Tram Extradosed Bridge",
+        "type": "RoadPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP ExtradosedBridge02 - Tram Track",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "BXP Tram Road",
+        "type": "RoadPrefab",
+        "locked": false
+      },
+      {
+        "name": "Double Tram Track No Pedestrian",
+        "type": "TrackPrefab",
+        "locked": false
+      },
+      {
+        "name": "Oneway Tram Track No Pedestrian",
+        "type": "TrackPrefab",
+        "locked": false
+      }
+    ],
+    "tree/woodland": [
+      {
+        "name": "OakTree01",
+        "type": "TreePrefab",
+        "evidence": "帕拉蒂尼桥样段实机落位"
+      },
+      {
+        "name": "BirchTree01",
+        "type": "TreePrefab",
+        "evidence": "帕拉蒂尼桥样段实机落位"
+      }
+    ],
+    "tree/shrubs": [
+      {
+        "name": "GreenBushWild01",
+        "type": "TreePrefab",
+        "evidence": "帕拉蒂尼桥样段实机落位"
+      }
+    ],
+    "net/waterfront": [
+      {
+        "name": "QuaySmall01",
+        "type": "NetPrefab",
+        "evidence": "帕拉蒂尼桥样段实机落位"
+      },
+      {
+        "name": "Pavement Path",
+        "type": "NetPrefab",
+        "evidence": "帕拉蒂尼桥样段实机落位"
+      },
+      {
+        "name": "PedestrianPathWide01",
+        "type": "NetPrefab",
+        "evidence": "帕拉蒂尼桥样段实机落位"
+      },
+      {
+        "name": "Small Road",
+        "type": "NetPrefab",
+        "evidence": "帕拉蒂尼桥样段实机落位"
+      }
+    ],
+    "walk/path": [
+      {
+        "name": "Pavement Path",
+        "evidence": "当前游戏预制件查询命中"
+      },
+      {
+        "name": "PedestrianPathWide01",
+        "evidence": "当前游戏预制件查询命中"
+      }
+    ],
+    "walk/bridge": [
+      {
+        "name": "Arc Pedestrian Bridge",
+        "evidence": "当前游戏预制件查询命中"
+      },
+      {
+        "name": "Covered Pedestrian Bridge",
+        "evidence": "当前游戏预制件查询命中"
+      },
+      {
+        "name": "Cable Stayed Pedestrian Bridge",
+        "evidence": "当前游戏预制件查询命中"
+      },
+      {
+        "name": "Pavement Path",
+        "evidence": "当前游戏预制件查询命中"
+      }
+    ],
+    "walk/street": [
+      {
+        "name": "Pedestrian Street Small",
+        "evidence": "当前游戏预制件查询命中"
+      },
+      {
+        "name": "Pedestrian Street",
+        "evidence": "当前游戏预制件查询命中"
+      },
+      {
+        "name": "Pavement Path",
+        "evidence": "当前游戏预制件查询命中"
+      }
+    ],
+    "park/zone1": [
+      {
+        "name": "BasketballCourt01",
+        "evidence": "样段内建筑实体回读"
+      },
+      {
+        "name": "TennisCourt01",
+        "evidence": "样段内建筑实体回读"
+      }
+    ],
+    "park/zone2": [
+      {
+        "name": "Playground01",
+        "evidence": "样段内建筑实体回读"
+      },
+      {
+        "name": "PocketPark01",
+        "evidence": "样段内建筑实体回读"
+      }
+    ],
+    "park/zone3": [
+      {
+        "name": "ParkCafe01",
+        "evidence": "样段内建筑实体回读"
+      },
+      {
+        "name": "CityPark05",
+        "evidence": "样段内建筑实体回读"
+      }
+    ],
+    "utility/wind": [
+      {
+        "name": "WindTurbine01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "WindTurbine02",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "WindTurbine03",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "SmallCoalPowerPlant01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "SolarPowerStation01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "EmergencyBatteryStation01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      }
+    ],
+    "utility/plants": [
+      {
+        "name": "CoalPowerPlant01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "GasPowerPlant01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "GeothermalPowerPlant01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "HydroelectricPowerPlant01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "NuclearPowerPlant01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "SolarPowerStation01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      }
+    ],
+    "utility/transform": [
+      {
+        "name": "TransformerStation01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "TransformerStation02",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "Low-voltage Ground Cable",
+        "type": "PowerLinePrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "Low-voltage Line",
+        "type": "PowerLinePrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "High-voltage Line",
+        "type": "PowerLinePrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "High-voltage Ground Cable",
+        "type": "PowerLinePrefab",
+        "evidence": "台式机游戏资产目录"
+      }
+    ],
+    "utility/grid": [
+      {
+        "name": "High-voltage Line",
+        "type": "PowerLinePrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "High-voltage Line (long)",
+        "type": "PowerLinePrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "High-voltage Ground Cable",
+        "type": "PowerLinePrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "Low-voltage Line",
+        "type": "PowerLinePrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "Low-voltage Ground Cable",
+        "type": "PowerLinePrefab",
+        "evidence": "台式机游戏资产目录"
+      }
+    ],
+    "utility/power-upgrades": [
+      {
+        "name": "CoalPowerPlant01 Coal Storage Yard",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "GasPowerPlant01 Fuel Storage Extension",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "GeothermalPowerPlant01 Additional Transformer Station",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "SolarPowerStation01 Additional Transformer Station",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "SolarPowerStation01 Backup Battery",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "EmergencyBatteryStation01 Diesel Generator",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      }
+    ],
+    "utility/fresh": [
+      {
+        "name": "WaterTower01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "WaterPumpingStation01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "GroundwaterPumpingStation01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "DesalinationPlant01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      }
+    ],
+    "utility/sewage": [
+      {
+        "name": "WastewaterTreatmentPlant01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "SewageOutlet01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "SewageOutlet01 Extra Settling Tank",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      }
+    ],
+    "utility/pipes": [
+      {
+        "name": "Small Water Pipe",
+        "type": "PipelinePrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "Large Water Pipe",
+        "type": "PipelinePrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "Small Sewage Pipe",
+        "type": "PipelinePrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "Large Sewage Pipe",
+        "type": "PipelinePrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "Combined Small Pipe",
+        "type": "PipelinePrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "Combined Large Pipe",
+        "type": "PipelinePrefab",
+        "evidence": "台式机游戏资产目录"
+      }
+    ],
+    "utility/water-upgrades": [
+      {
+        "name": "WastewaterTreatmentPlant01 Advanced Filtering System",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "WastewaterTreatmentPlant01 Extra Processing Unit",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      },
+      {
+        "name": "SewageOutlet01 Extra Settling Tank",
+        "type": "BuildingPrefab",
+        "evidence": "台式机游戏资产目录"
+      }
+    ],
+    "industry/zone1": [
+      {
+        "name": "Agriculture Area Placeholder - Livestock",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机资产索引"
+      }
+    ],
+    "industry/zone2": [
+      {
+        "name": "Agriculture Area Placeholder - Grain",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机资产索引"
+      }
+    ],
+    "industry/zone3": [
+      {
+        "name": "Agriculture Area Placeholder - Vegetable",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机资产索引"
+      }
+    ],
+    "industry/zone4": [
+      {
+        "name": "Agriculture Area Placeholder - Cotton",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机资产索引"
+      }
+    ],
+    "industry/zone5": [
+      {
+        "name": "Forestry Area Placeholder",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机资产索引"
+      }
+    ],
+    "industry/zone6": [
+      {
+        "name": "Ore Area Placeholder - Stone",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机资产索引"
+      }
+    ],
+    "industry/zone7": [
+      {
+        "name": "Ore Area Placeholder - Coal",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机资产索引"
+      }
+    ],
+    "industry/zone8": [
+      {
+        "name": "Ore Area Placeholder - Ore",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机资产索引"
+      }
+    ],
+    "industry/zone9": [
+      {
+        "name": "Oil Area Placeholder",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机资产索引"
+      }
+    ],
+    "travel/regional": [
+      {
+        "name": "Airport01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "WaveTerminalAirport01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机资产目录回读"
+      }
+    ],
+    "travel/international": [
+      {
+        "name": "InternationalAirport01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "NA_AuroraAirport",
+        "type": "BuildingPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "WaveTerminalAirport01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机资产目录回读"
+      }
+    ],
+    "travel/airfreight": [
+      {
+        "name": "Airport01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "WaveTerminalAirport01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "InternationalAirport01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机资产目录回读"
+      }
+    ],
+    "travel/passenger": [
+      {
+        "name": "Harbor01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "Narrow Seaway",
+        "type": "WaterwayPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "Medium Seaway",
+        "type": "WaterwayPrefab",
+        "evidence": "台式机资产目录回读"
+      }
+    ],
+    "travel/cargoport": [
+      {
+        "name": "CargoHarbor01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "CargoHarbor01 Warehouses",
+        "type": "BuildingPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "Medium Seaway",
+        "type": "WaterwayPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "Wide Seaway",
+        "type": "WaterwayPrefab",
+        "evidence": "台式机资产目录回读"
+      }
+    ],
+    "travel/industryport": [
+      {
+        "name": "CargoHarbor01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "CargoHarbor01 Warehouses",
+        "type": "BuildingPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "ShippingContainer01",
+        "type": "StaticObjectPrefab",
+        "evidence": "台式机资产目录回读"
+      }
+    ],
+    "travel/seaway": [
+      {
+        "name": "Narrow Seaway",
+        "type": "WaterwayPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "Medium Seaway",
+        "type": "WaterwayPrefab",
+        "evidence": "台式机资产目录回读"
+      },
+      {
+        "name": "Wide Seaway",
+        "type": "WaterwayPrefab",
+        "evidence": "台式机资产目录回读"
+      }
+    ],
+    "brt/regular": [
+      {
+        "name": "BusDepot01",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      },
+      {
+        "name": "BusStation01",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      },
+      {
+        "name": "BusStation02",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      },
+      {
+        "name": "BusStation03",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      }
+    ],
+    "brt/taxi": [
+      {
+        "name": "TaxiDepot01",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      },
+      {
+        "name": "TaxiDepot02",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      },
+      {
+        "name": "TaxiDepot01 Taxi Garage",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      },
+      {
+        "name": "Integrated Taxi Stand",
+        "type": "MarkerObjectPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      }
+    ],
+    "brt/busway": [
+      {
+        "name": "Double Public Transport Lane",
+        "type": "RoadPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      },
+      {
+        "name": "Oneway Public Transport Lane",
+        "type": "RoadPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      },
+      {
+        "name": "BusStation03",
+        "type": "BuildingPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      }
+    ],
+    "brt/viaduct": [
+      {
+        "name": "Double Public Transport Lane",
+        "type": "RoadPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      },
+      {
+        "name": "Double-decked Bus Extradosed Bridge",
+        "type": "RoadPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      },
+      {
+        "name": "Public Transport Line for Double-Decked Bridges",
+        "type": "RoadPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      }
+    ],
+    "brt/fork": [
+      {
+        "name": "Double Public Transport Lane",
+        "type": "RoadPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      },
+      {
+        "name": "Oneway Public Transport Lane",
+        "type": "RoadPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      }
+    ],
+    "brt/median": [
+      {
+        "name": "Double Public Transport Lane",
+        "type": "RoadPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      },
+      {
+        "name": "Oneway Public Transport Lane",
+        "type": "RoadPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      },
+      {
+        "name": "Bus Lane",
+        "type": "AssetStampPrefab",
+        "evidence": "当前台式机预制件目录或道路资产详情"
+      }
+    ],
+    "rail-network/1-1": [
+      {
+        "name": "TrainStation01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "Double Train Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/1-2": [
+      {
+        "name": "TrainStation01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "TrainStation02",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "TrainStation03",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "BXP Quad Train Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/1-3": [
+      {
+        "name": "TrainStationTerminus01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "Double Train Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "RailYard01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/1-4": [
+      {
+        "name": "Double Train Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "BXP Double Deck Suspension Bridge - Train Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/1-5": [
+      {
+        "name": "Double Train Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "TrainStation02",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "TrainStation03",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/1-6": [
+      {
+        "name": "BXP Quad Train Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "Double Train Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "Oneway Train Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/2-1": [
+      {
+        "name": "SubwayStation01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "SubwayStation02",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "SubwayStation03",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/2-2": [
+      {
+        "name": "SubwayStation03",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "SubwayStationElevated01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "Double Subway Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/2-3": [
+      {
+        "name": "SubwayYard01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "SubwayYard02",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "Double Subway Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "Oneway Subway Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/2-4": [
+      {
+        "name": "Double Subway Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "SubwayStationElevated02",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "SubwayStation03",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/2-5": [
+      {
+        "name": "Double Subway Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "Double Subway Track - Station Side",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "SubwayStation03",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/3-1": [
+      {
+        "name": "Double Tram Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "Oneway Tram Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "TramStation01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/3-2": [
+      {
+        "name": "TramStation01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "TramStation02",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "TramStationTerminus01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "TramDepot01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/3-3": [
+      {
+        "name": "Double Tram Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "Double Tram Track No Pedestrian",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "BXP ExtradosedBridge01 - Tram Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ],
+    "rail-network/3-4": [
+      {
+        "name": "Double Tram Track",
+        "type": "TrackPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "TramStation02",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      },
+      {
+        "name": "TramDepot01",
+        "type": "BuildingPrefab",
+        "evidence": "台式机预制件目录"
+      }
+    ]
+  },
+  "details": {
+    "BusDepot01": {
+      "name": "BusDepot01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 18,
+          "depth": 9
+        },
+        "lotMeters": {
+          "width": 144,
+          "depth": 72
+        },
+        "flags": "RequireRoad, LeftAccess, RightAccess, BackAccess, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 143.6,
+          "y": 10.2556152,
+          "z": 71.6
+        },
+        "boundsMin": {
+          "x": -71.8,
+          "y": -3.81469727e-06,
+          "z": -35.8
+        },
+        "boundsMax": {
+          "x": 71.8,
+          "y": 10.2556152,
+          "z": 35.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 150000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "CN_BonusFireStation01": {
+      "name": "CN_BonusFireStation01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 11,
+          "depth": 8
+        },
+        "lotMeters": {
+          "width": 88,
+          "depth": 64
+        },
+        "flags": "RequireRoad, LeftAccess, RightAccess, BackAccess, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 87.6,
+          "y": 24.2415733,
+          "z": 63.6
+        },
+        "boundsMin": {
+          "x": -43.8,
+          "y": -7.62939453e-06,
+          "z": -31.8
+        },
+        "boundsMax": {
+          "x": 43.8,
+          "y": 24.2415733,
+          "z": 31.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 1550000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "CN_FireStation": {
+      "name": "CN_FireStation",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 14,
+          "depth": 18
+        },
+        "lotMeters": {
+          "width": 112,
+          "depth": 144
+        },
+        "flags": "RequireRoad, RightAccess, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 111.6,
+          "y": 20.98307,
+          "z": 143.6
+        },
+        "boundsMin": {
+          "x": -55.8,
+          "y": -0.0158052444,
+          "z": -71.8
+        },
+        "boundsMax": {
+          "x": 55.8,
+          "y": 20.98307,
+          "z": 71.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 2150000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "CN_ModernPoliceStation": {
+      "name": "CN_ModernPoliceStation",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 8,
+          "depth": 6
+        },
+        "lotMeters": {
+          "width": 64,
+          "depth": 48
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 63.6,
+          "y": 10.500267,
+          "z": 47.6
+        },
+        "boundsMin": {
+          "x": -31.8,
+          "y": 0.0,
+          "z": -23.8
+        },
+        "boundsMax": {
+          "x": 31.8,
+          "y": 10.500267,
+          "z": 23.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 160000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "EmergencyBatteryStation01": {
+      "name": "EmergencyBatteryStation01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 22,
+          "depth": 10
+        },
+        "lotMeters": {
+          "width": 176,
+          "depth": 80
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, RestrictedCar, HasLowVoltageNode, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 175.6,
+          "y": 22.7636719,
+          "z": 79.6
+        },
+        "boundsMin": {
+          "x": -87.8,
+          "y": -3.81469727e-06,
+          "z": -39.8
+        },
+        "boundsMax": {
+          "x": 87.8,
+          "y": 22.7636719,
+          "z": 39.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 150000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "FireStation01": {
+      "name": "FireStation01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 14,
+          "depth": 18
+        },
+        "lotMeters": {
+          "width": 112,
+          "depth": 144
+        },
+        "flags": "RequireRoad, LeftAccess, RightAccess, BackAccess, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 111.6,
+          "y": 24.6676826,
+          "z": 143.6
+        },
+        "boundsMin": {
+          "x": -55.8,
+          "y": 0.0,
+          "z": -71.8
+        },
+        "boundsMax": {
+          "x": 55.8,
+          "y": 24.6676826,
+          "z": 71.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 2150000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "GER_FireStation01_7x5": {
+      "name": "GER_FireStation01_7x5",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 7,
+          "depth": 5
+        },
+        "lotMeters": {
+          "width": 56,
+          "depth": 40
+        },
+        "flags": "RequireRoad, LeftAccess, RightAccess, BackAccess, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 55.6,
+          "y": 27.2894535,
+          "z": 39.6
+        },
+        "boundsMin": {
+          "x": -27.8,
+          "y": 0.0,
+          "z": -19.8
+        },
+        "boundsMax": {
+          "x": 27.8,
+          "y": 27.2894535,
+          "z": 19.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 1750000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "GER_PoliceStation01_4x5": {
+      "name": "GER_PoliceStation01_4x5",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 4,
+          "depth": 5
+        },
+        "lotMeters": {
+          "width": 32,
+          "depth": 40
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 31.6,
+          "y": 16.8201046,
+          "z": 39.6
+        },
+        "boundsMin": {
+          "x": -15.8,
+          "y": 0.0,
+          "z": -19.8
+        },
+        "boundsMax": {
+          "x": 15.8,
+          "y": 16.8201046,
+          "z": 19.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 90000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "GroundwaterPumpingStation01": {
+      "name": "GroundwaterPumpingStation01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 6,
+          "depth": 6
+        },
+        "lotMeters": {
+          "width": 48,
+          "depth": 48
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, RestrictedCar, HasWaterNode, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 47.6,
+          "y": 7.008545,
+          "z": 47.6
+        },
+        "boundsMin": {
+          "x": -23.8,
+          "y": 0.0,
+          "z": -23.8
+        },
+        "boundsMax": {
+          "x": 23.8,
+          "y": 7.008545,
+          "z": 23.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 40000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "ModernSubwayStationCORv8": {
+      "name": "ModernSubwayStationCORv8",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 4,
+          "depth": 3
+        },
+        "lotMeters": {
+          "width": 32,
+          "depth": 24
+        },
+        "flags": "RequireRoad, HasInsideRoom, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 31.6,
+          "y": 7.420001,
+          "z": 23.6
+        },
+        "boundsMin": {
+          "x": -15.8,
+          "y": -6.660001,
+          "z": -11.8
+        },
+        "boundsMax": {
+          "x": 15.8,
+          "y": 7.420001,
+          "z": 11.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, HasUndergroundElements, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 200000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "PoliceStation01": {
+      "name": "PoliceStation01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 12,
+          "depth": 7
+        },
+        "lotMeters": {
+          "width": 96,
+          "depth": 56
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 95.6,
+          "y": 14.22998,
+          "z": 55.6
+        },
+        "boundsMin": {
+          "x": -47.8,
+          "y": -1.90734863e-06,
+          "z": -27.8
+        },
+        "boundsMax": {
+          "x": 47.8,
+          "y": 14.22998,
+          "z": 27.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 160000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "PoliceStation02": {
+      "name": "PoliceStation02",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 5,
+          "depth": 5
+        },
+        "lotMeters": {
+          "width": 40,
+          "depth": 40
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 39.6,
+          "y": 6.06625,
+          "z": 39.6
+        },
+        "boundsMin": {
+          "x": -19.8,
+          "y": -0.000154256821,
+          "z": -19.8
+        },
+        "boundsMax": {
+          "x": 19.8,
+          "y": 6.06625,
+          "z": 19.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 100000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "PoliceStation03": {
+      "name": "PoliceStation03",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 6,
+          "depth": 6
+        },
+        "lotMeters": {
+          "width": 48,
+          "depth": 48
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 47.6,
+          "y": 19.23418,
+          "z": 47.6
+        },
+        "boundsMin": {
+          "x": -23.8,
+          "y": -0.001999855,
+          "z": -23.8
+        },
+        "boundsMax": {
+          "x": 23.8,
+          "y": 19.23418,
+          "z": 23.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 220000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "RailYard01": {
+      "name": "RailYard01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 44,
+          "depth": 28
+        },
+        "lotMeters": {
+          "width": 352,
+          "depth": 224
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 351.6,
+          "y": 13.0759277,
+          "z": 223.6
+        },
+        "boundsMin": {
+          "x": -175.8,
+          "y": -3.24249268e-05,
+          "z": -111.8
+        },
+        "boundsMax": {
+          "x": 175.8,
+          "y": 13.0759277,
+          "z": 111.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 150000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "RailYard02": {
+      "name": "RailYard02",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 34,
+          "depth": 15
+        },
+        "lotMeters": {
+          "width": 272,
+          "depth": 120
+        },
+        "flags": "RequireRoad, BackAccess, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 271.6,
+          "y": 21.6055641,
+          "z": 119.6
+        },
+        "boundsMin": {
+          "x": -135.8,
+          "y": -3.05175781e-05,
+          "z": -59.8
+        },
+        "boundsMax": {
+          "x": 135.8,
+          "y": 21.6055641,
+          "z": 59.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 120000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "SubwayStation01": {
+      "name": "SubwayStation01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 3,
+          "depth": 2
+        },
+        "lotMeters": {
+          "width": 24,
+          "depth": 16
+        },
+        "flags": "RequireRoad, HasInsideRoom, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 23.6,
+          "y": 5.0,
+          "z": 15.6
+        },
+        "boundsMin": {
+          "x": -11.8,
+          "y": -6.28710938,
+          "z": -7.8
+        },
+        "boundsMax": {
+          "x": 11.8,
+          "y": 5.0,
+          "z": 7.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, HasUndergroundElements, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 200000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "SubwayStation02": {
+      "name": "SubwayStation02",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 21,
+          "depth": 6
+        },
+        "lotMeters": {
+          "width": 168,
+          "depth": 48
+        },
+        "flags": "RequireRoad, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 167.6,
+          "y": 11.7629395,
+          "z": 47.6
+        },
+        "boundsMin": {
+          "x": -83.8,
+          "y": -2.861023e-06,
+          "z": -23.8
+        },
+        "boundsMax": {
+          "x": 83.8,
+          "y": 11.7629395,
+          "z": 23.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 100000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "SubwayStation03": {
+      "name": "SubwayStation03",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 19,
+          "depth": 4
+        },
+        "lotMeters": {
+          "width": 152,
+          "depth": 32
+        },
+        "flags": "RequireRoad, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 151.6,
+          "y": 5.0,
+          "z": 31.6
+        },
+        "boundsMin": {
+          "x": -75.8,
+          "y": -3.949997,
+          "z": -15.8
+        },
+        "boundsMax": {
+          "x": 75.8,
+          "y": 5.0,
+          "z": 15.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, HasUndergroundElements, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 50000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "SubwayStationElevated01": {
+      "name": "SubwayStationElevated01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 4,
+          "depth": 1
+        },
+        "lotMeters": {
+          "width": 32,
+          "depth": 8
+        },
+        "flags": "RequireRoad, HasInsideRoom, RestrictedParking, CanBeOnRoad, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 151.6,
+          "y": 15.110569,
+          "z": 7.6
+        },
+        "boundsMin": {
+          "x": -75.8,
+          "y": 0.0,
+          "z": -3.8
+        },
+        "boundsMax": {
+          "x": 75.8,
+          "y": 15.110569,
+          "z": 3.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, NetObject, RoadEdge, SubNetSnap, Attached",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 100000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "SubwayStationElevated02": {
+      "name": "SubwayStationElevated02",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 12,
+          "depth": 7
+        },
+        "lotMeters": {
+          "width": 96,
+          "depth": 56
+        },
+        "flags": "RequireRoad, BackAccess, HasInsideRoom, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 200.399933,
+          "y": 14.7977676,
+          "z": 52.54968
+        },
+        "boundsMin": {
+          "x": -52.1999969,
+          "y": 0.0,
+          "z": -26.27484
+        },
+        "boundsMax": {
+          "x": 100.199966,
+          "y": 14.7977676,
+          "z": 25.3247623
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 150000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "SubwayYard01": {
+      "name": "SubwayYard01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 44,
+          "depth": 20
+        },
+        "lotMeters": {
+          "width": 352,
+          "depth": 160
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 351.6,
+          "y": 11.5395508,
+          "z": 159.6
+        },
+        "boundsMin": {
+          "x": -175.8,
+          "y": -1.62124634e-05,
+          "z": -79.8
+        },
+        "boundsMax": {
+          "x": 175.8,
+          "y": 11.5395508,
+          "z": 79.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 200000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "SubwayYard02": {
+      "name": "SubwayYard02",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 4,
+          "depth": 23
+        },
+        "lotMeters": {
+          "width": 32,
+          "depth": 184
+        },
+        "flags": "RequireRoad, LeftAccess, RightAccess, BackAccess, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 31.6,
+          "y": 13.0215855,
+          "z": 183.6
+        },
+        "boundsMin": {
+          "x": -15.8,
+          "y": -4.76837158e-07,
+          "z": -91.8
+        },
+        "boundsMax": {
+          "x": 15.8,
+          "y": 13.0215855,
+          "z": 91.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 120000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "SydneyHarborBridge": {
+      "name": "SydneyHarborBridge",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 6,
+          "depth": 74
+        },
+        "lotMeters": {
+          "width": 48,
+          "depth": 592
+        },
+        "flags": "RestrictedPedestrian, RestrictedCar, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 47.6,
+          "y": 135.080017,
+          "z": 591.6
+        },
+        "boundsMin": {
+          "x": -23.8,
+          "y": -20.20602,
+          "z": -295.8
+        },
+        "boundsMax": {
+          "x": 23.8,
+          "y": 135.080017,
+          "z": 295.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, Underwater",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 0
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "TaxiDepot01": {
+      "name": "TaxiDepot01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 9,
+          "depth": 7
+        },
+        "lotMeters": {
+          "width": 72,
+          "depth": 56
+        },
+        "flags": "RequireRoad, LeftAccess, RightAccess, BackAccess, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 71.6,
+          "y": 12.7485352,
+          "z": 55.6
+        },
+        "boundsMin": {
+          "x": -35.8,
+          "y": -2.861023e-06,
+          "z": -27.8
+        },
+        "boundsMax": {
+          "x": 35.8,
+          "y": 12.7485352,
+          "z": 27.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 100000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "TaxiDepot02": {
+      "name": "TaxiDepot02",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 2,
+          "depth": 6
+        },
+        "lotMeters": {
+          "width": 16,
+          "depth": 48
+        },
+        "flags": "RequireRoad, BackAccess, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 15.6,
+          "y": 8.200001,
+          "z": 47.6
+        },
+        "boundsMin": {
+          "x": -7.8,
+          "y": -9.536743e-07,
+          "z": -23.8
+        },
+        "boundsMax": {
+          "x": 7.8,
+          "y": 8.200001,
+          "z": 23.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 35000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "TrainStation01": {
+      "name": "TrainStation01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 25,
+          "depth": 14
+        },
+        "lotMeters": {
+          "width": 200,
+          "depth": 112
+        },
+        "flags": "RequireRoad, HasInsideRoom, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 199.6,
+          "y": 15.5280762,
+          "z": 111.6
+        },
+        "boundsMin": {
+          "x": -99.8,
+          "y": -1.62124634e-05,
+          "z": -55.8
+        },
+        "boundsMax": {
+          "x": 99.8,
+          "y": 15.5280762,
+          "z": 55.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 125000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "TrainStation02": {
+      "name": "TrainStation02",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 25,
+          "depth": 4
+        },
+        "lotMeters": {
+          "width": 200,
+          "depth": 32
+        },
+        "flags": "RequireRoad, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 199.6,
+          "y": 5.0,
+          "z": 31.6
+        },
+        "boundsMin": {
+          "x": -99.8,
+          "y": -4.643682,
+          "z": -15.8
+        },
+        "boundsMax": {
+          "x": 99.8,
+          "y": 5.0,
+          "z": 15.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, HasUndergroundElements, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 75000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "TrainStation03": {
+      "name": "TrainStation03",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 25,
+          "depth": 5
+        },
+        "lotMeters": {
+          "width": 200,
+          "depth": 40
+        },
+        "flags": "RequireRoad, HasInsideRoom, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 199.6,
+          "y": 10.0232525,
+          "z": 39.6
+        },
+        "boundsMin": {
+          "x": -99.8,
+          "y": -4.643681,
+          "z": -19.8
+        },
+        "boundsMax": {
+          "x": 99.8,
+          "y": 10.0232525,
+          "z": 19.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, HasUndergroundElements, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 100000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "TrainStationTerminus01": {
+      "name": "TrainStationTerminus01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 15,
+          "depth": 30
+        },
+        "lotMeters": {
+          "width": 120,
+          "depth": 240
+        },
+        "flags": "RequireRoad, HasInsideRoom, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 119.6,
+          "y": 10.07992,
+          "z": 239.6
+        },
+        "boundsMin": {
+          "x": -59.8,
+          "y": -0.00166463852,
+          "z": -119.8
+        },
+        "boundsMax": {
+          "x": 59.8,
+          "y": 10.07992,
+          "z": 119.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 125000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "TramDepot01": {
+      "name": "TramDepot01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 19,
+          "depth": 17
+        },
+        "lotMeters": {
+          "width": 152,
+          "depth": 136
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 151.6,
+          "y": 8.233643,
+          "z": 135.6
+        },
+        "boundsMin": {
+          "x": -75.8,
+          "y": -6.67572e-06,
+          "z": -67.8
+        },
+        "boundsMax": {
+          "x": 75.8,
+          "y": 8.233643,
+          "z": 67.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 100000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "TramStation01": {
+      "name": "TramStation01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 6,
+          "depth": 6
+        },
+        "lotMeters": {
+          "width": 48,
+          "depth": 48
+        },
+        "flags": "RequireRoad, LeftAccess, RightAccess, BackAccess, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 47.6,
+          "y": 13.9149818,
+          "z": 47.6
+        },
+        "boundsMin": {
+          "x": -23.8,
+          "y": -0.000860214233,
+          "z": -23.8
+        },
+        "boundsMax": {
+          "x": 23.8,
+          "y": 13.9149818,
+          "z": 23.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 80000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "TramStation02": {
+      "name": "TramStation02",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 6,
+          "depth": 6
+        },
+        "lotMeters": {
+          "width": 48,
+          "depth": 48
+        },
+        "flags": "RequireRoad, BackAccess, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 47.6,
+          "y": 13.9149818,
+          "z": 47.6
+        },
+        "boundsMin": {
+          "x": -23.8,
+          "y": -0.000860214233,
+          "z": -23.8
+        },
+        "boundsMax": {
+          "x": 23.8,
+          "y": 13.9149818,
+          "z": 23.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 80000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "TramStationTerminus01": {
+      "name": "TramStationTerminus01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 6,
+          "depth": 6
+        },
+        "lotMeters": {
+          "width": 48,
+          "depth": 48
+        },
+        "flags": "RequireRoad, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 47.6,
+          "y": 13.9149818,
+          "z": 47.6
+        },
+        "boundsMin": {
+          "x": -23.8,
+          "y": -0.005692959,
+          "z": -23.8
+        },
+        "boundsMax": {
+          "x": 23.8,
+          "y": 13.9149818,
+          "z": 23.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 80000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "TramwithParkingLot-diagonal": {
+      "name": "TramwithParkingLot-diagonal",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 6,
+          "depth": 6
+        },
+        "lotMeters": {
+          "width": 48,
+          "depth": 48
+        },
+        "flags": "RequireRoad, LeftAccess, RightAccess, BackAccess, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 47.6,
+          "y": 15.5098934,
+          "z": 47.6
+        },
+        "boundsMin": {
+          "x": -23.8,
+          "y": 0.0,
+          "z": -23.8
+        },
+        "boundsMax": {
+          "x": 23.8,
+          "y": 15.5098934,
+          "z": 23.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 30000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "TransformerStation01": {
+      "name": "TransformerStation01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 6,
+          "depth": 7
+        },
+        "lotMeters": {
+          "width": 48,
+          "depth": 56
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, RestrictedCar, HasLowVoltageNode, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 47.6,
+          "y": 22.7636719,
+          "z": 55.6
+        },
+        "boundsMin": {
+          "x": -23.8,
+          "y": 0.0,
+          "z": -27.8
+        },
+        "boundsMax": {
+          "x": 23.8,
+          "y": 22.7636719,
+          "z": 27.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 30000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "TransformerStation02": {
+      "name": "TransformerStation02",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 3,
+          "depth": 4
+        },
+        "lotMeters": {
+          "width": 24,
+          "depth": 32
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, RestrictedCar, HasLowVoltageNode, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 23.6,
+          "y": 13.2896757,
+          "z": 31.6
+        },
+        "boundsMin": {
+          "x": -11.8,
+          "y": 0.0,
+          "z": -15.8
+        },
+        "boundsMax": {
+          "x": 11.8,
+          "y": 13.2896757,
+          "z": 15.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 30000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "USSW_FireStation": {
+      "name": "USSW_FireStation",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 10,
+          "depth": 12
+        },
+        "lotMeters": {
+          "width": 80,
+          "depth": 96
+        },
+        "flags": "RequireRoad, LeftAccess, RightAccess, BackAccess, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 79.6,
+          "y": 12.0000019,
+          "z": 95.6
+        },
+        "boundsMin": {
+          "x": -39.8,
+          "y": -1.90734863e-06,
+          "z": -47.8
+        },
+        "boundsMax": {
+          "x": 39.8,
+          "y": 12.0000019,
+          "z": 47.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 2150000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "USSW_FireStation_Sub01": {
+      "name": "USSW_FireStation_Sub01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 7,
+          "depth": 6
+        },
+        "lotMeters": {
+          "width": 56,
+          "depth": 48
+        },
+        "flags": "NoRoadConnection, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 55.6,
+          "y": 9.03524,
+          "z": 47.6
+        },
+        "boundsMin": {
+          "x": -27.8,
+          "y": -1.90734863e-06,
+          "z": -23.8
+        },
+        "boundsMax": {
+          "x": 27.8,
+          "y": 9.03524,
+          "z": 23.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OwnerSide",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 240000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "USSW_PoliceStation": {
+      "name": "USSW_PoliceStation",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 8,
+          "depth": 10
+        },
+        "lotMeters": {
+          "width": 64,
+          "depth": 80
+        },
+        "flags": "RequireRoad, LeftAccess, RightAccess, BackAccess, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 63.6,
+          "y": 11.09947,
+          "z": 79.6
+        },
+        "boundsMin": {
+          "x": -31.8,
+          "y": -3.33786e-06,
+          "z": -39.8
+        },
+        "boundsMax": {
+          "x": 31.8,
+          "y": 11.09947,
+          "z": 39.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 280000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "WaterPumpingStation01": {
+      "name": "WaterPumpingStation01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 4,
+          "depth": 6
+        },
+        "lotMeters": {
+          "width": 32,
+          "depth": 48
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, RestrictedCar, HasWaterNode, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 31.6,
+          "y": 10.3396,
+          "z": 47.6
+        },
+        "boundsMin": {
+          "x": -15.8,
+          "y": -1.90734863e-06,
+          "z": -23.8
+        },
+        "boundsMax": {
+          "x": 15.8,
+          "y": 10.3396,
+          "z": 23.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, Shoreline, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "constructionCost": 25000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "Airport01": {
+      "name": "Airport01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 142,
+          "depth": 47
+        },
+        "lotMeters": {
+          "width": 1136,
+          "depth": 376
+        },
+        "flags": "RequireRoad, HasInsideRoom, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 1135.6,
+          "y": 34.7802734,
+          "z": 375.6
+        },
+        "boundsMin": {
+          "x": -567.8,
+          "y": -2.670288e-05,
+          "z": -187.8
+        },
+        "boundsMax": {
+          "x": 567.8,
+          "y": 34.7802734,
+          "z": 187.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 750000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "InternationalAirport01": {
+      "name": "InternationalAirport01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 170,
+          "depth": 158
+        },
+        "lotMeters": {
+          "width": 1360,
+          "depth": 1264
+        },
+        "flags": "RequireRoad, HasInsideRoom, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 1359.6,
+          "y": 82.32422,
+          "z": 1263.6
+        },
+        "boundsMin": {
+          "x": -679.8,
+          "y": -0.000221252441,
+          "z": -631.8
+        },
+        "boundsMax": {
+          "x": 679.8,
+          "y": 82.32422,
+          "z": 631.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, Unique, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 4000000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "WaveTerminalAirport01": {
+      "name": "WaveTerminalAirport01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 68,
+          "depth": 50
+        },
+        "lotMeters": {
+          "width": 544,
+          "depth": 400
+        },
+        "flags": "RequireRoad, HasInsideRoom, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 543.6,
+          "y": 43.0,
+          "z": 399.6
+        },
+        "boundsMin": {
+          "x": -271.8,
+          "y": 0.0,
+          "z": -199.8
+        },
+        "boundsMax": {
+          "x": 271.8,
+          "y": 43.0,
+          "z": 199.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, HasUndergroundElements, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 950000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "NA_AuroraAirport": {
+      "name": "NA_AuroraAirport",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 170,
+          "depth": 120
+        },
+        "lotMeters": {
+          "width": 1360,
+          "depth": 960
+        },
+        "flags": "RequireRoad, HasInsideRoom, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 1359.6,
+          "y": 104.0,
+          "z": 959.6
+        },
+        "boundsMin": {
+          "x": -679.8,
+          "y": -0.942173,
+          "z": -479.8
+        },
+        "boundsMax": {
+          "x": 679.8,
+          "y": 104.0,
+          "z": 479.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, Unique, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 4000000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "Harbor01": {
+      "name": "Harbor01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 38,
+          "depth": 11
+        },
+        "lotMeters": {
+          "width": 304,
+          "depth": 88
+        },
+        "flags": "RequireRoad, HasInsideRoom, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 303.6,
+          "y": 20.6411133,
+          "z": 87.6
+        },
+        "boundsMin": {
+          "x": -151.8,
+          "y": -1.71661377e-05,
+          "z": -43.8
+        },
+        "boundsMax": {
+          "x": 151.8,
+          "y": 20.6411133,
+          "z": 43.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, Shoreline, HasUndergroundElements, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 420000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "CargoHarbor01": {
+      "name": "CargoHarbor01",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 56,
+          "depth": 33
+        },
+        "lotMeters": {
+          "width": 448,
+          "depth": 264
+        },
+        "flags": "RequireRoad, RestrictedPedestrian, HasInsideRoom, RestrictedParking, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 447.6,
+          "y": 73.3652344,
+          "z": 263.6
+        },
+        "boundsMin": {
+          "x": -223.8,
+          "y": -7.793213,
+          "z": -131.8
+        },
+        "boundsMax": {
+          "x": 223.8,
+          "y": 73.3652344,
+          "z": 131.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, Shoreline, HasUndergroundElements, SubNetSnap",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "constructionCost": 490000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "CargoHarbor01 Warehouses": {
+      "name": "CargoHarbor01 Warehouses",
+      "type": "BuildingPrefab",
+      "locked": false,
+      "building": {
+        "lotCells": {
+          "width": 19,
+          "depth": 13
+        },
+        "lotMeters": {
+          "width": 152,
+          "depth": 104
+        },
+        "flags": "NoRoadConnection, RestrictedPedestrian, RestrictedCar, HasInsideRoom, RestrictedParking, RestrictedTrack, CanBeRoadSide"
+      },
+      "geometry": {
+        "size": {
+          "x": 151.6,
+          "y": 14.3969727,
+          "z": 103.6
+        },
+        "boundsMin": {
+          "x": -75.8,
+          "y": -7.62939453e-06,
+          "z": -51.8
+        },
+        "boundsMax": {
+          "x": 75.8,
+          "y": 14.3969727,
+          "z": 51.8
+        }
+      },
+      "placement": {
+        "flags": "RoadSide, OnGround, OwnerSide, Floating",
+        "offset": {
+          "x": 0.0,
+          "y": 3.0,
+          "z": 0.0
+        },
+        "constructionCost": 100000
+      },
+      "network": null,
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "Double Train Track": {
+      "name": "Double Train Track",
+      "type": "TrackPrefab",
+      "locked": false,
+      "building": null,
+      "geometry": null,
+      "placement": null,
+      "network": {
+        "layers": "TrainTrack",
+        "connectsTo": "TrainTrack, Pathway",
+        "width": 12.0,
+        "maxSlope": 0.2,
+        "elevationRange": {
+          "min": -50.0,
+          "max": 50.0
+        },
+        "elevatedSpanLength": 80.0,
+        "segmentLength": {
+          "min": 0.0,
+          "max": 300.0
+        }
+      },
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "Double Subway Track": {
+      "name": "Double Subway Track",
+      "type": "TrackPrefab",
+      "locked": false,
+      "building": null,
+      "geometry": null,
+      "placement": null,
+      "network": {
+        "layers": "SubwayTrack",
+        "connectsTo": "SubwayTrack",
+        "width": 12.0,
+        "maxSlope": 0.2,
+        "elevationRange": {
+          "min": -50.0,
+          "max": 50.0
+        },
+        "elevatedSpanLength": 80.0,
+        "segmentLength": {
+          "min": 0.0,
+          "max": 300.0
+        }
+      },
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    },
+    "Double Tram Track": {
+      "name": "Double Tram Track",
+      "type": "TrackPrefab",
+      "locked": false,
+      "building": null,
+      "geometry": null,
+      "placement": null,
+      "network": {
+        "layers": "TramTrack",
+        "connectsTo": "TramTrack",
+        "width": 8.0,
+        "maxSlope": 0.2,
+        "elevationRange": {
+          "min": -50.0,
+          "max": 50.0
+        },
+        "elevatedSpanLength": 80.0,
+        "segmentLength": {
+          "min": 0.0,
+          "max": 200.0
+        }
+      },
+      "note": "lot = the building's footprint in 8 m cells (x = width along its front, depth = z); placement flags tell where it can go (Shoreline = on the water's edge, use cs2_place_shoreline)."
+    }
+  },
+  "existingLines": [
+    {
+      "type": "tram",
+      "stops": 2,
+      "vehicles": 1,
+      "passengersOnBoard": 0
+    },
+    {
+      "type": "bus",
+      "stops": 2,
+      "vehicles": 3,
+      "passengersOnBoard": 0
+    },
+    {
+      "type": "metro",
+      "stops": 2,
+      "vehicles": 1,
+      "passengersOnBoard": 0
+    },
+    {
+      "type": "train",
+      "stops": 2,
+      "vehicles": 1,
+      "passengersOnBoard": 0
+    },
+    {
+      "type": "train",
+      "stops": 2,
+      "vehicles": 6,
+      "passengersOnBoard": 1
+    }
+  ]
+}

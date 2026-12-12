@@ -1,0 +1,160 @@
+{
+  "types": {
+    "快速路": {
+      "survey": "先画两端对外联系和主要出行方向，沿主线标出每一处进、出与必须换道的位置。",
+      "alternatives": "出入口少且间距充裕时用分离双幅加定向匝道；相邻出入口交织时比较合并出入口、平行集散道与匝道立体交叉。",
+      "layout": "按行驶方向先标出出口出口端、入口汇入端和减速排队空间，再画连续主线；街坊出入口接辅路。",
+      "acceptance": "模拟下游信号排队，观察队尾是否退到主线，同时跟一辆过境车核对主线连续性。",
+      "source": "https://highways.dot.gov/field-offices/missouri/interchange-design-promptlist"
+    },
+    "高架": {
+      "survey": "沿走廊取地面纵断面，标出桥头坡脚、被跨道路、河岸、站台和保留的街道视廊。",
+      "alternatives": "既有干路走廊比较中央单幅与分离双幅；滨水地段比较退到岸线内侧与仅在冲突处抬高。",
+      "layout": "在平面图上同时放置主线、双侧辅路、双向各一进一出和桥下横街。主线连续跨越，地面信号服务辅路和横街。先定桥下慢行线与墩位，再决定跨径，检查匝道和辅路之间的储车空间。",
+      "acceptance": "逐跨查下层行车带、墩边和梁底；在下层行驶方向与街面各看一次，记录被树冠或上层桥面遮住的点。",
+      "source": "https://www.lta.gov.sg/content/ltagov/en/upcoming_projects/road_commuter_facilities/north_south_corridor.html"
+    },
+    "主干道": {
+      "survey": "把公交站、换乘点、学校、装卸口和高峰转向量画在街道两侧，找出真正需要过街的位置。",
+      "alternatives": "公交需求集中时比较专用道与站点局部绕行；有连续商铺时用后街装卸；有重左转时单设储车段。",
+      "layout": "断面先留连续人行道和公交空间，再分直行与转向车道。站位比较路口前后，保证行人从两侧都能抵达站台。",
+      "acceptance": "从住宅跟到站台，从商铺跟到装卸口；记录公交停站后车流能否通过、左转队尾是否堵上游路口。",
+      "source": "https://www.nycstreetdesign.info/about/street-design-policy"
+    },
+    "核心区路网": {
+      "survey": "在底图分别标出过境、到达、公交换乘、步行与配送，再找出被干路切开的街坊。",
+      "alternatives": "比较外围分流加内部细街网与两条平行分向干路；沿地铁站布置公交主轴，在街坊边缘安排停车入口。",
+      "layout": "先画边界分配道路和跨区通道，再补横街、步行捷径、后勤入口与应急替代路径。塔楼前场和公园入口留在连续步行面。",
+      "acceptance": "抽查边界到车库、站点到办公楼、货运到后门三类路径；关闭一个入口做替代路径推演，再看两个相邻节点是否同时排队。",
+      "source": "https://www.nycstreetdesign.info/about/street-design-policy"
+    },
+    "多层立体公路": {
+      "survey": "列出所有入口到出口及主次流向，画冲突矩阵；先为大流量方向找连续切线，再分配层位。",
+      "alternatives": "先比较两层与局部第三层。转向跨过主线才升层；可用定向匝道或短联络道消除交织，保留自然地形的有效高差。",
+      "layout": "以最低通行层为基准，从净距和梁厚推上层标高，再向两端倒算坡长。比较匝道弧线、桥墩、坡脚及外接段共同占地。",
+      "acceptance": "逐向跟踪同一车辆与车道；排除借对幅折返。逐层回读实际曲线、局部纵坡、汇流切线和最不利交越。",
+      "source": "https://highways.dot.gov/field-offices/missouri/interchange-design-promptlist"
+    },
+    "下沉式快速路": {
+      "survey": "采样道路中心、两级墙脚、槽顶和两侧辅路。沿线找出能接回城市路网的横街、干燥的坡口和排水低点。",
+      "alternatives": "比较敞口双侧挡墙、横街短盖板、带采光口的分段覆盖。标出各段覆盖长度和两侧坡顶用地。",
+      "layout": "主线连续下穿，左、右各布辅路；每个方向均有驶出和驶入。槽底、下层挡墙、退台、上层挡墙、盖板和地面步道逐层定标高。",
+      "acceptance": "沿车道检查墙面和盖板的实体、墩位、局部坡度和最小净空。从主线低视点、横断面和地面路口核验遮盖与采光关系。",
+      "source": "references/viaduct-open-cut.md"
+    },
+    "隧道": {
+      "survey": "比较地表、水面、地下轨道及管线，从两端向中段布置纵断面，沿洞口和引坡单独采样水深。",
+      "alternatives": "短距离优先比较明挖加盖与敞口路堑；长距离比较隧道线路、两端洞口可见距离及干燥接地位置。",
+      "layout": "依次建立地面接线、洞口引坡、地下连续段、另一侧引坡和接线。保持线形连续，在入地前完成分流。",
+      "acceptance": "逐段核验原生 Tunnel 标记、双向车道和洞口拓扑；分别记录路面埋深、拱顶覆土和最低净空。检查两端水深和地面交叉设施。",
+      "source": "references/viaduct-open-cut.md"
+    },
+    "中式主辅路": {
+      "survey": "标出街坊门口、公交站、慢行过街线、车流去向和用地边界。分别量直段和内弯处的可用宽度。",
+      "alternatives": "连续商业界面可设连续辅路，孤立地块用局部辅路，共用背街出入口可减少主路开口。",
+      "layout": "从街边向中心排人行、骑行、辅路、侧分带、主路和中央分隔带。平交干道在中央组织信号十字，快速路主线跨越横街。",
+      "construction": [
+        "先铺主线，再用平行模式定辅路线位；中心距按两幅道路半宽加侧分带净宽计算。在弯道内侧和公交站重新量距。",
+        "沿行驶方向铺单向辅路。常规路口让转向车辆提前驶出，穿过路口后再设回主路入口。保证辅路上有减速、选道和排队空间；相邻开口太近就合并。",
+        "沿街门口优先接辅路或背街。步道连续经过小开口；右转与过街冲突集中时比较信号控制和取消自由右转。长段统一树种和株距，分流鼻、横道前换低植。"
+      ],
+      "acceptance": "分别追踪主线直行、主转辅、辅回主、沿街配送和行人过街。繁忙时段记录队尾是否退到分流鼻。",
+      "drawings": [
+        "出入口和占地总图",
+        "慢行与主辅横断面",
+        "分合流及储车详图",
+        "公交和行人路径"
+      ],
+      "sources": [
+        "https://www.gov.cn/zhengce/zhengceku/202511/P020251128452141264004.pdf",
+        "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3162/site/attach/0/c97bdcad69d94c919f68903fcbd0a21e.pdf",
+        "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools"
+      ],
+      "fieldGuide": "references/frontage-roundabout-street-end.md",
+      "source": "https://www.gov.cn/zhengce/zhengceku/202511/P020251128452141264004.pdf"
+    },
+    "环岛": {
+      "survey": "按进口记录转向、行人、公交货车和排队，画出社区入口和行人实际想走的线路。",
+      "alternatives": "低速且各进口流量接近时先试单车道环岛。主流压住次流、人流密集或下游排队退入环道时，与信号十字比较。",
+      "layout": "右行交通采用逆时针环行、入环让行。进口偏转引导减速，分流岛分开进出车流。外围过街后退，留出等候空间。",
+      "construction": [
+        "先将支路接成同一个原生交点，在道路菜单选择环岛尺寸点交点，预览自动生成的车道。先试能容纳最大常用车辆的紧凑方案。",
+        "从每条进口检查直穿轨迹和让行视线。结合公交或货车扫过的范围调整进口；多车道需能在入环前选道并顺畅到达对应出口。",
+        "中心选一种主景，外围用低植保留视线。人行线接回各街角，步行者无需穿过中心岛。"
+      ],
+      "acceptance": "逐进口核验各出口、让行和外围过街；比较相同需求下的最长队列，特别检查次要进口饥饿和下游回堵。",
+      "drawings": [
+        "各进口转向需求",
+        "偏转与占地",
+        "最大车辆扫掠及出口车道",
+        "外围慢行"
+      ],
+      "sources": [
+        "https://highways.dot.gov/safety/other/older-road-user/handbook-designing-roadways-aging-population/chapter-7-intersections",
+        "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools"
+      ],
+      "fieldGuide": "references/frontage-roundabout-street-end.md",
+      "source": "https://highways.dot.gov/safety/other/older-road-user/handbook-designing-roadways-aging-population/chapter-7-intersections"
+    },
+    "道路末端": {
+      "survey": "区分永久终点与未来延伸，标出末端宽深、最大服务车辆、行人目的地和街道轴线的视线落点。",
+      "alternatives": "住宅短街用紧凑树池回车头；狭窄服务巷比较锤头和绕街坊小循环；滨水让机动车提前收住，步行继续；临时尽端给未来延伸留直线。",
+      "layout": "把回转面积偏向服务侧，将另一侧连成完整步道或口袋公园。树、亭或水面落在街道轴线上，装卸和等候避开回转轨迹。",
+      "construction": [
+        "在道路菜单 Cul-de-sacs 将沥青、草地或树池型放在末端节点预览。按最大常用车辆确定最小可用尺寸；有频繁货运时优先留净装卸面。",
+        "从尽端接短径到邻街或滨水步道，检查两端是否吸附。锤头方案要实测游戏车辆的掉头行为，失败时改接小循环。",
+        "永久末端以一种主景收束，铺装边缘与街缘对齐。座椅和灯放在回车包络外；预留延伸段用草地或可移除设施。"
+      ],
+      "acceptance": "跟踪收运或配送车辆驶入、掉头、驶出，再跟行人走到邻街。检查停车、装卸和景观设施是否侵占回转区。",
+      "drawings": [
+        "用地及预留轴线",
+        "回转与装卸包络",
+        "步行续接",
+        "街道视点与景观收头"
+      ],
+      "sources": [
+        "https://www.paradoxinteractive.com/games/cities-skylines-ii/news/detailers-patch-2",
+        "https://lhsr.sh.gov.cn/lhgl/20220112/c65e0d89-5105-4523-9156-45c52ee003fd.html"
+      ],
+      "fieldGuide": "references/frontage-roundabout-street-end.md",
+      "source": "https://www.paradoxinteractive.com/games/cities-skylines-ii/news/detailers-patch-2"
+    },
+    "BRT专用走廊": {
+      "fieldGuide": "references/brt-bus-taxi.md",
+      "survey": "在底图标公交车场、实际站口、横街冲突、专用道与混行接回节点。取跨线点地面和上下两层实际标高。",
+      "alternatives": "比较主干道中置、离街独立通道和局部高架。按全幅净宽、预留坡长、站台与步骤用地选择。",
+      "layout": "连续专用段优先双向，窄段或分离桥考虑单向双幅。换乘处留能停靠的站宽，并在高架站标出地面接入。支线在高架主线顺势分合，普通道路上的出租候车错开停靠带。",
+      "acceptance": "验证真实停靠面、桥梁截面、纵坡和跨线净空；将道路拓扑、公交调度、实车经过和实际换乘分别记录。",
+      "source": "https://brtguide.itdp.org/branch/master/guide/roadway-and-station-configurations/roadway-configurations",
+      "drawings": [
+        "地面与高架备选及占地",
+        "主路、公交道与平台横断面",
+        "高架主线、支路坡道和过街详图",
+        "公交站、出租候客与换乘步行"
+      ]
+    },
+    "轨道走廊": {
+      "fieldGuide": "references/rail-network-studio.md",
+      "survey": "实测轨道端口、既有线的实际高程、站台与车场。画地区干线、车辆段出入、对外和市内接驳。",
+      "alternatives": "比较混合贯通、独立绕行、分层交越和终点折返；地铁考虑换乘净步程，电车考虑会车和路口停等。",
+      "layout": "从站台实际曲线和出车点倒推咽喉；高架跨越和隧道剖面独立检查，站台避开陡坡。",
+      "acceptance": "验实际节点、局部坡度、交越净空、驶入与返回。线路、车辆分配、现场实际载客分别记录。",
+      "source": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202111/t20211124_2543352.html",
+      "drawings": [
+        "站场出入口与路权总图",
+        "交越净空和坡道纵剖",
+        "站台进路与首末站折返",
+        "站内换乘路径"
+      ]
+    }
+  },
+  "conditions": {
+    "用地紧张": "把坡脚、匝道、桥墩和外接段纳入同一用地边界。先合并功能重复的匝道，再比较占地；曲率与净空列为独立约束。",
+    "沿河": "将滨水步道作为连续控制线；把落地匝道和装卸集中到内侧，选两个岸边视点检查桥体遮挡。",
+    "邻铁路": "先查铁路占用宽度、标高与电气设施，再定交角和桥墩禁放区。分别沿轨道与道路检查。",
+    "公交优先": "先定站位和换乘步行线，再分配断面。模拟停站与相邻右转、装卸竞争路权的情形。",
+    "货运集中": "把园区大门接到集散道路，标明重车转弯轨迹与门前排队长度；复核回堵和沿途坡度。",
+    "地形起伏": "沿主线及两个备选坡脚取高程。比较顺坡绕行、局部架桥和短隧道，检查坡顶坡底的曲线变化。",
+    "出入口密集": "沿行车方向编号出入口并标记连续换道，比较先出后入、共用出入口和集散道；验证末端有足够储车空间。"
+  }
+}

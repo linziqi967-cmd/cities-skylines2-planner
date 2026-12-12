@@ -1,0 +1,20 @@
+{
+  "name": "cities2-local",
+  "interface": {
+    "displayName": "天际线2本地插件"
+  },
+  "plugins": [
+    {
+      "name": "cities-skylines2-planner",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cities-skylines2-planner"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

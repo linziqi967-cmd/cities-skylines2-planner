@@ -1,0 +1,1273 @@
+{
+  "schema": "cs2-road-design-knowledge/v1",
+  "version": "2026.11.18.1",
+  "updatedAt": "2026-11-18",
+  "scope": "用于CS2方案学习、设计取舍与检查；现实方法与游戏实测分开。审美条目是注明来源的综合判断，没有宣称完成全部视频观看或工程校核。",
+  "sources": [
+    {
+      "id": "nacto-streets",
+      "title": "NACTO Urban Street Design Guide",
+      "url": "https://nacto.org/publication/urban-street-design-guide/",
+      "kind": "professional_guide",
+      "access": "正文与目录已读取",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "nacto-speed",
+      "title": "NACTO Design Speed",
+      "url": "https://nacto.org/publication/urban-street-design-guide/design-controls/design-speed/",
+      "kind": "professional_guide",
+      "access": "正文已读取",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "nacto-corner",
+      "title": "NACTO Corner Radii",
+      "url": "https://nacto.org/publication/urban-street-design-guide/intersection-design-elements/corner-radii/",
+      "kind": "professional_guide",
+      "access": "正文已读取",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "fhwa-access",
+      "title": "FHWA Corridor Access Management",
+      "url": "https://highways.fhwa.dot.gov/safety/intersection-safety/cam",
+      "kind": "agency",
+      "access": "发布机构正文已读取",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "fhwa-roundabouts",
+      "title": "FHWA Roundabouts",
+      "url": "https://highways.fhwa.dot.gov/safety/proven-safety-countermeasures/roundabouts",
+      "kind": "agency",
+      "access": "发布机构正文已读取；交通方向按场景调整",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "massdot-interchanges",
+      "title": "MassDOT Chapter 7 Interchanges",
+      "url": "https://www.mass.gov/info-details/pddg-chapter-7-interchanges",
+      "kind": "agency",
+      "access": "车道平衡、辅助车道及交织章节已读取",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "shanghai-walk",
+      "title": "上海市慢行交通规划设计导则发布说明",
+      "url": "https://jtw.sh.gov.cn/xydt/20210907/07a0b45326a240fcb89a78e72ac50c24.html",
+      "kind": "agency",
+      "access": "官方发布说明已读取；未宣称读完导则全文",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "beijing-streets",
+      "title": "北京街道更新治理城市设计导则发布说明",
+      "url": "https://www.beijing.gov.cn/ywdt/gzdt/202007/t20200720_1951859.html",
+      "kind": "agency",
+      "access": "官方说明已读取；非全文规范检索",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "game-roads",
+      "title": "CS2 Official Road Tools",
+      "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/road-tools",
+      "kind": "game_official",
+      "access": "正文已读取；早期介绍，细节以本机版本为准",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "game-traffic",
+      "title": "CS2 Official Traffic AI",
+      "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/features/traffic-ai",
+      "kind": "game_official",
+      "access": "正文已读取；不替代本机运行测试",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "game-bridges",
+      "title": "CS2 Bridges & Ports: Bridges",
+      "url": "https://www.paradoxinteractive.com/games/cities-skylines-ii/news/bridges-and-ports-dev-diary-bridges",
+      "kind": "game_official",
+      "access": "正文已读取",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "cpp-sb22",
+      "title": "City Planner Plays: How to fix gridlock like a professional city planner! | SB 22",
+      "url": "https://www.youtube.com/watch?v=7tth1EvuPrM",
+      "kind": "creator_game",
+      "access": "已取得自动英文字幕；阅读04:23–07:28、15:58–17:27、45:55–47:14等关键段落；未逐帧看完整片",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "ben-profile",
+      "title": "citybuilderben: Japanese Road Systems",
+      "url": "https://citybuilderben.com/dispatch/japanese-road-systems-cs2/",
+      "kind": "creator_game",
+      "access": "作者全文与对比图已查看；部分地域及法律概括不作为事实规则采纳",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "ben-station",
+      "title": "citybuilderben: Japanese cities in CS2",
+      "url": "https://citybuilderben.com/engineering/japanese-city-cities-skylines-2/",
+      "kind": "creator_game",
+      "access": "作者规划教程已读取；风格参考而非日本城市的统一规则",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "infrastructurist",
+      "title": "Infrastructurist: Realistic tram neighborhood and highway interchanges",
+      "url": "https://www.youtube.com/watch?v=D7-ifqC9SdE",
+      "kind": "creator_game",
+      "access": "读到作者索引简介与作品主题；未取得解说字幕，分析仅限主题，不声称细部观看",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "bicycledutch",
+      "title": "Bicycle Dutch: Junction design in the Netherlands",
+      "url": "https://bicycledutch.wordpress.com/2014/02/23/junction-design-in-the-netherlands/",
+      "kind": "creator_real",
+      "access": "作者图文解释已读取；路口图单独加载超时，不声称已看完整视频",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "times-square",
+      "title": "Snøhetta: Times Square",
+      "url": "https://www.snohetta.com/projects/times-square",
+      "kind": "designer_project",
+      "access": "设计团队正文与实景图已查看",
+      "checkedDate": "2026-11-18"
+    },
+    {
+      "id": "bicycle-snake",
+      "title": "Dissing+Weitling: Bicycle Snake",
+      "url": "https://www.dissingweitling.com/en/project/bicycle-snake",
+      "kind": "designer_project",
+      "access": "设计团队正文已读取；曲率与结构分析以其说明为依据",
+      "checkedDate": "2026-11-18"
+    }
+  ],
+  "rules": [
+    {
+      "id": "P01",
+      "topic": "planning",
+      "title": "先定义道路角色",
+      "principle": "通行、沿线访问与公共空间需要有意识地取舍；道路等级不由车道数单独决定。",
+      "gameApplication": "先标注跨区、片区集散和临街服务角色，再选资产。",
+      "verify": "查看实际流向，确认住宅支路未被当成跨区捷径。",
+      "sourceIds": [
+        "nacto-streets",
+        "cpp-sb22"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "P02",
+      "topic": "planning",
+      "title": "出入口管理",
+      "principle": "每个沿线开口和路口都可能增加冲突与干扰。",
+      "gameApplication": "主要通行走廊减少随意接入，临街需求可用支路或合理辅助系统处理。",
+      "verify": "核对出入口位置、绕行和服务车辆路径，不能只删连接。",
+      "sourceIds": [
+        "fhwa-access"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "interchange"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "P03",
+      "topic": "planning",
+      "title": "慢行网络连续",
+      "principle": "步行和骑行应形成连续网络，并与公交接驳。",
+      "gameApplication": "道路变宽、跨河或过铁路时，专门检查步行和骑行是否断开。",
+      "verify": "测试居住区至车站、学校和商业的实际路径。",
+      "sourceIds": [
+        "shanghai-walk",
+        "bicycledutch"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "P04",
+      "topic": "planning",
+      "title": "用地与交通一起规划",
+      "principle": "道路形态应回应周边活动和空间环境。",
+      "gameApplication": "站点、产业、商业及住宅有不同客货需求；先识别目的地。",
+      "verify": "检查货运是否无必要穿越居住街，站点是否可步行到达。",
+      "sourceIds": [
+        "nacto-streets",
+        "ben-station"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "P05",
+      "topic": "planning",
+      "title": "按实际地形选择线路",
+      "principle": "让交通线位与地形、水系和街区结构协调，是本库的设计综合建议。",
+      "gameApplication": "比较沿谷、沿等高线、跨河与隧道方案的长度、坡道和占地。",
+      "verify": "查看地形剖面、两端接地及对城市空间的切割。",
+      "sourceIds": [
+        "bicycle-snake",
+        "game-roads"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "mountain",
+        "riverfront",
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "P06",
+      "topic": "planning",
+      "title": "分期而非一次铺满",
+      "principle": "街道可通过阶段性改造逐步完善。",
+      "gameApplication": "预留可扩展走廊和关键连接，先处理瓶颈再补细节。",
+      "verify": "每阶段保存快照，并与相同模拟条件下的基线比较。",
+      "sourceIds": [
+        "nacto-streets",
+        "cpp-sb22"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "G01",
+      "topic": "geometry",
+      "title": "目标速度与环境相符",
+      "principle": "街道几何会影响行驶行为，不只靠限速标识。",
+      "gameApplication": "生活街控制道路尺度和转角；快速道路保持清晰线形与访问控制。",
+      "verify": "检查驾驶视角和过街距离，并观察游戏实际行为。",
+      "sourceIds": [
+        "nacto-speed"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "G02",
+      "topic": "geometry",
+      "title": "路口转角兼顾行人与车辆",
+      "principle": "更大的路缘转角并非永远更好，要兼顾转弯车辆与过街暴露。",
+      "gameApplication": "在游戏里保留公交和服务车辆所需空间，同时避免无理由巨型路口。",
+      "verify": "核对转弯车道、斑马线位置和行人路径。",
+      "sourceIds": [
+        "nacto-corner"
+      ],
+      "objects": [
+        "corridor",
+        "junction"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "G03",
+      "topic": "geometry",
+      "title": "连续的平面与纵向线形",
+      "principle": "本库把连续曲率、平滑高程过渡作为审美与可读性的综合检查项。",
+      "gameApplication": "避免短促反向弯、桥头突折、无用途起伏；用多视角检查。",
+      "verify": "沿道路移动镜头，查看曲线接点与桥头坡折。",
+      "sourceIds": [
+        "bicycle-snake"
+      ],
+      "objects": [
+        "corridor",
+        "bridge",
+        "interchange"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "G04",
+      "topic": "geometry",
+      "title": "标高不等于净空",
+      "principle": "工具标高、地形高程和桥下实际净空是不同量。",
+      "gameApplication": "根据道路和地形回读高度，另检桥下道路、铁路或航道。",
+      "verify": "核对桥面底部、桥墩及下穿对象；不能只看输入e1/e2。",
+      "sourceIds": [
+        "game-roads",
+        "game-bridges"
+      ],
+      "objects": [
+        "bridge",
+        "interchange"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "G05",
+      "topic": "geometry",
+      "title": "同宽道路可以有不同功能",
+      "principle": "宽度相同不保证车道、停车、分隔带或通行类型相同。",
+      "gameApplication": "选资产前查prefab详情、卡片说明和方向；自定义编号不得猜测。",
+      "verify": "核对方向与道路横断面，而非只比较宽度。",
+      "sourceIds": [
+        "ben-profile",
+        "game-roads"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "J01",
+      "topic": "junction",
+      "title": "先连接再控制",
+      "principle": "视觉相交并不证明同一节点可通。",
+      "gameApplication": "用cs2_road_graph检查节点，再设置路口控制。",
+      "verify": "端点共享节点；逐个确认需要的转向方向。",
+      "sourceIds": [
+        "game-roads"
+      ],
+      "objects": [
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "J02",
+      "topic": "junction",
+      "title": "保护设施要有可用路径",
+      "principle": "保护岛的外形只是设计结果，不能替代连续骑行路径与合适停车线。",
+      "gameApplication": "借鉴保护式路口时检查绕行曲线、斑马线和等待空间。",
+      "verify": "确认骑行线未在路口消失，且游戏车道连接与装饰一致。",
+      "sourceIds": [
+        "bicycledutch"
+      ],
+      "objects": [
+        "junction"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "J03",
+      "topic": "junction",
+      "title": "环岛有适用条件",
+      "principle": "环岛通过入口减速与让行组织交通，不保证所有流向条件下最好。",
+      "gameApplication": "比较信号、让行和环岛，检查不均衡流量与行人影响。",
+      "verify": "观察入口排队、出口溢出和绕行；不能把环岛当通用解法。",
+      "sourceIds": [
+        "fhwa-roundabouts",
+        "game-traffic"
+      ],
+      "objects": [
+        "junction",
+        "interchange"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "J04",
+      "topic": "junction",
+      "title": "删除过街点要补连续路线",
+      "principle": "这是本库对作品迁移的限制：不能因视频中删横道便全城照做。",
+      "gameApplication": "若取消横道，先保证合理的替代步行路线和站点接驳。",
+      "verify": "验证实际步行距离、连通和过街目的地。",
+      "sourceIds": [
+        "shanghai-walk",
+        "cpp-sb22"
+      ],
+      "objects": [
+        "junction",
+        "corridor"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "I01",
+      "topic": "interchange",
+      "title": "车道平衡需看具体分流合流",
+      "principle": "主线和匝道车道需协调，不能只套“入口加一、出口减一”口诀。",
+      "gameApplication": "明确出口专用、继续主线和辅助车道，再检查游戏生成的连接。",
+      "verify": "看分合流前后车道与强制换道位置；不用简单算术替代验证。",
+      "sourceIds": [
+        "massdot-interchanges"
+      ],
+      "objects": [
+        "interchange"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "I02",
+      "topic": "interchange",
+      "title": "识别短交织",
+      "principle": "入口后紧接出口会使车辆集中换道。",
+      "gameApplication": "比较调整匝道顺序、延长交织区、集散或分离方案。",
+      "verify": "检查换道需求、流量与排队位置；不搬用现实固定米数。",
+      "sourceIds": [
+        "massdot-interchanges"
+      ],
+      "objects": [
+        "interchange"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "I03",
+      "topic": "interchange",
+      "title": "先选适合的规模",
+      "principle": "对称、大型、全互通并不必然符合实际需求。",
+      "gameApplication": "先画需要的转向关系，再比较菱形、部分苜蓿叶、喇叭等方案。",
+      "verify": "核对每一必要运动与占地，避免多建无需求匝道。",
+      "sourceIds": [
+        "cpp-sb22",
+        "massdot-interchanges"
+      ],
+      "objects": [
+        "interchange"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "I04",
+      "topic": "interchange",
+      "title": "出口回堵要看地面节点",
+      "principle": "立交主线畅通不代表出口有储车和疏解能力。",
+      "gameApplication": "把匝道末端与邻近路口一起检查，预留合理过渡。",
+      "verify": "观察队尾是否回溢主线及地面道路能否接收。",
+      "sourceIds": [
+        "massdot-interchanges"
+      ],
+      "objects": [
+        "interchange"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "B01",
+      "topic": "bridge",
+      "title": "桥梁体系与交通层匹配",
+      "principle": "双层桥、铁路桥、步行桥不能只按外观互换。",
+      "gameApplication": "逐层检查网络类型、方向、端点与桥头坡道。",
+      "verify": "全部交通层都回读连接；桥面截图只是其中一项证据。",
+      "sourceIds": [
+        "game-bridges"
+      ],
+      "objects": [
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "B02",
+      "topic": "bridge",
+      "title": "开合桥影响道路运行",
+      "principle": "官方说明开合桥在特定航道条件下开启并暂停路面交通。",
+      "gameApplication": "把船舶频次及桥头排队纳入方案；不能把它当始终畅通的桥。",
+      "verify": "分别观察船舶触发、桥面清空和道路恢复。",
+      "sourceIds": [
+        "game-bridges"
+      ],
+      "objects": [
+        "bridge"
+      ],
+      "scenarios": [
+        "riverfront",
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "B03",
+      "topic": "aesthetics",
+      "title": "结构轻重与环境协调",
+      "principle": "采用单一清楚的桥梁语言，减少不必要的视觉重量，是从作品提炼的审美建议。",
+      "gameApplication": "桥型、墩位、栏杆和引桥尽量成体系；地标集中而非每桥都复杂。",
+      "verify": "从城市远景、水岸和桥面三个尺度检查。",
+      "sourceIds": [
+        "bicycle-snake"
+      ],
+      "objects": [
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "M01",
+      "topic": "multimodal",
+      "title": "公交接驳先于装饰",
+      "principle": "站前组织和连续步行网络应先确定。",
+      "gameApplication": "规划车站、公交、出租与步行入口，再选择广场、树阵和道路。",
+      "verify": "检查换乘路径、入口冲突与服务车辆可达。",
+      "sourceIds": [
+        "ben-station",
+        "shanghai-walk"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "station",
+        "urban_center",
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "M02",
+      "topic": "multimodal",
+      "title": "停车是完整系统",
+      "principle": "去掉路边停车后仍需处理目的地停车与其他出行选择。",
+      "gameApplication": "按片区安排停车、步行和公交，不把禁停当万能治堵。",
+      "verify": "检查车辆是否绕行找位、目的地可达和步行距离。",
+      "sourceIds": [
+        "game-traffic",
+        "ben-profile"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "M03",
+      "topic": "multimodal",
+      "title": "先保障人行净通道",
+      "principle": "树木、座椅与设施带不应挤掉主要步行空间。",
+      "gameApplication": "保持通行走廊连续，把装饰安排在适合的边缘或节点。",
+      "verify": "用行人高度看车站口、转角和狭窄路段。",
+      "sourceIds": [
+        "nacto-streets",
+        "times-square"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "S01",
+      "topic": "services",
+      "title": "养护可达性属于路网设计",
+      "principle": "预算和摆放建筑不保证车辆能到达所有道路。",
+      "gameApplication": "检查养护站出入口、单向绕行及服务范围。",
+      "verify": "读取服务状态并实际观察派车；零车流不能当运营通过。",
+      "sourceIds": [
+        "game-traffic"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "industrial",
+        "suburb",
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "S02",
+      "topic": "services",
+      "title": "区分道路养护和停车",
+      "principle": "道路修复、除雪与事故清理和停车供给是不同需求。",
+      "gameApplication": "分别配置养护、停车和应急通达，核对各自资产用途。",
+      "verify": "服务建筑各自回读，不能用同一数量指标代替。",
+      "sourceIds": [
+        "game-roads",
+        "game-traffic"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "A01",
+      "topic": "aesthetics",
+      "title": "先做空间秩序再加装饰",
+      "principle": "本库审美建议：道路方向、街墙、树阵和铺装共同构图，细节服从整体。",
+      "gameApplication": "先修好节点与边界，再放路灯、标牌、绿化和贴花。",
+      "verify": "俯视检查整体秩序，街景检查尺度与遮挡。",
+      "sourceIds": [
+        "times-square",
+        "beijing-streets"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "A02",
+      "topic": "aesthetics",
+      "title": "留白与连续铺装",
+      "principle": "公共空间可以通过删减杂乱设施、统一地面获得清晰度。",
+      "gameApplication": "繁忙节点少做重复装饰，留下看得懂且可行走的空间。",
+      "verify": "查看站口、广场、转角是否被道具堆满。",
+      "sourceIds": [
+        "times-square"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "A03",
+      "topic": "aesthetics",
+      "title": "本土性来自系统",
+      "principle": "区域感不仅是建筑皮肤，还包括街块尺度、停车方式和交通组织。",
+      "gameApplication": "根据场所统一道路断面、标线、停车及建筑退界。",
+      "verify": "检查同一街区是否混用互相矛盾的视觉与交通逻辑。",
+      "sourceIds": [
+        "ben-profile",
+        "ben-station"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "A04",
+      "topic": "aesthetics",
+      "title": "避免无理由的对称和曲线",
+      "principle": "本库从案例归纳：功能、地形与城市肌理可以支持不对称；曲线也应有动线依据。",
+      "gameApplication": "立交不强求每方向一致；河谷路线不为好看而反复蛇行。",
+      "verify": "逐个说明弯道、匝道和地标的用途。",
+      "sourceIds": [
+        "cpp-sb22",
+        "bicycle-snake"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "A05",
+      "topic": "aesthetics",
+      "title": "地面人的视角也要成立",
+      "principle": "鸟瞰几何好看不保证街道体验好。",
+      "gameApplication": "按鸟瞰、驾驶、步行、水岸和夜景分别检查。",
+      "verify": "列出各视角的遮挡、尺度、过街与照明问题。",
+      "sourceIds": [
+        "times-square",
+        "nacto-streets"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "V01",
+      "topic": "verification",
+      "title": "真实规划与游戏参数分开",
+      "principle": "现实资料提供思路；游戏版本、资产和Mod决定实际施工边界。",
+      "gameApplication": "不直接把现实规范数值或旧视频标高套用到本机。",
+      "verify": "先读本机资产参数，再用测试副本验证。",
+      "sourceIds": [
+        "game-roads",
+        "ben-profile"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "V02",
+      "topic": "verification",
+      "title": "一次改一个主要变量",
+      "principle": "本库测试方法：需要可比较的基线。",
+      "gameApplication": "保存前后方案，尽量保持模拟时间与条件可比。",
+      "verify": "比较车流、排队、通达、花费和外观，不只看单一畅通率。",
+      "sourceIds": [
+        "cpp-sb22",
+        "game-traffic"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    },
+    {
+      "id": "V03",
+      "topic": "verification",
+      "title": "静态连接与运行效果分别验收",
+      "principle": "连接存在不等于流量下性能合格。",
+      "gameApplication": "先验节点和方向，再运行实际客货交通。",
+      "verify": "交通量为0时标注性能未知。",
+      "sourceIds": [
+        "game-traffic"
+      ],
+      "objects": [
+        "network",
+        "corridor",
+        "junction",
+        "interchange",
+        "bridge"
+      ],
+      "scenarios": [
+        "all"
+      ],
+      "evidence": "synthesis"
+    }
+  ],
+  "cases": [
+    {
+      "id": "C01",
+      "title": "Segunda Beach交通综合改造",
+      "creator": "City Planner Plays",
+      "domain": "game",
+      "sourceIds": [
+        "cpp-sb22"
+      ],
+      "observed": "关键字幕段落讨论功能分级、实际流量、立交非对称、车道掉落及通往大学的骑行连接。",
+      "learning": "先诊断走廊角色，再调整节点与接驳；设计不应只追求匝道对称。",
+      "limits": "作者删减横道、禁行或单向化属于具体城市方案；不能直接变成通用规则。",
+      "method": "读取自动字幕关键段落；未逐帧观看完整视频"
+    },
+    {
+      "id": "C02",
+      "title": "日式道路断面与停车组织对比",
+      "creator": "citybuilderben",
+      "domain": "game",
+      "sourceIds": [
+        "ben-profile"
+      ],
+      "observed": "作者文字及对比图把无路边停车、紧凑道路、街外小停车与建筑贴近街道放在一起讨论。",
+      "learning": "风格通过断面、退界、停车和标线共同形成，而非单独换建筑。",
+      "limits": "3米车道等是作者所述Mod设置；不作为当前Mod限制或现实设计通用值。不得据此普遍缩窄人行空间。",
+      "method": "作者图文阅读；对比作品图已直接查看"
+    },
+    {
+      "id": "C03",
+      "title": "以车站组织的城市与站前空间",
+      "creator": "citybuilderben",
+      "domain": "game",
+      "sourceIds": [
+        "ben-station"
+      ],
+      "observed": "作者以铁路、站前广场、公交和密度梯度组织城市。",
+      "learning": "先做公交与步行连接，再决定住宅街块、主干路和景观节点。",
+      "limits": "这是特定风格创作的方法；不证明日本每个城市都遵循同一历史或空间模式。",
+      "method": "作者教程阅读"
+    },
+    {
+      "id": "C04",
+      "title": "有轨电车街区与高速节点主题",
+      "creator": "Infrastructurist",
+      "domain": "game",
+      "sourceIds": [
+        "infrastructurist"
+      ],
+      "observed": "作者简介描述就业节点入口改造、有轨电车街区与住宅增长。",
+      "learning": "本库将其列为“交通设施嵌入片区叙事”的进一步学习候选。",
+      "limits": "只取得作者简介，没有提取具体几何、时间戳或性能结论，不能标为完整作品分析。",
+      "method": "作者简介／索引材料；细部学习待补"
+    },
+    {
+      "id": "C05",
+      "title": "荷兰保护式路口解释",
+      "creator": "Bicycle Dutch / Mark Wagenbuur",
+      "domain": "real",
+      "sourceIds": [
+        "bicycledutch"
+      ],
+      "observed": "作者强调连续骑行轨迹、转弯速度、等待区和停车线的位置，不能只复制角部交通岛。",
+      "learning": "先把各类动线、等待和视认关系设计完整，再形成几何和景观。",
+      "limits": "游戏未必模拟所有现实安全细节；必须另外查车道连接、信号与路径。",
+      "method": "作者图文解释阅读；视频未完整观看"
+    },
+    {
+      "id": "C06",
+      "title": "Times Square公共空间改造",
+      "creator": "Snøhetta",
+      "domain": "real",
+      "sourceIds": [
+        "times-square"
+      ],
+      "observed": "正文与实景图可见宽阔连续的步行空间，繁忙街墙与相对简洁的地面形成层次。",
+      "learning": "通过整理空间、控制设施密度与统一铺装建立秩序；繁华不必等于地面杂乱。",
+      "limits": "不能推导为所有街道应取消路缘或机动车；借鉴的是结合场所整理空间的方法。",
+      "method": "设计团队说明与实景图观察；审美判断为本库分析"
+    },
+    {
+      "id": "C07",
+      "title": "Bicycle Snake骑行桥",
+      "creator": "Dissing+Weitling",
+      "domain": "real",
+      "sourceIds": [
+        "bicycle-snake"
+      ],
+      "observed": "设计团队说明强调缓和坡度、流畅曲线、轻巧结构及骑行与滨水步行分离。",
+      "learning": "桥的好看来自线形、结构与实际动线相互支持，接地和桥下空间同样重要。",
+      "limits": "不因曲线优雅就对普通车行桥复制蛇形路线；未通过本机资产进行结构仿建。",
+      "method": "设计团队文字阅读；未把结构说明当独立工程验证"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "T01",
+      "scenario": "urban_center",
+      "name": "中国城市综合街道",
+      "intent": "通行、公交、沿街活动和慢行协调",
+      "rules": [
+        "P01",
+        "P02",
+        "P03",
+        "G01",
+        "G02",
+        "M03",
+        "A01",
+        "A02"
+      ],
+      "style": "contextual_chinese",
+      "palette": "统一路灯、铺装、树种与标识；把公交站、非机动车与行人空间纳入断面。",
+      "sourceIds": [
+        "beijing-streets",
+        "shanghai-walk"
+      ]
+    },
+    {
+      "id": "T02",
+      "scenario": "station",
+      "name": "紧凑站前片区",
+      "intent": "换乘、步行及片区生活优先",
+      "rules": [
+        "P03",
+        "P04",
+        "M01",
+        "M02",
+        "M03",
+        "A03"
+      ],
+      "style": "compact_transit",
+      "palette": "站前公共空间、紧凑街块、步行连接和分散停车，采用与场所一致的道路断面。",
+      "sourceIds": [
+        "ben-station",
+        "ben-profile"
+      ]
+    },
+    {
+      "id": "T03",
+      "scenario": "riverfront",
+      "name": "滨水走廊与桥头",
+      "intent": "跨越功能、水岸可达和景观连贯",
+      "rules": [
+        "P05",
+        "G03",
+        "G04",
+        "B01",
+        "B02",
+        "B03",
+        "A05"
+      ],
+      "style": "landscape",
+      "palette": "让桥型与护岸、栏杆和照明成体系，保留水岸步行通道。",
+      "sourceIds": [
+        "bicycle-snake",
+        "game-bridges"
+      ]
+    },
+    {
+      "id": "T04",
+      "scenario": "mountain",
+      "name": "山地顺应地形路网",
+      "intent": "平衡坡道、绕行、占地与地形切割",
+      "rules": [
+        "P05",
+        "G03",
+        "G04",
+        "A04",
+        "V01"
+      ],
+      "style": "landscape",
+      "palette": "少而有用的桥隧、清晰接地，避免短促起伏与无用途曲折。",
+      "sourceIds": [
+        "bicycle-snake",
+        "game-roads"
+      ]
+    },
+    {
+      "id": "T05",
+      "scenario": "industrial",
+      "name": "产业与货运走廊",
+      "intent": "货车和服务可达、进出冲突可控",
+      "rules": [
+        "P02",
+        "P04",
+        "I01",
+        "I02",
+        "I04",
+        "S01"
+      ],
+      "style": "utilitarian",
+      "palette": "先完成主辅道路、出入口和储车；导向与照明清楚，装饰克制。",
+      "sourceIds": [
+        "massdot-interchanges",
+        "game-traffic"
+      ]
+    },
+    {
+      "id": "T06",
+      "scenario": "suburb",
+      "name": "生活片区与集散道路",
+      "intent": "减少穿行、完善片区连接和公共服务",
+      "rules": [
+        "P01",
+        "P03",
+        "G01",
+        "G02",
+        "M02",
+        "S01",
+        "A03"
+      ],
+      "style": "neighborhood",
+      "palette": "街区尺度、退界和绿化有稳定节奏；避免每条道路都铺成主干路。",
+      "sourceIds": [
+        "nacto-streets",
+        "cpp-sb22"
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "id": "R01",
+      "dimension": "function",
+      "title": "道路角色",
+      "question": "道路的通行、集散或临街服务角色是否明确？",
+      "evidenceNeeded": "角色图、目的地和实际流向",
+      "ruleIds": [
+        "P01"
+      ],
+      "critical": false
+    },
+    {
+      "id": "R02",
+      "dimension": "function",
+      "title": "连接和方向",
+      "question": "所有必要端点与转向是否真正连通？",
+      "evidenceNeeded": "路网节点、车道方向与转向路径回读",
+      "ruleIds": [
+        "J01",
+        "B01"
+      ],
+      "critical": true
+    },
+    {
+      "id": "R03",
+      "dimension": "function",
+      "title": "接地与净空",
+      "question": "桥头和跨越空间是否适配地形及下方网络？",
+      "evidenceNeeded": "高程、坡道、截图和下方路径",
+      "ruleIds": [
+        "G03",
+        "G04"
+      ],
+      "critical": true
+    },
+    {
+      "id": "R04",
+      "dimension": "function",
+      "title": "分合流及交织",
+      "question": "是否存在突然掉车道、短交织或强制跨多车道？",
+      "evidenceNeeded": "车道连接、实际换道和队列",
+      "ruleIds": [
+        "I01",
+        "I02"
+      ],
+      "critical": false
+    },
+    {
+      "id": "R05",
+      "dimension": "function",
+      "title": "行人与骑行",
+      "question": "连续路线、过街和站点入口是否可达？",
+      "evidenceNeeded": "实际步行／骑行路径与等待空间",
+      "ruleIds": [
+        "P03",
+        "J02",
+        "M03"
+      ],
+      "critical": true
+    },
+    {
+      "id": "R06",
+      "dimension": "function",
+      "title": "服务与货运",
+      "question": "养护、公交、应急和必要货运是否能到达？",
+      "evidenceNeeded": "出入口、绕行和服务派车观察",
+      "ruleIds": [
+        "S01",
+        "P04"
+      ],
+      "critical": false
+    },
+    {
+      "id": "R07",
+      "dimension": "function",
+      "title": "运行表现",
+      "question": "是否在有代表性流量时观察过队列与回堵？",
+      "evidenceNeeded": "模拟时段、流量、排队和前后对比",
+      "ruleIds": [
+        "V02",
+        "V03"
+      ],
+      "critical": false
+    },
+    {
+      "id": "R08",
+      "dimension": "aesthetics",
+      "title": "线形连续",
+      "question": "曲线和纵向过渡是否平顺且有用途？",
+      "evidenceNeeded": "鸟瞰与沿线驾驶视角",
+      "ruleIds": [
+        "G03",
+        "A04"
+      ],
+      "critical": false
+    },
+    {
+      "id": "R09",
+      "dimension": "aesthetics",
+      "title": "场所与尺度",
+      "question": "道路、建筑退界、地标与街块尺度是否协调？",
+      "evidenceNeeded": "街景、总体图与风格参考",
+      "ruleIds": [
+        "A03",
+        "A05"
+      ],
+      "critical": false
+    },
+    {
+      "id": "R10",
+      "dimension": "aesthetics",
+      "title": "设施秩序",
+      "question": "铺装、灯具、树阵、护栏和标牌是否成体系？",
+      "evidenceNeeded": "设施配置及夜景截图",
+      "ruleIds": [
+        "A01",
+        "A02"
+      ],
+      "critical": false
+    },
+    {
+      "id": "R11",
+      "dimension": "aesthetics",
+      "title": "功能性留白",
+      "question": "装饰是否侵占通行、视线和入口？",
+      "evidenceNeeded": "行人高度及关键节点截图",
+      "ruleIds": [
+        "M03",
+        "A02"
+      ],
+      "critical": false
+    },
+    {
+      "id": "R12",
+      "dimension": "verification",
+      "title": "依据与复核",
+      "question": "是否保存了版本、参数、前后证据和存档？",
+      "evidenceNeeded": "版本、实体回读、存档及复核记录",
+      "ruleIds": [
+        "V01",
+        "V02",
+        "V03"
+      ],
+      "critical": false
+    }
+  ],
+  "coverageGaps": [
+    "Infrastructurist作品仅简介级，未完成逐镜头分析",
+    "B站候选BV19ZuEe8EwL读取被412阻止，未当已学习材料",
+    "未系统覆盖中国现行工程标准和专业设计尺寸，不将国外尺寸当中国或游戏规则",
+    "视频自动字幕可能有识别误差，关键判断通过其他资料交叉限制",
+    "新的审美知识库不改变之前未完成的游戏UI验证状态"
+  ]
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "name": "529 Tiles",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "AssetIconLibrary",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "AssetPacksManager.Packs",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "AssetPipeline",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "AutoBulldozer",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Automation",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "BetterTransitView.Mod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "BigCityPerformance",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Big_Brands_Decal_Pack.Mod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "BridgeBuilder.Deletion.Shutdown",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "BridgeBuilder",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "BridgeBuilder.SelfCheck",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "BridgeEngineer",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "CityWeaver.Mod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "CrosswalkWidth",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "CS2MCP",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "CustomAssetPack.Mod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Discord",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Editor",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "ErrorPopupBlocker",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "ExtraAssetsImporter",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "ExtraLib",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "FileSystem",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "FindIt",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "FirstPersonCameraContinued.Mod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "FPS_Limiter.Mod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Free Range Camera",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "GTZRoadAccess",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "HooverArcIntakes",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "HooverConcreteFinish",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "I18NEverywhere.I18NEverywhere",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "InputManager",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "JetEauGeneve",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "JPSLEDVideoWall",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Line Tool",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Localization",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Lumina.Mod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "MapExtPDX",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "MapOverlay",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "MapTextureReplacer.Mod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Modding",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Mods_K45_WE",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Mods_Yenyang_Anarchy",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Mods_Yenyang_Better_Bulldozer",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Mods_Yenyang_Water_Features",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "MoveIt-prev",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "MoveIt",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "OneWayInvisiblePedestrianPath.Mod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "ParkingLotTool-crashstate-20261117-125110-steps",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "ParkingLotTool-step",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "ParkingLotTool-versorgung-bilder",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "ParkingLotTool.Mod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "PdxModsUI",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "PdxSdk",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Placemaker",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "PlacemakerChinese",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Platforms",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Plop the Growables",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Radio",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Rendering",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "RoadBuilder",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "SceneFlow",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "SkyveMod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "StairBuilder",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Steamworks",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "TaskManager",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "TestScenarios",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "TimeWeatherAnarchy.Mod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "TINB.ArticulatedBuses",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "TINB.ArticulatedBuses.session",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "TollPlaza.Mod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Traffic.Mod",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "UI",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Unified Icon Library",
+    "evidence": "reference_only"
+  },
+  {
+    "name": "Unsquare.Mod",
+    "evidence": "reference_only"
+  }
+]

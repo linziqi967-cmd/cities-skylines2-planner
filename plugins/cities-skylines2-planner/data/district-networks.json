@@ -1,0 +1,469 @@
+{
+  "profiles": {
+    "全市骨架": {
+      "tutorials": [
+        "hier",
+        "downtown"
+      ],
+      "caseStudy": "cur",
+      "users": "区域中心之间的通勤、穿城车辆、货运、跨河出行",
+      "layout": "先标城市边界与可建岸线，找住宅—就业主轴和铁路、公路对外接点；画公交发展轴及平行分流街。",
+      "alternatives": "沿河带状城用纵轴加横向短联系；多中心城先接中心之间，再给街区补网。桥头保留第二条集散路径。",
+      "construction": "先接对外公路和首批住宅；预留铁路边界及公交走廊，再分期铺集散街和支路。",
+      "detail": "把高密沿站点排成串，远离站点逐步降低；跨河桥头避开紧邻匝道的信号口。",
+      "acceptance": "同一通勤起终点比较公交与驾车，追踪跨河货车是否绕入中心；只在队列源头调整路口。",
+      "compact": "先修一条可运营的轴，另一条平行廊道先留线位。"
+    },
+    "中小学": {
+      "tutorials": [
+        "campus",
+        "hier"
+      ],
+      "caseStudy": "hack",
+      "users": "步行学生、接送车、校车、后勤和急救",
+      "layout": "校门面向低速街；从两侧住宅画到校门的步行线。接送口放在街坊边缘，后勤口安排在另一面。",
+      "alternatives": "双面临街将学生门与后勤门分置；单面临街错开两处开口，排队场放在地块内。",
+      "construction": "先落校舍核验建筑入口；连两条步道，接横道与候车点，最后补接送回路和树荫。",
+      "detail": "校前广场沿直行人流展开；近路口低植，过街落点与校门齐线。定时封街属于现实案例，游戏用可通服务车的街段近似。",
+      "acceptance": "沿两条上学路径查过街次数和断点；观察接送队尾与校门服务车。堵回干道时先挪接送点。",
+      "compact": "用共享街角作等候空间，避免校门前叠加整圈车道。"
+    },
+    "大学城": {
+      "tutorials": [
+        "uni",
+        "campus",
+        "medical"
+      ],
+      "caseStudy": "ubc",
+      "users": "课间学生、接驳公交、配送和应急",
+      "layout": "用教学—食堂—宿舍的短路径定位步行主轴；公交站靠轴端，教学楼背面以服务街相连。",
+      "alternatives": "平地校园可设连续步行轴；有坡时沿等高线做多入口台地，保留无台阶替代路径。",
+      "construction": "先定主轴与建筑入口，再铺后勤支路；按高差接宿舍、运动场和站点，最后开公交。",
+      "detail": "把图书馆或礼堂留作主轴端景，卸货口藏在侧院，进入每座楼的服务路径保持连续。",
+      "acceptance": "分别跟学生换楼和服务车入院；若同一广场既是穿行捷径又是卸货点，调整后勤入口。",
+      "compact": "相邻院系共用卸货院，校内只在真实跨越障碍处做上跨。"
+    },
+    "住宅社区": {
+      "tutorials": [
+        "hier",
+        "mall",
+        "farm"
+      ],
+      "caseStudy": "bar",
+      "users": "上班居民、上学儿童、访客与垃圾收运",
+      "layout": "外围集散街承接跨区交通，内部用短街和庭院分组；步行穿组团，车辆从对应边界入。",
+      "alternatives": "既有方格可在局部过滤穿行；坡地顺坡设支街，在车路折返处补步行短接。",
+      "construction": "先定住宅入口、菜店与站点，再布生活街、窄巷、回车头和跨街路径，最后划住宅。",
+      "detail": "主街转角留店面，小公园面向多条步道；尽端树池之外预留回车包络。",
+      "acceptance": "跟居民到站、垃圾车收运和过境车辆；若捷径穿庭院，调整车行贯通并保留步道。",
+      "compact": "复用生活街作服务车通道，避免围每一栋楼铺一圈路。"
+    },
+    "CBD": {
+      "tutorials": [
+        "downtown",
+        "station"
+      ],
+      "caseStudy": "sg",
+      "users": "轨道通勤、步行访客、上下客和楼宇装卸",
+      "layout": "以站口和办公入口之间的高频步行线定横向穿街，再排平行分流街；装卸从背街入。",
+      "alternatives": "长街块插入穿街连廊；紧邻多座车站可比较地下连接，单站小核心先做地面。",
+      "construction": "先落站口与广场，再铺集散路和两条独立步行出口，最后接出租车口、车库口和塔楼后巷。",
+      "detail": "塔楼围绕站点分组，保留街道尽头视廊；连续首层界面遮挡停车裙房。",
+      "acceptance": "分开追踪早高峰入楼、晚高峰出站和货车入库；检查出库排队是否占住公交站。",
+      "compact": "先用通廊切短绕行，叠层道路只处理已定位的冲突。"
+    },
+    "商业街区": {
+      "tutorials": [
+        "mall",
+        "station"
+      ],
+      "caseStudy": "king",
+      "users": "逛街客流、配送、网约车与停车车辆",
+      "layout": "把公交站与主店门连成步行主街；外围进车库，后场卸货街串接店铺。",
+      "alternatives": "老城选小巷配送与边缘停车；独立商场用共享卸货院和分散的行人入口。",
+      "construction": "先排店面朝向和过街，再接背街及货门；最后定位上下客点、街角广场和停车。",
+      "detail": "让门头与广场形成连续步行界面，停车楼从侧街开口。",
+      "acceptance": "检查顾客从站到店、货车到后门、车库队尾到主街；后勤车绕前门时先查资产真实入口。",
+      "compact": "共用卸货口与停车设施，优先保留店前空间。"
+    },
+    "现代工业区": {
+      "tutorials": [
+        "cargo",
+        "port"
+      ],
+      "caseStudy": "jur",
+      "users": "原料入厂、成品出货、工人换班和应急",
+      "layout": "沿铁路或高速布货运脊线，短支路深入装卸院，通勤公交沿厂区另一侧。",
+      "alternatives": "单一货站先用紧凑货运环；工序跨多厂时预留专用联络线，在重车与人流集中交叉处再比较下穿。",
+      "construction": "先定铁路咽喉、装卸门和厂房进深，再接外部路网、门内排队和员工站点。",
+      "detail": "厂牌与树阵朝通勤侧，装卸院与重车转弯留在背侧；厂门之间错开。",
+      "acceptance": "跟一车原料到门及一车成品到外部，再跟工人进厂。货站入口排队先查闸口和站内处理能力。",
+      "compact": "两家厂共用服务街，对重车关键弯局部放宽。"
+    },
+    "乡村": {
+      "tutorials": [
+        "rural",
+        "farm"
+      ],
+      "caseStudy": "yu",
+      "users": "村民日常、游客、农用车辆和小型公交",
+      "layout": "依水系和坡脚选村主街，接村口站、集市和村委；游客从村口步行进村，农运另接田间路。",
+      "alternatives": "线性村用支巷串院；多组团村用旧路串村，绿道仅补组团间断点。",
+      "construction": "先联通村与县道，再落生活节点和院落；复用旧路原有高程，在过水处集中设桥。",
+      "detail": "街口留树荫与小广场，村巷的转折对应院墙、坡脚或沟渠。",
+      "acceptance": "跟收运车到最远院落、村民到站、游客进村；发现穿村过境时调整外缘接线。",
+      "compact": "会车需求集中处设局部展宽，村道其余段顺地形收窄。"
+    },
+    "农田": {
+      "tutorials": [
+        "farm",
+        "rural"
+      ],
+      "caseStudy": "field",
+      "users": "农机下田、作物外运、村民通行和水渠维护",
+      "layout": "先画沟渠、田边与仓场，生产路触达田块，较高等级机耕路汇到仓场和公路。",
+      "alternatives": "平原随排灌线布置规则长田；坡谷顺等高线分块，只在仓场和农场建筑处小范围整平。",
+      "construction": "先圈地形与资源，再放农场入口，搭通田路、涵桥和仓场，最后划生产范围。",
+      "detail": "沟渠与道路并行，少量跨沟口服务多块田；远端预留回转，田边保留防护林断口。",
+      "acceptance": "检查农场游戏货车能否出场到仓库；图上另外检查田间错车和掉头包络，分别记录。",
+      "compact": "共享过沟点，按需设错车台，保留连续耕地。"
+    },
+    "港口": {
+      "tutorials": [
+        "port",
+        "cargo"
+      ],
+      "caseStudy": "rot",
+      "users": "码头间转运、进出港卡车、港铁与员工接驳",
+      "layout": "按水深与岸线先定码头和堆场，再分港内交换路与外部集疏运路；两者在闸口转换。",
+      "alternatives": "狭长岸线用平行后方货道；多码头比较专用联络路。客运码头另留城市侧入口。",
+      "construction": "先预览码头水侧及陆侧接口，再接闸内回路、独立候车段、货站与对外铁路。",
+      "detail": "码头作业面与轨道保持连续，闸口后留整车转弯空间，城区方向留公交站。 客港朝步行和公交打开，货港保留内侧排队、装卸和铁路位置。工业港的装卸与厂门沿同一工业走廊组织。",
+      "acceptance": "分别跟箱区间车流、出港货车和货列；队列回压城市道路时先查闸口及下游货场。 分别查主闸接路、泊位真实节点、对外水运及运输车辆。",
+      "compact": "沿岸预留下一泊位，先共用闸口和短排队区，随后按瓶颈扩建。"
+    },
+    "机场": {
+      "tutorials": [
+        "air",
+        "cargo"
+      ],
+      "caseStudy": "changi",
+      "users": "送客、接客、出租候客、公交与航空货运",
+      "layout": "先看航站楼资产的真实陆侧入口；旅客进场路分流至落客、接客、停车，货车从侧面通向货区。",
+      "alternatives": "小机场采用地面单层回路；大机场只有在资产支持且两层均接通时才做上下分层。",
+      "construction": "先保留跑道净地与航站楼扩建方向，再做陆侧回路，布地面公交或轨道接驳，最后独立接货区。",
+      "detail": "节点提前选道，错过航站楼可回环；把等候车区放在前场以外。 航站前场分别标落客、接人、候客、停车和货车。双层进站以真实门位、净空和道路标高决定。",
+      "acceptance": "分别走送客出场、到达接客、轨道换乘和货车入库；核验停靠点实际可用，找出尾队最先阻塞的岔口。 查机场各门的道路与步行接入、外部航点和分方式实车，分别记录。",
+      "compact": "用一个可回转回路起步，远端候客替代加宽楼前车道。"
+    },
+    "铁路客站": {
+      "tutorials": [
+        "station",
+        "bili"
+      ],
+      "caseStudy": "hong",
+      "users": "进出站旅客、公交、出租与站务车辆",
+      "layout": "从站台出口反推站前广场和换乘轴，短距公交靠站，长时间候客放远，后勤从侧面进入。",
+      "alternatives": "尽端站以站前接驳为主；穿越城市的站场预留跨线通道，两侧分担进出站。",
+      "construction": "预览站房路侧及轨道端；先接外部铁路和城市道路，再接换乘步道、公交折返与候车区。",
+      "detail": "站前留无遮挡的出口视线，出租进站避免横切主要步行线。",
+      "acceptance": "跟乘客站台到公交、出租车进出、列车跨界；队列阻住站前公交时将蓄车段外移。",
+      "compact": "把候车移出广场，按需增加第二侧进站口。"
+    },
+    "滨水街区": {
+      "tutorials": [
+        "water",
+        "uni"
+      ],
+      "caseStudy": "tor",
+      "users": "滨水散步、骑行、沿岸公交和后场配送",
+      "layout": "先画连续岸线步道，轨道或公交与水岸平行，车行及货运偏陆侧；横向支街引人到水边。",
+      "alternatives": "岸宽可并排步行骑行；狭岸留连续步道，将骑行和公交局部移到后一条街。",
+      "construction": "先定水位与步廊标高，再接沿岸主街和横向入口；对每处站点处理过街，再补景观。",
+      "detail": "让横街尽头见水，在转折处留小广场；保持不同水位段的步道连贯。",
+      "acceptance": "跟一趟沿岸骑行与一次邻街到水边的步行；若登车人流横切骑行流，调整站台后方通道。",
+      "compact": "利用平行街分担车辆，为岸线保留完整公共空间。"
+    },
+    "体育场馆": {
+      "tutorials": [
+        "sports",
+        "campus"
+      ],
+      "caseStudy": "oly",
+      "users": "集中散场、日常运动、场馆后勤和应急",
+      "layout": "按场馆各门到轨道站和社区的流向分配广场；两个独立步行方向接公共路网，后勤从场馆背面进。",
+      "alternatives": "双场共址分别安排散场出口；滨水场馆同时保留沿岸日常穿行和向陆侧疏散的路径。",
+      "construction": "先落场馆门位、服务面和站点，再画两条离场路径；停车入口远离人流汇合处，最后补树阵及场前台阶。",
+      "detail": "入口广场对齐站点视线，检票等候与连续步道各留空间。",
+      "acceptance": "逐门追踪至公共交通和邻街；游戏无活动客流时记录路径与瓶颈宽度，实测留待有需求时补。",
+      "compact": "让平日公园步道承担部分散场通行，场前广场按可用净面积核算。"
+    },
+    "医疗园区": {
+      "tutorials": [
+        "medical",
+        "uni"
+      ],
+      "caseStudy": "cuh",
+      "users": "急救、门诊接送、公交到院与后勤供应",
+      "layout": "以实际急救入口反推直达通道；门诊落客循环、停车入口和后勤院设在不同路段。",
+      "alternatives": "临主干路时用侧街分配入口；单面临街时先分出急救通道，普通停车向地块内部排队。",
+      "construction": "核对医院资产车库门和行人入口，优先接急救往返路，再接公交站到门诊的短步道。",
+      "detail": "在门厅前保留有遮蔽的步行空间，候车点看得见入口，装卸与访客视线分离。",
+      "acceptance": "追踪救护车出车与返院；在落客排队时复看急救口，查是否被普通车封堵。",
+      "compact": "共享外围职工停车，急救门前保持可用空间。"
+    },
+    "公园片区": {
+      "tutorials": [
+        "parkSportTutorial"
+      ],
+      "caseStudy": "bbpPark",
+      "users": "日常穿行、观赛、照护、游览与维护",
+      "layout": "先量已装资产的长边、进深和入口；在实测底图对比并排与错位两案，再布置到达、绕行和停留路线。",
+      "alternatives": "一条连续绿道接各功能口，或用直达线与慢游环并行；比较绕行与占地。",
+      "construction": "调用 cs2_infrastructure_studio 的「公园资产与路网」，按实测入口接路，最后放家具和植被。",
+      "detail": "把游乐场靠近社区入口，安静小园放在视线可达的另一端。邻近住宅时将高强度活动放到面街一侧。",
+      "acceptance": "回读设施和路径，检查每个入口以及最窄的穿行断面；实际游客另验。",
+      "compact": "共享街道与服务入口，在场后加步道，减少重复车道。"
+    },
+    "专门产业片区": {
+      "tutorials": [
+        "industryTutorial"
+      ],
+      "caseStudy": "devonFields",
+      "users": "工人、原料和成品货车、设备维护及乡道通行者",
+      "layout": "按资源边界与坡向排作业区，主楼前场靠支路，后场形成连续生产面。货车由少量入口接工业干路。",
+      "alternatives": "资源连续时共享一条支路，资源分散时设短分支沿边缘错开，按装卸占地比较。",
+      "construction": "先测资源和主楼朝向，再按「专门产业」施工卡完成边界。",
+      "detail": "田埂、林缘和采面用地形与植被建立不同边界，路上保持车道和转弯净空。",
+      "acceptance": "核实入口、供电、水污和生产，再逐车检查装货和下游去向。",
+      "compact": "共用一条可达干路，短路仅服务厂门，分期增加资源作业面。"
+    },
+    "BRT走廊": {
+      "tutorials": [
+        "brtGuide"
+      ],
+      "caseStudy": "brisbaneBusway",
+      "users": "常规公交、快速公交、接驳居民、出租、一般交通",
+      "layout": "从接驳街道进入专用走廊；跨主要冲突后接回混行街道。站台优先靠连续步行轴。",
+      "alternatives": "对照中央公交专用道、离街独立走廊和仅节点抬升；用地紧张时评估两侧站位和止步。",
+      "construction": "先对照公交车场与端点路权，再铺干线、支线、混行过渡与站台，最后建线路。",
+      "detail": "大站留停靠和越行空间，站口与出租候客使用不同的进出方向，坡道与人行通道分开。",
+      "acceptance": "回读拓扑、站点、双向坡度与梁底；分别核实高架实车、主要站点乘客及出租接客。",
+      "compact": "优先沿既有道路或空地边缘，立体化用在真实冲突处。"
+    }
+  },
+  "sources": {
+    "hier": {
+      "title": "City Planner Plays｜Twotoria 开局，18:00 道路层级",
+      "url": "https://www.youtube.com/watch?v=r6ckYp1YPcI",
+      "observation": "作者章节将道路层级放在城市起步阶段。"
+    },
+    "downtown": {
+      "title": "citybuilderben｜Cedarpoint 市中心，02:33",
+      "url": "https://citybuilderben.com/masterplans/cedarpoint-county/ep-01-downtown-one-tile/",
+      "observation": "作者手记先设置两条可替代的大道，再接双车道与小巷；高低楼混排。"
+    },
+    "station": {
+      "title": "citybuilderben｜Cedarpoint 中央车站",
+      "url": "https://citybuilderben.com/masterplans/cedarpoint-county/ep-02-train-station-hub/",
+      "observation": "作者手记把公交总站、出租车点与车站一起布局，并记下第一版环路的返工。"
+    },
+    "campus": {
+      "title": "校园建造教程｜The ultimate campus in the countryside",
+      "url": "https://www.youtube.com/watch?v=Gkgn1MaKPOw",
+      "observation": "作者章节及说明给出中央接入路、低速校前空间、骑行道和内部布局。"
+    },
+    "uni": {
+      "title": "citybuilderben｜University Campus & Beach",
+      "url": "https://citybuilderben.com/masterplans/cedarpoint-county/ep-05-university-campus-beach/",
+      "observation": "两处校园与城市向海岸的延伸放在同一片区规划。"
+    },
+    "farm": {
+      "title": "citybuilderben｜Horizon Springs 山谷农业，07:22",
+      "url": "https://citybuilderben.com/masterplans/horizon-springs/ep-03-organic-farmland-no-grids/",
+      "observation": "作者沿河布置碎石路，仅在农场落位处整平，田块间保留树、空地与机耕痕迹。"
+    },
+    "rural": {
+      "title": "青岭岛 EP3｜Building a Realistic Farming Region，00:39",
+      "url": "https://www.youtube.com/watch?v=3wcdMYZs9MM",
+      "observation": "作者说明将平原农业、村庄和小站一起建，章节从道路网络开始。"
+    },
+    "cargo": {
+      "title": "City Planner Plays｜UBG 5 货运铁路，25:08",
+      "url": "https://www.youtube.com/watch?v=ZHfMzq3t4GY",
+      "observation": "作者为放入货站而调整工业区和既有高速节点。"
+    },
+    "port": {
+      "title": "City Planner Plays｜UBG 6 建港",
+      "url": "https://www.youtube.com/watch?v=mILzgQP-mDY",
+      "observation": "作者从港口原型、起步港和未来铁路接入安排建设顺序。"
+    },
+    "air": {
+      "title": "City Planner Plays｜Twotoria 区域机场",
+      "url": "https://www.youtube.com/watch?v=9bEUbhbAa_c",
+      "observation": "教程把区域客运机场与货运接入纳入同一建设任务。"
+    },
+    "mall": {
+      "title": "citybuilderben｜购物区与住宅",
+      "url": "https://citybuilderben.com/masterplans/cedarpoint-county/ep-07-shopping-mall-district/",
+      "observation": "教程把购物中心、泳池和高档住宅放进相邻地块。"
+    },
+    "water": {
+      "title": "citybuilderben｜中央海滩及滨水更新",
+      "url": "https://citybuilderben.com/masterplans/cedarpoint-county/ep-06-midtown-beach-waterfront/",
+      "observation": "案例将铁路桥改造、隧道口和滨水公共空间放在一起处理。"
+    },
+    "sports": {
+      "title": "Dewy del Mar 27｜双场馆片区",
+      "url": "https://www.youtube.com/watch?v=fXTFVaaq0Po",
+      "observation": "作者将两个场馆与道路层级、公共交通和高速接入一起规划。"
+    },
+    "medical": {
+      "title": "Infrastructurist｜Riverview 医院与大学",
+      "url": "https://www.youtube.com/watch?v=iJEfuQU_Wrw",
+      "observation": "作者展示市中心医院、校园、停车与景观共址的建造课题。"
+    },
+    "bili": {
+      "title": "中文创作者案例｜公交终点站与货运火车站资产",
+      "url": "https://www.bilibili.com/video/BV1Yx4y1v7RY/",
+      "observation": "同一站型可以有不同的进出布局，使用前须核对当前资产实际接口。"
+    },
+    "cur": {
+      "title": "巴西库里蒂巴｜世界银行城市交通案例",
+      "url": "https://documents1.worldbank.org/curated/en/947211468162273111/pdf/Main-report.pdf",
+      "observation": "公交发展轴与平行道路分工，站点附近集中开发，低密片区由接驳服务连接。"
+    },
+    "bar": {
+      "title": "巴塞罗那 Sant Antoni｜市政府监测报告",
+      "url": "https://ajuntament.barcelona.cat/agenda2030/sites/default/files/2022-04/VLR%202021%20Eng.pdf",
+      "observation": "超级街区项目把部分街面交还给步行与绿化，并做实施后评估。"
+    },
+    "hack": {
+      "title": "伦敦 Hackney｜School Streets",
+      "url": "https://www.hackney.gov.uk/parking-streets-and-transport/school-streets",
+      "observation": "校门周边在学期特定时段限制机动车，同时设通行豁免。"
+    },
+    "ubc": {
+      "title": "温哥华 UBC｜校园步行优先区",
+      "url": "https://planning.ubc.ca/transportation/walking",
+      "observation": "Main Mall 等步行优先走廊允许应急和服务车辆进入。"
+    },
+    "sg": {
+      "title": "新加坡 Downtown Core｜市区重建局",
+      "url": "https://www.ura.gov.sg/guidelines/urban-design/downtown-core/",
+      "observation": "地面穿街通道把长街块切短，地下步行系统补充地面路网并直连轨道站。"
+    },
+    "king": {
+      "title": "伦敦 Coal Drops Yard｜项目运营方",
+      "url": "https://www.kingscross.co.uk/kings-cross-gift-shopping-guide",
+      "observation": "商业街区有无车铺装街道，步行可接两座大站。"
+    },
+    "jur": {
+      "title": "新加坡裕廊创新区｜JTC",
+      "url": "https://www.jtc.gov.sg/juronginnovationdistrict/connectivity",
+      "observation": "重车物流网一期已运行；规划中的慢行走廊串联园区及轨道接驳。"
+    },
+    "yu": {
+      "title": "浙江安吉余村｜农业农村部",
+      "url": "https://jhs.moa.gov.cn/lsfz/202607/t20260722_6485992.htm",
+      "observation": "村庄慢行系统把远山步道、近山骑行道和村庄绿道衔接。"
+    },
+    "field": {
+      "title": "浙江龙泉龙南乡｜高标准农田项目文件",
+      "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3722/site/attach/0/f513aef0887b46658e04b273f4d2e8d6.pdf",
+      "observation": "现状调查指出田畈间断头、缺乏错车道、下田通行不便等问题。"
+    },
+    "rot": {
+      "title": "鹿特丹 Maasvlakte｜港务局",
+      "url": "https://www.portofrotterdam.com/en/building-port/ongoing-projects/container-exchange-route-cer",
+      "observation": "封闭的集装箱交换道路串联码头、堆场和查验设施，减少对公共道路的依赖。"
+    },
+    "changi": {
+      "title": "新加坡樟宜机场｜机场运营方",
+      "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/getting-to-changi-airport.html",
+      "observation": "地铁直连两个航站楼，其他航站楼另有接驳；出发落客与停车有不同去向。"
+    },
+    "hong": {
+      "title": "上海虹桥枢纽｜上海市政府",
+      "url": "https://www.shanghai.gov.cn/nw17239/20261030/3d7168e191634d239602df2b0eb71818.html",
+      "observation": "远端蓄车场与指定上客点配合，减少沿路占道候单。"
+    },
+    "tor": {
+      "title": "多伦多 Queens Quay West｜Waterfront Toronto",
+      "url": "https://www.waterfrontoronto.ca/our-projects/queens-quay-west",
+      "observation": "机动车位于陆侧，轨道居中，水侧步廊与连续骑行通道并行。"
+    },
+    "oly": {
+      "title": "伦敦伊丽莎白女王奥林匹克公园｜园方路线",
+      "url": "https://www.queenelizabetholympicpark.co.uk/plan-your-visit/visitor-information",
+      "observation": "园区说明列出不同方位的步行入口、跨水连接和场馆后侧的公交路线。"
+    },
+    "cuh": {
+      "title": "剑桥 Addenbrooke’s｜剑桥大学医院",
+      "url": "https://www.cuh.nhs.uk/visiting-our-hospitals/travel-and-parking/getting-here/",
+      "observation": "主入口一侧设公交站，园内另有站点，并接外围停车换乘。"
+    },
+    "parkSportTutorial": {
+      "title": "Building a Waterside Sports Complex",
+      "url": "https://www.youtube.com/watch?v=L5_ifADmg5A",
+      "observation": "英文字幕。作者先调整步行岸线，安排学校到球场的入口，再组合篮球和网球，最后处理边界铺装。换地块时分别核对实体入口与装饰通道。"
+    },
+    "bbpPark": {
+      "title": "Pier 5 林地",
+      "url": "https://brooklynbridgepark.org/places-to-see/pier-5-uplands/",
+      "observation": "以安静林地调节运动区与步行区之间的体验。"
+    },
+    "devonFields": {
+      "title": "北德文历史田地格局",
+      "url": "https://www.devon.gov.uk/historicenvironment/the-devon-historic-environment-record/nd_aonb_nmp/working-the-land-and-rural-life/",
+      "observation": "长田块沿坡地弯曲，边界沿耕作和地形形成。"
+    },
+    "industryTutorial": {
+      "title": "City Planner Plays 农场、骨料矿和林业",
+      "url": "https://www.youtube.com/watch?v=r-OSMXHPjwE",
+      "observation": "核对作者公开的本集建设范围。"
+    },
+    "brtGuide": {
+      "title": "ITDP BRT 走廊断面",
+      "url": "https://brtguide.itdp.org/branch/master/guide/roadway-and-station-configurations/roadway-configurations",
+      "observation": "中置、侧置和立体化按真实道路宽度、转向冲突和停靠面比较。"
+    },
+    "brisbaneBusway": {
+      "title": "布里斯班 South East Busway",
+      "url": "https://www.tmr.qld.gov.au/-/media/Projects/S/South-east-busway-extension/Pdf_seb_project_guide.pdf?la=en",
+      "observation": "独立公交双向道路也可进入既有走廊；保留与地方线路换乘的接点。"
+    }
+  },
+  "interfaces": {
+    "中小学|住宅社区": "把居住组团步道接到校门同侧，接送排队设在边缘集散街；校门和小区车库开口错开。",
+    "现代工业区|港口": "工业出货路接港外集疏运路，进闸后才进入码头交换路；两处队列分别留空间。",
+    "乡村|农田": "村道接仓场侧，农机从田边进出；村口公交等候与农货转弯错位。",
+    "CBD|铁路客站": "广场到办公首层设置可辨识的直达线；背街分别消化出租回流和楼宇装卸。",
+    "滨水街区|体育场馆": "散场从陆侧分到两个方向；沿岸留日常贯通线，在跨河或站点入口检查汇流。",
+    "机场|现代工业区": "货区进场路接工业货运脊线，旅客接驳沿另一侧；逐门检查货车是否取道航站楼前。",
+    "中小学|医疗园区": "校门接送队尾避开救护入口，以独立侧街接医院；保留到两个公共设施的短步行线。",
+    "大学城|医疗园区": "教学和门诊共享公共交通，急救及实验后勤各接独立院门；检验校内步行轴与急救通道交点。",
+    "商业街区|住宅社区": "生活街直达店面；商业卸货由外围背街进，避免住宅庭院成为配送捷径。",
+    "铁路客站|机场": "旅客跨方式换乘先量站门到航站楼的步行路径，再定接驳；航空货运与站前上下客分流。",
+    "公园片区|体育场馆": "集散从街道直接进场，场后通道留给公园穿行，检查散场时的冲突。",
+    "公园片区|住宅社区": "儿童活动入口与社区直达线相邻，树荫和看护区布置在路侧。",
+    "公园片区|滨水街区": "岸上主路保持连续，咖啡与小园接街；临水退路接回较高街道。",
+    "专门产业片区|乡村": "农用重车走田间支路，村路保持观察点与交会余地。",
+    "专门产业片区|现代工业区": "原料从集运路进入加工厂，装卸口错开公共通勤路线。",
+    "专门产业片区|住宅社区": "把重车主入口朝工业干路，沿住宅界面保留安静过渡。",
+    "机场|港口": "用城市公共交通串联客运门户，货车走共用干线后分开进空港和海港。",
+    "港口|滨水街区": "客站广场与滨水步道连通，货运闸口从另一条干路进入，车队留在港内。",
+    "BRT走廊|铁路客站": "公交站靠真实入口，保留站道回转以及乘客不跨货运的路线。",
+    "BRT走廊|住宅社区": "用短步行和支线接入，过街优先走原有社区主轴。",
+    "BRT走廊|商业街区": "混行前错开出入口，公交站候车与出租候车分开。"
+  },
+  "conditions": {
+    "用地紧张": "标注建筑门位、转弯包络、站台和队列的净占地，同时比较共用支路与单独支路。",
+    "坡地": "沿走向和横断面分别取高程，给站口、场门、货场留平段，再按局部坡度调整线路。",
+    "跨河跨线": "先标必须跨越的人流车流，比较共享桥位和独立慢行短接，复核两侧落点与净空。",
+    "潮汐客流": "分别画高峰前后相反方向的队列和步行流，检查出口并流与下游接收能力。",
+    "重车集中": "用资产真实货门定转弯轨迹，记入车、装卸、排队和离场四段；公交或慢行避免穿越连续重车入口。",
+    "分期扩建": "先形成可运行的最小闭环，记录二期接点、扩建面和需保护的既有线路。",
+    "存量改造": "先记录既有有效路段、路边建筑和服务线路，优先复用节点；每次改接后复查原有去向。"
+  }
+}

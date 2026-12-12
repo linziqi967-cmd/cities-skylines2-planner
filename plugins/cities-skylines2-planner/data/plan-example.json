@@ -1,0 +1,523 @@
+{
+  "schemaVersion": "cs2.city-plan/v1",
+  "name": "站城片区分区示意 · 非当前地图施工方案",
+  "style": "中国现代写实",
+  "map": {
+    "name": "虚构示意场地",
+    "targetSave": null,
+    "surveyedAt": null,
+    "bounds": {
+      "minX": -1000,
+      "maxX": 1000,
+      "minZ": -1000,
+      "maxZ": 1000
+    }
+  },
+  "assumptions": [
+    "这是展示先总规、分区、专项与分块顺序的虚构方案，不可直接施工。",
+    "未核对地形、水域、地块、原生资产或净空；高度也只是示意。"
+  ],
+  "zones": [
+    {
+      "id": "zone-center",
+      "name": "站前综合中心",
+      "use": "站城综合开发与公共空间",
+      "polygon": [
+        {
+          "x": -550,
+          "z": -400
+        },
+        {
+          "x": 100,
+          "z": -400
+        },
+        {
+          "x": 100,
+          "z": 550
+        },
+        {
+          "x": -550,
+          "z": 550
+        }
+      ]
+    },
+    {
+      "id": "zone-housing",
+      "name": "居住组团",
+      "use": "住宅与生活服务",
+      "polygon": [
+        {
+          "x": 200,
+          "z": 50
+        },
+        {
+          "x": 850,
+          "z": 50
+        },
+        {
+          "x": 850,
+          "z": 800
+        },
+        {
+          "x": 200,
+          "z": 800
+        }
+      ]
+    },
+    {
+      "id": "zone-logistics",
+      "name": "产业物流片区",
+      "use": "工业与物流，分离货运集散",
+      "polygon": [
+        {
+          "x": -850,
+          "z": -850
+        },
+        {
+          "x": -150,
+          "z": -850
+        },
+        {
+          "x": -150,
+          "z": -500
+        },
+        {
+          "x": -850,
+          "z": -500
+        }
+      ]
+    }
+  ],
+  "corridors": [
+    {
+      "id": "rail-trunk",
+      "name": "铁路走廊预留",
+      "mode": "rail",
+      "points": [
+        {
+          "x": -950,
+          "z": -350
+        },
+        {
+          "x": 950,
+          "z": -350
+        }
+      ]
+    },
+    {
+      "id": "metro-axis",
+      "name": "地铁骨干示意",
+      "mode": "metro",
+      "points": [
+        {
+          "x": -250,
+          "z": 800,
+          "y": 480
+        },
+        {
+          "x": -250,
+          "z": -350,
+          "y": 480
+        },
+        {
+          "x": 650,
+          "z": -350,
+          "y": 480
+        }
+      ],
+      "maxGrade": 0.04
+    },
+    {
+      "id": "tram-link",
+      "name": "站前—居住电车示意",
+      "mode": "tram",
+      "points": [
+        {
+          "x": -250,
+          "z": -230
+        },
+        {
+          "x": 400,
+          "z": -230
+        },
+        {
+          "x": 400,
+          "z": 650
+        }
+      ]
+    },
+    {
+      "id": "road-eastwest",
+      "name": "片区集散道路",
+      "mode": "road",
+      "points": [
+        {
+          "x": -900,
+          "z": -100
+        },
+        {
+          "x": 900,
+          "z": -100
+        }
+      ]
+    },
+    {
+      "id": "road-northsouth",
+      "name": "南北联系道路",
+      "mode": "road",
+      "points": [
+        {
+          "x": 100,
+          "z": -900
+        },
+        {
+          "x": 100,
+          "z": 900
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "station-rail",
+      "name": "客站预留",
+      "mode": "rail",
+      "position": {
+        "x": -250,
+        "z": -350
+      },
+      "corridorId": "rail-trunk",
+      "pedestrianAccess": "站前广场与步行专项待落实",
+      "depotConnection": "场段位置及接入待调查"
+    },
+    {
+      "id": "station-metro-center",
+      "name": "中心地铁站预留",
+      "mode": "metro",
+      "position": {
+        "x": -250,
+        "z": -200
+      },
+      "corridorId": "metro-axis",
+      "pedestrianAccess": "与铁路站口的换乘路径待核验",
+      "depotConnection": "车辆段路径待落实"
+    },
+    {
+      "id": "station-metro-east",
+      "name": "东部地铁站预留",
+      "mode": "metro",
+      "position": {
+        "x": 650,
+        "z": -350
+      },
+      "corridorId": "metro-axis",
+      "pedestrianAccess": "片区街道接入待落实",
+      "depotConnection": "与车辆段的连通待实测"
+    },
+    {
+      "id": "station-tram",
+      "name": "居住组团电车站预留",
+      "mode": "tram",
+      "position": {
+        "x": 400,
+        "z": 450
+      },
+      "corridorId": "tram-link",
+      "pedestrianAccess": "过街与站台通道待核验",
+      "depotConnection": "电车车场接入待调查"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "block-ground",
+      "name": "站前平台与路基调查",
+      "zoneId": "zone-center",
+      "polygon": [
+        {
+          "x": -500,
+          "z": -350
+        },
+        {
+          "x": 50,
+          "z": -350
+        },
+        {
+          "x": 50,
+          "z": -150
+        },
+        {
+          "x": -500,
+          "z": -150
+        }
+      ],
+      "dependsOn": [],
+      "purpose": "确认地形与控制高程，限定最小整地范围",
+      "assetIds": [],
+      "status": "planned"
+    },
+    {
+      "id": "block-roads",
+      "name": "站前片区路网",
+      "zoneId": "zone-center",
+      "polygon": [
+        {
+          "x": -500,
+          "z": -100
+        },
+        {
+          "x": 50,
+          "z": -100
+        },
+        {
+          "x": 50,
+          "z": 200
+        },
+        {
+          "x": -500,
+          "z": 200
+        }
+      ],
+      "dependsOn": [
+        "block-ground"
+      ],
+      "purpose": "建立道路、步行与站点到达，保留公交集散",
+      "assetIds": [],
+      "status": "planned"
+    },
+    {
+      "id": "block-station",
+      "name": "车站与接轨",
+      "zoneId": "zone-center",
+      "polygon": [
+        {
+          "x": -450,
+          "z": -390
+        },
+        {
+          "x": 0,
+          "z": -390
+        },
+        {
+          "x": 0,
+          "z": -200
+        },
+        {
+          "x": -450,
+          "z": -200
+        }
+      ],
+      "dependsOn": [
+        "block-ground",
+        "block-roads"
+      ],
+      "purpose": "确定客站、地铁站口及轨道高程和场段可达",
+      "assetIds": [],
+      "status": "planned"
+    },
+    {
+      "id": "block-housing",
+      "name": "居住组团路网",
+      "zoneId": "zone-housing",
+      "polygon": [
+        {
+          "x": 250,
+          "z": 100
+        },
+        {
+          "x": 800,
+          "z": 100
+        },
+        {
+          "x": 800,
+          "z": 700
+        },
+        {
+          "x": 250,
+          "z": 700
+        }
+      ],
+      "dependsOn": [
+        "block-roads"
+      ],
+      "purpose": "小街区、生活服务与轨道接驳同步安排",
+      "assetIds": [],
+      "status": "planned"
+    },
+    {
+      "id": "block-logistics",
+      "name": "物流片区接入",
+      "zoneId": "zone-logistics",
+      "polygon": [
+        {
+          "x": -800,
+          "z": -800
+        },
+        {
+          "x": -200,
+          "z": -800
+        },
+        {
+          "x": -200,
+          "z": -550
+        },
+        {
+          "x": -800,
+          "z": -550
+        }
+      ],
+      "dependsOn": [
+        "block-roads"
+      ],
+      "purpose": "将货运集散接入骨干，避免穿越居住核心",
+      "assetIds": [],
+      "status": "planned"
+    },
+    {
+      "id": "block-services",
+      "name": "生活公共服务",
+      "zoneId": "zone-housing",
+      "polygon": [
+        {
+          "x": 250,
+          "z": 200
+        },
+        {
+          "x": 500,
+          "z": 200
+        },
+        {
+          "x": 500,
+          "z": 450
+        },
+        {
+          "x": 250,
+          "z": 450
+        }
+      ],
+      "dependsOn": [
+        "block-housing"
+      ],
+      "purpose": "按需求布置服务设施并预留升级空间",
+      "assetIds": [],
+      "status": "planned"
+    },
+    {
+      "id": "block-plaza",
+      "name": "站前公共空间",
+      "zoneId": "zone-center",
+      "polygon": [
+        {
+          "x": -450,
+          "z": -190
+        },
+        {
+          "x": 50,
+          "z": -190
+        },
+        {
+          "x": 50,
+          "z": 100
+        },
+        {
+          "x": -450,
+          "z": 100
+        }
+      ],
+      "dependsOn": [
+        "block-station"
+      ],
+      "purpose": "完成换乘步行、绿化、铺装与视线秩序",
+      "assetIds": [],
+      "status": "planned"
+    },
+    {
+      "id": "block-check",
+      "name": "片区统一验收",
+      "zoneId": "zone-center",
+      "polygon": [
+        {
+          "x": -500,
+          "z": -350
+        },
+        {
+          "x": 50,
+          "z": -350
+        },
+        {
+          "x": 50,
+          "z": 500
+        },
+        {
+          "x": -500,
+          "z": 500
+        }
+      ],
+      "dependsOn": [
+        "block-plaza",
+        "block-services",
+        "block-logistics"
+      ],
+      "purpose": "核对实体、车辆与步行可达，保存后重载",
+      "assetIds": [],
+      "status": "planned"
+    }
+  ],
+  "phases": [
+    {
+      "id": "survey",
+      "title": "调查与生态/交通预留",
+      "blockIds": []
+    },
+    {
+      "id": "ground",
+      "title": "分块整地",
+      "blockIds": [
+        "block-ground"
+      ]
+    },
+    {
+      "id": "trunk",
+      "title": "骨干道路与轨道",
+      "blockIds": [
+        "block-roads",
+        "block-station"
+      ]
+    },
+    {
+      "id": "district",
+      "title": "片区路网、站点与场段",
+      "blockIds": [
+        "block-housing",
+        "block-logistics"
+      ]
+    },
+    {
+      "id": "services",
+      "title": "必要市政与街区建筑",
+      "blockIds": [
+        "block-services"
+      ]
+    },
+    {
+      "id": "landscape",
+      "title": "步行、景观与城市细节",
+      "blockIds": [
+        "block-plaza"
+      ]
+    },
+    {
+      "id": "verify",
+      "title": "运行、保存与重载验收",
+      "blockIds": [
+        "block-check"
+      ]
+    }
+  ],
+  "guide": {
+    "zones": "id,name,use,polygon:[{x,z}]",
+    "corridors": "id,name,mode:road|rail|metro|tram|walk|bus|ship|air,points:[{x,z,y?,elevation?}],maxGrade?:小数,geometryEvidence?",
+    "stations": "id,name,mode,position:{x,z},assetId?,corridorId,pedestrianAccess,depotConnection",
+    "blocks": "id,name,zoneId,polygon:[{x,z}],dependsOn:[blockId],assetIds:[],status:planned",
+    "heights": "y 是绝对海拔；elevation 是相对地面高度。只有绝对高程可用于离线纵坡计算。"
+  }
+}

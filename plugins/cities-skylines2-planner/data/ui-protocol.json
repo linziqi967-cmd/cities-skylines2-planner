@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "executionComponent": "0.10.1",
+  "runtimeVerified": false,
+  "tools": [
+    "cs2_ui_snapshot",
+    "cs2_ui_action",
+    "cs2_ui_trigger",
+    "cs2_ui_bindings",
+    "cs2_operation_status"
+  ],
+  "guards": [
+    "加载状态",
+    "前台进程与 Unity 焦点",
+    "工具与资产",
+    "选中实体与线路",
+    "城市加载代数",
+    "UI 视图",
+    "一次性分页观察",
+    "控件状态与遮挡",
+    "接收时间期限"
+  ],
+  "receipts": "MCP 使用原 operations 目录持久记录；原生结果缓存限当前游戏进程。未知结果先查询，不能换号自动重放。",
+  "limits": [
+    "单纯派发不证明功能完成或生成实体；实体需独立回读与截图。",
+    "原生回调线程不支持时明确拒绝，不绕过校验。",
+    "第三方 Mod 仅支持已注册且类型受支持的绑定，不能保证任意 Mod。"
+  ]
+}

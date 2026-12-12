@@ -1,0 +1,432 @@
+{
+  "schemaVersion": "cs2.acceptance/v1",
+  "snapshotAt": "2026-11-18",
+  "scope": "截至本批插件部署的实机记录",
+  "complete": false,
+  "gameRuntimeVerifiedForNewBridge": true,
+  "statusDefinitions": {
+    "pending": "尚无足够对应范围的实机证据",
+    "partial": "存在有限范围证据，仍有明确剩余项目",
+    "passed": "对应完整范围已经证明；本快照没有据离线检查授予该状态"
+  },
+  "gates": [
+    {
+      "id": "bridge-load",
+      "title": "执行部件加载",
+      "scope": "确认同一游戏实例运行新 DLL、UI 协议及回调",
+      "status": "passed",
+      "evidenceFiles": [],
+      "requiredEvidence": "进程、版本、加载日志、ping 和实际 UI 请求结果",
+      "remaining": "本次加载和 UI 回调已确认",
+      "omittedLocalEvidence": [
+        "data/bridge-installation.json",
+        "data/runtime-session/index.json"
+      ]
+    },
+    {
+      "id": "ui-complete",
+      "title": "底部全部按钮与子页面",
+      "scope": "逐个展开、悬停、选项及资产卡片",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/ui-index.json"
+      ],
+      "requiredEvidence": "每个实际控件的中文名、路径、参数、前提、观察与截图",
+      "remaining": "已打开经济、交通概览、统计及公园、标志性建筑等分页，剩余资产组合仍需抽验。",
+      "omittedLocalEvidence": [
+        "data/runtime-session/index.json",
+        "data/evidence/operations-071.json"
+      ]
+    },
+    {
+      "id": "asset-live",
+      "title": "资产检索与详情",
+      "scope": "当前加载资产、分类分页、类型、尺寸和来源",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/assets.json"
+      ],
+      "requiredEvidence": "实时枚举与详情对照；未知值保留；实际放置候选区分子资产",
+      "remaining": "离线快照和分页已检查；当前运行加载状态与所有资产放置仍未证明",
+      "omittedLocalEvidence": []
+    },
+    {
+      "id": "mod-runtime",
+      "title": "Mod 当前加载清单",
+      "scope": "配置、安装与实际加载三层分开",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/mod-controls.json",
+        "data/ui-index.json"
+      ],
+      "requiredEvidence": "当前启动的日志及运行状态，与版本和文件哈希对应",
+      "remaining": "已有历史加载及静态程序集证据，不能代替新启动运行证据",
+      "omittedLocalEvidence": []
+    },
+    {
+      "id": "move-it",
+      "title": "Move It",
+      "scope": "本机已安装版本的实际功能",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/mod-controls.json"
+      ],
+      "requiredEvidence": "独立对象及测试道路的选择、过滤、移动、旋转、高度、撤销及重载",
+      "remaining": "两地块分别移动树木约 3 米并读回坐标。",
+      "omittedLocalEvidence": [
+        "data/evidence/construction-070.json",
+        "data/evidence/operations-071.json"
+      ]
+    },
+    {
+      "id": "better-bulldozer",
+      "title": "Better Bulldozer",
+      "scope": "本机已安装版本的实际功能",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/mod-controls.json"
+      ],
+      "requiredEvidence": "过滤范围、子元素归属、持续移除规则、重置与恢复",
+      "remaining": "第二地块点击后目标消失；第一地块通过树木筛选与精确实体拆除完成，纯点击复现仍待核验。",
+      "omittedLocalEvidence": [
+        "data/evidence/construction-070.json",
+        "data/evidence/operations-071.json"
+      ]
+    },
+    {
+      "id": "road-builder",
+      "title": "Road Builder",
+      "scope": "本机已安装版本的实际功能",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/mod-controls.json"
+      ],
+      "requiredEvidence": "受支持断面的创建、模板/实例范围、保存依赖及替换后的网络",
+      "remaining": "定制 35 限速断面已在两个地块建成。",
+      "omittedLocalEvidence": [
+        "data/evidence/construction-070.json",
+        "data/evidence/operations-071.json"
+      ]
+    },
+    {
+      "id": "traffic",
+      "title": "Traffic",
+      "scope": "本机已安装版本的实际功能",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/mod-controls.json"
+      ],
+      "requiredEvidence": "有车路口的连接、优先权、清空/恢复差异及道路替换后的规则",
+      "remaining": "两处已派发让行编辑，待独立读回车道规则。",
+      "omittedLocalEvidence": [
+        "data/evidence/construction-070.json",
+        "data/evidence/operations-071.json"
+      ]
+    },
+    {
+      "id": "road-curves",
+      "title": "直路曲路与高程",
+      "scope": "原生校验、实体位置和完整竖向线形",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/examples.json"
+      ],
+      "requiredEvidence": "直/曲线生成实体、切线连续、全段高程及前后截图",
+      "remaining": "历史道路已建；完整线形与新执行部件回归仍需补查",
+      "omittedLocalEvidence": []
+    },
+    {
+      "id": "road-snap",
+      "title": "道路吸附与拓扑",
+      "scope": "平面路口及叠层网络不误接",
+      "status": "partial",
+      "evidenceFiles": [],
+      "requiredEvidence": "接点、车道或节点拓扑；叠层时明确目标高程",
+      "remaining": "历史道路连接已核对；当前接口按 xz 吸附的叠层风险未完成实测",
+      "omittedLocalEvidence": [
+        "data/evidence/network-topology-verification.json"
+      ]
+    },
+    {
+      "id": "interchanges",
+      "title": "手工四叶草、三向 Y 与紧凑立交",
+      "scope": "逐段建设、曲线高程、所有所需流向及外观",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/examples.json"
+      ],
+      "requiredEvidence": "对应测试实体、各流向连通和侧视截图",
+      "remaining": "历史示例及重载存在；真实车辆负荷与新桥接回归未完成",
+      "omittedLocalEvidence": [
+        "data/evidence/reload-verification.json"
+      ]
+    },
+    {
+      "id": "bridge",
+      "title": "跨河桥梁",
+      "scope": "桥面、墩位、两端衔接和实际通行",
+      "status": "partial",
+      "evidenceFiles": [],
+      "requiredEvidence": "原生桥梁实体、两端拓扑、全桥侧视及车辆路径",
+      "remaining": "历史桥梁几何重载存在；不能据此证明所有桥型和车辆运营",
+      "omittedLocalEvidence": [
+        "data/evidence/reload-verification.json",
+        "data/evidence/construction-070.json"
+      ]
+    },
+    {
+      "id": "road-replace",
+      "title": "道路替换",
+      "scope": "替换后几何、连接、车道、线路及 Traffic",
+      "status": "pending",
+      "evidenceFiles": [],
+      "requiredEvidence": "替换前后实体和连接、受影响设施检查",
+      "remaining": "需要在测试副本运行游戏验证",
+      "omittedLocalEvidence": []
+    },
+    {
+      "id": "building-decoration",
+      "title": "临路建筑与装饰",
+      "scope": "原生校验、位置、入口及功能",
+      "status": "pending",
+      "evidenceFiles": [],
+      "requiredEvidence": "生成实体回读、截图和保存重载",
+      "remaining": "需要在测试副本运行游戏验证",
+      "omittedLocalEvidence": []
+    },
+    {
+      "id": "rail",
+      "title": "铁路",
+      "scope": "客站、货站、轨道、车场及客货运行",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/transit-bridge-evidence.json"
+      ],
+      "requiredEvidence": "场段发车、明确站台、完整有向路径、实际到离及货车道路接入",
+      "remaining": "已连接两端对外铁路，重载后市内与城际线均已发车，城际有乘客。",
+      "omittedLocalEvidence": [
+        "data/runtime-session/index.json",
+        "data/evidence/construction-070.json",
+        "data/evidence/operations-071.json"
+      ]
+    },
+    {
+      "id": "metro",
+      "title": "地铁",
+      "scope": "地下/高架/出入地段、站口、车场和折返",
+      "status": "partial",
+      "evidenceFiles": [],
+      "requiredEvidence": "高程层级、指定站台、车辆完整运行、真实步行到达",
+      "remaining": "重载后线路实有一辆列车，客流需另查。",
+      "omittedLocalEvidence": [
+        "data/runtime-session/index.json",
+        "data/evidence/construction-070.json",
+        "data/evidence/operations-071.json"
+      ]
+    },
+    {
+      "id": "tram",
+      "title": "有轨电车",
+      "scope": "道路升级、独立轨道、站台、车场和双向路径",
+      "status": "partial",
+      "evidenceFiles": [],
+      "requiredEvidence": "道路轨道实体、停靠侧、步行可达和车辆完整运行",
+      "remaining": "线路已创建；发车、运营与本批重载待核验",
+      "omittedLocalEvidence": [
+        "data/runtime-session/index.json",
+        "data/evidence/construction-070.json"
+      ]
+    },
+    {
+      "id": "hub",
+      "title": "综合换乘",
+      "scope": "铁路—地铁—电车—公交—步行衔接",
+      "status": "partial",
+      "evidenceFiles": [],
+      "requiredEvidence": "逐条实际步行换乘路径与各模式运营；站点靠近不充分",
+      "remaining": "需要在测试副本运行游戏验证",
+      "omittedLocalEvidence": [
+        "data/evidence/construction-070.json"
+      ]
+    },
+    {
+      "id": "terrain",
+      "title": "地形改造",
+      "scope": "小范围整平、柔化、坡面及岸线",
+      "status": "partial",
+      "evidenceFiles": [],
+      "requiredEvidence": "参数和前后高程、水体模拟、设施状态、保存重载",
+      "remaining": "两处成功选取平整与柔化，地形变化量仍待量测。",
+      "omittedLocalEvidence": [
+        "data/evidence/construction-070.json",
+        "data/evidence/operations-071.json"
+      ]
+    },
+    {
+      "id": "landscape",
+      "title": "城市美化",
+      "scope": "滨水和坡地断面、街道、建筑、植物与装饰",
+      "status": "partial",
+      "evidenceFiles": [],
+      "requiredEvidence": "鸟瞰/街道/行人视角、连续可达、功能与装饰分开",
+      "remaining": "地标商业建筑和城市公园已落地，两地块已实测单株种植及调整。",
+      "omittedLocalEvidence": [
+        "data/evidence/construction-070.json",
+        "data/evidence/operations-071.json"
+      ]
+    },
+    {
+      "id": "abnormal",
+      "title": "异常验收",
+      "scope": "暂停、未加载、非前台、无效资产、放置受阻",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/ui-protocol.json"
+      ],
+      "requiredEvidence": "逐项真实异常及明确结果；没有把派发视为成功",
+      "remaining": "关闭游戏的 UI 未派发已检查；其余真实游戏条件仍待验证",
+      "omittedLocalEvidence": []
+    },
+    {
+      "id": "receipt",
+      "title": "回执、重复请求与超时",
+      "scope": "请求标识、存档标签、参数、状态、实体及结果回查",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/ui-protocol.json"
+      ],
+      "requiredEvidence": "实际重复/超时结果与独立实体回读；targetSave 标签不是文件身份校验",
+      "remaining": "离线持久回执及旧回执兼容已检查；实际游戏延迟与实体生成仍需验收",
+      "omittedLocalEvidence": []
+    },
+    {
+      "id": "save-reload",
+      "title": "保存重载及恢复",
+      "scope": "测试成果保留且原档未覆盖、无新增插件异常",
+      "status": "partial",
+      "evidenceFiles": [],
+      "requiredEvidence": "同一测试副本重载前后实体、几何、Mod 设置与日志；恢复机制可用",
+      "remaining": "Verified 测试存档重载后核实列车和客流；全部 Mod 设置的重载持久化仍待量测。",
+      "omittedLocalEvidence": [
+        "data/evidence/reload-verification.json",
+        "data/evidence/construction-070.json",
+        "data/evidence/operations-071.json"
+      ]
+    },
+    {
+      "id": "planning",
+      "title": "先规划再分块建设",
+      "scope": "实际地图总规、分区、交通专项与地块任务卡",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/plan-example.json",
+        "data/plan-template.json"
+      ],
+      "requiredEvidence": "真实调查底图和分层规划、依赖顺序、每块施工回读",
+      "remaining": "规划示意与结构检查已提供，虚构示例不是当前地图可施工方案",
+      "omittedLocalEvidence": [
+        "data/evidence/construction-070.json"
+      ]
+    },
+    {
+      "id": "learning",
+      "title": "教程、作品与现实规划学习",
+      "scope": "作者说明、官方资料、可迁移审美和适用边界",
+      "status": "partial",
+      "evidenceFiles": [
+        "data/sources.json"
+      ],
+      "requiredEvidence": "原始来源、版本、学习范围；画面与文字稿分别登记",
+      "remaining": "可用旁白学习不等于画面学完或熟练操作；铁路 B 站媒体限制仍保留",
+      "omittedLocalEvidence": []
+    },
+    {
+      "id": "070-districts",
+      "title": "行政区、服务范围和政策",
+      "scope": "行政区、服务范围和政策",
+      "status": "partial",
+      "evidenceFiles": [
+        "references/practice-districts.md"
+      ],
+      "requiredEvidence": "记录政策前后值和设施服务对象；实测跨界路段与边缘建筑。",
+      "remaining": "产业作业区、区域指派与跨区服务",
+      "omittedLocalEvidence": [
+        "data/evidence/construction-070.json"
+      ]
+    },
+    {
+      "id": "070-upgrades",
+      "title": "车站与建筑原址升级",
+      "scope": "车站与建筑原址升级",
+      "status": "partial",
+      "evidenceFiles": [
+        "references/practice-upgrades.md"
+      ],
+      "requiredEvidence": "记录模块名称与前后容量；轨道站再测站台分配、车辆进出和换乘。自然成长建筑单独记录等级。",
+      "remaining": "其他可升级建筑、扩建后实际客流",
+      "omittedLocalEvidence": [
+        "data/evidence/construction-070.json"
+      ]
+    },
+    {
+      "id": "070-advanced",
+      "title": "左侧高级建造与工具状态",
+      "scope": "左侧高级建造与工具状态",
+      "status": "partial",
+      "evidenceFiles": [
+        "references/practice-advanced.md"
+      ],
+      "requiredEvidence": "按钮切换须复查选中态；施工须回读实体。发生超时先读操作回执。",
+      "remaining": "全部工具逐项切换、落地与复现",
+      "omittedLocalEvidence": [
+        "data/evidence/construction-070.json"
+      ]
+    },
+    {
+      "id": "070-electricity",
+      "title": "电源、变电与分期扩容",
+      "scope": "电源、变电与分期扩容",
+      "status": "partial",
+      "evidenceFiles": [
+        "references/practice-electricity.md"
+      ],
+      "requiredEvidence": "比较 fulfilledConsumption、production、import 和受影响建筑；仅在需求非零时评价供电。",
+      "remaining": "多电压输变电、进口与备用容量",
+      "omittedLocalEvidence": [
+        "data/evidence/construction-070.json"
+      ]
+    },
+    {
+      "id": "070-water",
+      "title": "净水、供水与污水处理",
+      "scope": "净水、供水与污水处理",
+      "status": "partial",
+      "evidenceFiles": [
+        "references/practice-water.md"
+      ],
+      "requiredEvidence": "供水、排污分别记录容量、需求、进出口和末端警告；检查取水污染。",
+      "remaining": "水源污染、排口流向、第二套独立污水系统",
+      "omittedLocalEvidence": [
+        "data/evidence/construction-070.json"
+      ]
+    },
+    {
+      "id": "070-learning",
+      "title": "跨场地复现与证据",
+      "scope": "跨场地复现与证据",
+      "status": "pending",
+      "evidenceFiles": [
+        "references/practice-learning.md"
+      ],
+      "requiredEvidence": "每个案例单独标记资料、控件、落地、模拟、重载和异地复现；缺证据保持待测。",
+      "remaining": "独立场景运行、重载与换地块复验",
+      "omittedLocalEvidence": []
+    }
+  ],
+  "summary": {
+    "total": 31,
+    "passed": 1,
+    "partial": 27,
+    "pending": 3
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "天际线2教程学习"
+  short_description: "通过台式机浏览器整理有来源、版本和核验状态的天际线2知识。"
+  default_prompt: "使用 $cities2-learning 完成本次都市天际线2任务，先规划，再分块实施并核验。"

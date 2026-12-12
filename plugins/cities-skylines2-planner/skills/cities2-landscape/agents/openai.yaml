@@ -1,0 +1,4 @@
+interface:
+  display_name: "天际线2地形与景观"
+  short_description: "中国现代城市的滨水、街道、建筑组合与小范围地形改造。"
+  default_prompt: "使用 $cities2-landscape 完成本次都市天际线2任务，先规划，再分块实施并核验。"

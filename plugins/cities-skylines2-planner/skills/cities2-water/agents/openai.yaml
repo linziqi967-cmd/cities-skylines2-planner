@@ -1,0 +1,4 @@
+interface:
+  display_name: "净水、供水与污水"
+  short_description: "设计并验证净水、供水与污水的游戏内运行结果。"
+  default_prompt: "使用 $cities2-water 先勘察、规划，再施工和回读。"

@@ -1,0 +1,3 @@
+Contains modified CS2MCP bridge source and compiled CS2MCP.dll, distributed under the included Apache License 2.0.
+Modifications on 2026-11-18: UI context/observation guards, dispatch deadlines and operation receipts.
+Referenced Game and Unity assemblies are not included.

@@ -1,0 +1,26 @@
+{
+  "name": "cities-skylines2-planner",
+  "version": "0.8.24",
+  "description": "中国现代写实城市规划、道路与轨道交通、Mod 手册、资产索引和现有 CS2MCP 接入。",
+  "author": {
+    "name": "Personal"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "天际线2城市规划师",
+    "shortDescription": "总规分区、道路轨道、Mod、地形景观与资产检索。",
+    "longDescription": "游戏底图叠绘、紧凑建设、区域与建筑升级、交通、电力与水务，含实机控件检索和复现验收。",
+    "developerName": "Personal",
+    "category": "Productivity",
+    "capabilities": [
+      "Instructions",
+      "MCP tools"
+    ],
+    "defaultPrompt": [
+      "使用天际线2城市规划师，先获取地图和建设范围地形蓝图，与我确认方案方向，再展示多版设计规划图。等我选定施工图后再建设和核验。"
+    ],
+    "logo": "./assets/studio-mark-261212.png",
+    "composerIcon": "./assets/studio-mark-261212.png"
+  }
+}

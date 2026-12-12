@@ -1,0 +1,827 @@
+{
+  "study": {
+    "date": "2026-11-18",
+    "collection": "通过笔记本 Local 用 SSH 指定台式机采集网页图像；模型在本地对照筛选后的图像和来源正文，记录可迁移原则。",
+    "notes": "图像核对仅限各条所列视角。项目效果图与规划导则不视为竣工证据。底图库只发布原创笔记及原作者链接。",
+    "projects": 34,
+    "roadPatterns": 8,
+    "visuallyReviewed": 17,
+    "visualsReviewed": 26
+  },
+  "workflow": [
+    "按设计问题检索同类和跨类型案例",
+    "用同一场地条件比较候选，说明空间记忆点和用地取舍",
+    "先核对入口、路口、标高和运营路径，再看俯视、斜视、街面与关键断面",
+    "用 cs2_design_review_check 检查记录覆盖。实际施工、重载、车流和人流分别验收。"
+  ],
+  "cases": [
+    {
+      "id": "rotterdam",
+      "title": "鹿特丹 Benthemplein 水广场",
+      "category": "built-case",
+      "themes": [
+        "public-space",
+        "terrain",
+        "neighborhood"
+      ],
+      "url": "https://www.urbanisten.nl/work/benthemplein",
+      "observation": "下沉的硬质活动空间兼做雨水储存，旱时仍能当广场使用。",
+      "adaptation": "把需要消化的高差集中在一处，让下沉球场、阶梯座位与上层绕行形成互补。",
+      "precondition": "已有排水去向和绕行通路。",
+      "failureMode": "下沉空间需实测水位和排水，游戏资产摆放无法证明蓄洪能力。",
+      "desktopVisuals": [
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/5f082078d610926644d22e00/42491cca-1ef1-4254-8e82-e44d8ef9362e/02%2Bbird%2Beye%2Bview%2B.jpg?format=750w",
+          "observation": "俯视总图标出了多个下沉盆地及边缘过渡。"
+        }
+      ]
+    },
+    {
+      "id": "sydney",
+      "title": "悉尼 Barangaroo Reserve",
+      "category": "built-case",
+      "themes": [
+        "waterfront",
+        "terrain",
+        "public-space"
+      ],
+      "url": "https://www.pwpla.com/projects/barangaroo-reserve",
+      "observation": "砂岩岸壁、曲折步道和原生植被强化岬角的地形特征。",
+      "adaptation": "将岸线分为贴水通行、斜坡连通和高点观景，坡道尽量沿等高线展开。",
+      "precondition": "地形有可利用的台地和天然视线。",
+      "failureMode": "大开大挖会消耗场地且破坏岸线尺度。",
+      "desktopVisuals": [
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6244901b5326a2313a3f3c91/1689100639286-XHPA4VY2E0GLDEOYSF9N/Barangaroo_Slideshow_01.png?format=750w",
+          "observation": "鸟瞰可辨岬角曲线和沿水一周的公共步道。"
+        },
+        {
+          "url": "https://images.squarespace-cdn.com/content/v1/6244901b5326a2313a3f3c91/1689100647016-LI65CA3LYZS1WEVVVR8D/Barangaroo_Slideshow_04.png?format=750w",
+          "observation": "岩石低岸、弯曲步道和内侧植被依次衔接。"
+        }
+      ]
+    },
+    {
+      "id": "london",
+      "title": "伦敦奥林匹克公园",
+      "category": "built-case",
+      "themes": [
+        "sports",
+        "waterfront",
+        "reuse",
+        "public-space"
+      ],
+      "url": "https://www.lda-design.co.uk/kindling/long-read/the-making-of-the-olympic-park/",
+      "observation": "举办赛事的公园同时考虑赛后公共开放和景观遗产。",
+      "adaptation": "赛事馆与常开球场分别接街，赛后开放动线先成网，临时设施独立分期。",
+      "precondition": "人流与日常服务面可分用，具有可分期的场馆组团。",
+      "failureMode": "赛事需求不足时保留用地与通道，扩大建设前先实测赛事交通。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "singapore",
+      "title": "新加坡碧山宏茂桥公园",
+      "category": "built-case",
+      "themes": [
+        "waterfront",
+        "terrain",
+        "neighborhood"
+      ],
+      "url": "https://www.pub.gov.sg/Public/Places-of-Interest/Our-Reservoirs-and-Waterways/Bishan-Ang-Mo-Kio-Park",
+      "observation": "加冷河自然化改造将河道和公园绿地连成一体，部分岸线在高水位时让水。",
+      "adaptation": "用宽窄变化的岸带组织公园开合。将全天候通道与可短时关闭的低岸步道分层。",
+      "precondition": "查有流向和水位差，能在高线连续通行。",
+      "failureMode": "装饰化水渠或平整水边易产生断头、挡水和淹没。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "madrid",
+      "title": "马德里 Madrid Río",
+      "category": "built-case",
+      "themes": [
+        "waterfront",
+        "infrastructure",
+        "public-space"
+      ],
+      "url": "https://www.west8.com/projects/madrid-rio/",
+      "observation": "机动车道地下化后，河两岸由河滨开放空间和跨河步行连接组织。",
+      "adaptation": "先找能显著缩短的横向过河关系，再把长滨水轴分成不同活动段。",
+      "precondition": "有可替代的穿越路径和可核验的地下纵断面。",
+      "failureMode": "模拟中隧道出入口的过长引坡可能抵消地面收益。",
+      "desktopVisuals": [
+        {
+          "url": "https://www.west8.com/wp-content/uploads/2023/10/S298_N838_repro-1920x1344.jpg",
+          "observation": "滨水绿地、公共场地和分段岸路在城市尺度上形成连续体系。"
+        }
+      ]
+    },
+    {
+      "id": "newyork",
+      "title": "纽约 Hunters Point South",
+      "category": "built-case",
+      "themes": [
+        "waterfront",
+        "terrain",
+        "neighborhood",
+        "public-space"
+      ],
+      "url": "https://swabalsley.com/projects/hunters-point-south-waterfront-park/",
+      "observation": "海滨湿地、公共草坪和高处步道形成观景与岸线保护的多层关系。",
+      "adaptation": "留一段连续低岸，一处抬高观景点，其余用短坡接回住宅网。",
+      "precondition": "至少有一个真实远景方向和可用的高线连接。",
+      "failureMode": "高点造型须兼顾落地坡长、栏杆与护理。",
+      "desktopVisuals": [
+        {
+          "url": "https://swabalsley.com/wp-content/uploads/2019/01/Hunters-Point-South-Waterway-Park-Jonnu-Singleton-0176-2.jpg",
+          "observation": "实景鸟瞰显示草坪、岸边码头与高层社区的退让。"
+        },
+        {
+          "url": "https://swacdn.s3.amazonaws.com/wp-content/uploads/2019/02/16060850/HPS-Open-Space-MP_010_SKETCH.jpg",
+          "observation": "项目草图把水边体验组织成一串不同尺度的节点。"
+        }
+      ]
+    },
+    {
+      "id": "hamburg",
+      "title": "汉堡 HafenCity 滨水公共空间",
+      "category": "built-case",
+      "themes": [
+        "waterfront",
+        "terrain",
+        "neighborhood",
+        "infrastructure"
+      ],
+      "url": "https://www.hafencity.com/en/urban-development/urban-spaces",
+      "observation": "水边散步层和更高的街道与建筑层通过台阶、坡道和广场连接。",
+      "adaptation": "让住宅、服务入口和公交沿高线连成主网络，沿水的低层可分段关闭。",
+      "precondition": "调查上层与沿水标高并预留返回高处的短路。",
+      "failureMode": "多层空间不能只画剖面，必须回到总图核对两层出入口。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "toronto",
+      "title": "多伦多 The Bentway",
+      "category": "built-case",
+      "themes": [
+        "reuse",
+        "infrastructure",
+        "public-space",
+        "street"
+      ],
+      "url": "https://www.waterfrontoronto.ca/our-projects/bentway-project-under-gardiner",
+      "observation": "高架桥墩把桥下空间切成连续场地，活动和通行沿较长的公共空间轴展开。",
+      "adaptation": "保留一条连续通行带，把空间按柱跨分为球场、停留和社区活动小段。",
+      "precondition": "已存在高架且有足够净空、可通行侧向入口。",
+      "failureMode": "柱、坡道和后勤口不能堵停留区或切断连续路。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "utrecht",
+      "title": "乌得勒支 Stationsplein",
+      "category": "built-case",
+      "themes": [
+        "station",
+        "street",
+        "infrastructure"
+      ],
+      "url": "https://www.ectorhoogstad.com/nl/project/stationsplein-utrecht",
+      "observation": "铁路枢纽的自行车设施与高层步行广场分层组织入口和换乘。",
+      "adaptation": "沿用站口短转乘，骑行绕到一侧，站前广场预留雨棚和候车空间。",
+      "precondition": "有确定的站口位置及高差，能实测径路。",
+      "failureMode": "用画面上的直线不能代替站口、楼梯、骑行坡道拓扑。",
+      "desktopVisuals": [
+        {
+          "url": "https://www.ectorhoogstad.com/sites/d10p.ectorhoogstad.com/files/styles/portrait/public/2022-02/170811_113_edited.jpg?itok=G-88k9Ek",
+          "observation": "下沉式骑行停车层以显眼的柱和连续灯光组织空间。"
+        },
+        {
+          "url": "https://www.ectorhoogstad.com/sites/d10p.ectorhoogstad.com/files/styles/portrait_512_2/public/2022-02/170811_162_2.jpg?itok=h_AHmASL",
+          "observation": "扶梯与自行车通道并置但分流。"
+        }
+      ]
+    },
+    {
+      "id": "seoul",
+      "title": "首尔 Seoullo 7017",
+      "category": "built-case",
+      "themes": [
+        "reuse",
+        "station",
+        "infrastructure",
+        "terrain"
+      ],
+      "url": "https://english.seoul.go.kr/policy/urban-planning-ord/seoul-station-7017-project/1-seoul-station-7017-project/",
+      "observation": "废旧高架转换为城市步道，沿线用植物节点和多处垂直接入串起车站周边。",
+      "adaptation": "只有重要跨越段使用高架，在接地处同时配置坡道和清晰方向。",
+      "precondition": "既有断点确实令地面绕行且高处可接入公共节点。",
+      "failureMode": "长高架无中段入口时会横跨社区却用不到。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "paris",
+      "title": "巴黎 Clichy-Batignolles",
+      "category": "built-case",
+      "themes": [
+        "neighborhood",
+        "public-space",
+        "station",
+        "terrain"
+      ],
+      "url": "https://www.parisetmetropole-amenagement.fr/fr/clichy-batignolles-paris-17e",
+      "observation": "铁路更新区围绕大型公园布置街区、住房和公共项目。",
+      "adaptation": "贯通邻里步行轴并让公园面向不同街区，密度从站点节点向公园边逐步过渡。",
+      "precondition": "有足够的公共绿地边界可形成多入口。",
+      "failureMode": "把密度全塞到公园一侧会减少通达并压迫街面。",
+      "desktopVisuals": [
+        {
+          "url": "https://www.parisetmetropole-amenagement.fr/sites/default/files/styles/before_after/public/2020-06/CB_vue%20du%20nord%202020.jpg?itok=DVgkkp0y",
+          "observation": "多边住宅体量围合公园，公园轴线纵向穿过街区。"
+        }
+      ]
+    },
+    {
+      "id": "tokyo",
+      "title": "东京 Shibuya Stream",
+      "category": "built-case",
+      "themes": [
+        "station",
+        "infrastructure",
+        "terrain",
+        "public-space"
+      ],
+      "url": "https://www.nikken.co.jp/en/insights/expertise/shibuya2.html",
+      "observation": "站城更新以城市竖向公共交通核心连接不同标高和街区的步行路线。",
+      "adaptation": "先量铁路、坡脚和站口的标高，选择可维护的少量高差节点，街道来流导入同一公共空间。",
+      "precondition": "地形与铁路形成真实阻隔且各层都有能到达的入口。",
+      "failureMode": "没有平行无障碍通道时，多层楼梯反而扩大绕行。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "shanghai",
+      "title": "上海徐汇西岸",
+      "category": "built-case",
+      "themes": [
+        "waterfront",
+        "reuse",
+        "public-space",
+        "neighborhood"
+      ],
+      "url": "https://www.westbund.com/en/index/ABOUT-WEST-BUND/Area-Overview/District-Overview.html",
+      "observation": "工业岸线更新后形成连续滨江空间，文化设施和原有工业记忆形成节点。",
+      "adaptation": "保持一条完整沿江主路径，把展馆、球场或工业前场以垂江短街插入城市。",
+      "precondition": "有被保留的可辨识工业资产或口岸，社区横向街巷能接通。",
+      "failureMode": "逐段引入大体量建筑会断开水岸开放或造成单调。",
+      "desktopVisuals": [
+        {
+          "url": "http://www.westbund.com/upload/photo_db/2018/09/11/201809112105592344/201809112105592344_1440_600.jpg",
+          "observation": "岸线随江面转弯，保持长距离的公共廊道。"
+        },
+        {
+          "url": "http://www.westbund.com/upload/photo_db/2018/09/11/201809112046566705/201809112046566705_640_360.jpg",
+          "observation": "岸边绿带以树阵沿纵向组织道路、步行和缓冲。"
+        }
+      ]
+    },
+    {
+      "id": "helsinki",
+      "title": "赫尔辛基 Oodi",
+      "category": "built-case",
+      "themes": [
+        "public-space",
+        "terrain",
+        "neighborhood"
+      ],
+      "url": "https://ala.fi/work/helsinki-central-library/",
+      "observation": "前广场连入低门槛的一层，安静空间在高处由悬起的木质体量分隔。",
+      "adaptation": "设计可穿行的入口层，让挑檐成为广场边，退台布置观景或安静功能。",
+      "precondition": "能预留人流可读的入口和停留面。",
+      "failureMode": "只追求屋顶形状会遗漏首层人行与内部外部的联系。",
+      "desktopVisuals": [
+        {
+          "url": "https://ala.fi/wordpress/wp-content/uploads/2016/03/TU-181227-ala-oodi-015-1140x760.jpg",
+          "observation": "曲面深挑檐把广场行人引向亮起的首层。"
+        },
+        {
+          "url": "https://ala.fi/wordpress/wp-content/uploads/2016/03/TU-181227-ala-oodi-022-1140x760.jpg",
+          "observation": "檐下仍保留一条面向城市广场的远景。"
+        }
+      ]
+    },
+    {
+      "id": "barcelona",
+      "title": "巴塞罗那 Sant Antoni",
+      "category": "built-case",
+      "themes": [
+        "public-space",
+        "street",
+        "neighborhood"
+      ],
+      "url": "https://lacasadelaarquitectura.es/recurso/superilla-sant-antoni/d8a9ebd0-6cfe-400e-bea5-8f71a95da48f",
+      "observation": "市场周边以街道重分配和较轻介入形成步行、停留和社区活动空间。",
+      "adaptation": "先减少穿越交通，再把可回收的转角用种植、座椅和低速共用路面串起来。",
+      "precondition": "外围街网与送货、应急、垃圾车路径可替代。",
+      "failureMode": "单点封闭没有替代路径会把冲突和堵点推到下一条街。",
+      "desktopVisuals": [
+        {
+          "url": "https://content.gnoss.ws/carq//imagenes/Documentos/imgsem/d8/d8a9/d8a9ebd0-6cfe-400e-bea5-8f71a95da48f/512c90ef-48db-43f4-a3fa-ee9efaa21ffa_670.jpg",
+          "observation": "地面铺装和树荫把传统街角变成可坐的公共空间。"
+        },
+        {
+          "url": "https://content.gnoss.ws/carq//imagenes/Documentos/imgsem/d8/d8a9/d8a9ebd0-6cfe-400e-bea5-8f71a95da48f/c4a453ef-50dd-4b06-b5b4-5cff9a25f5c9_670.jpg",
+          "observation": "低成本图案和家具将通行与活动分带。"
+        }
+      ]
+    },
+    {
+      "id": "seoulstream",
+      "title": "首尔清溪川",
+      "category": "built-case",
+      "themes": [
+        "waterfront",
+        "reuse",
+        "terrain",
+        "infrastructure"
+      ],
+      "url": "https://english.seoul.go.kr/service/amusement/stream/1-cheonggyecheon/",
+      "observation": "修复后的中心城区溪渠通过多点出入与不同标高的沿岸步道接回城市。",
+      "adaptation": "放大真实步行入口与桥下净空，街面与水位之间设置短路径或坡道。",
+      "precondition": "水和岸高低都可观测，入口能连续落地。",
+      "failureMode": "低位岸线不可作为全天候唯一疏散路。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "copenhagen",
+      "title": "哥本哈根暴雨适应",
+      "category": "plan",
+      "themes": [
+        "terrain",
+        "infrastructure",
+        "street",
+        "neighborhood"
+      ],
+      "url": "https://www.kk.dk/politik/politikker-og-indsatser/klima-miljoe-og-natur/klimatilpasning",
+      "observation": "按自然汇水分区，以地表路线导出超出管网能力的雨水。",
+      "adaptation": "把候选公园与街道剖面一起画，将可淹地和高处可靠通路同时留出来。",
+      "precondition": "调查高程低点、流向和安全排放位置。",
+      "failureMode": "现实汇水策略仅提供布局思路，模拟性能须单独核验。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "vancouver",
+      "title": "温哥华 Olympic Village",
+      "category": "built-case",
+      "themes": [
+        "neighborhood",
+        "waterfront",
+        "reuse"
+      ],
+      "url": "https://vancouver.ca/home-property-development/olympic-village.aspx",
+      "observation": "赛事村转为日常混合社区，公共滨水和公共用途支撑后续使用。",
+      "adaptation": "以日常生活圈安排住宅和社区服务，再为活动人流留可关闭的临时边界。",
+      "precondition": "赛后有稳定需求及可重新分期的公共空间。",
+      "failureMode": "活动宿舍和永久住宅对后勤、安静与入口要求不同。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "detroit",
+      "title": "底特律 Riverfront",
+      "category": "built-case",
+      "themes": [
+        "waterfront",
+        "reuse",
+        "public-space"
+      ],
+      "url": "https://detroitriverfront.org/riverfront",
+      "observation": "不同公园和绿道节点连成公共河岸，横向绿道把滨水与内部市区相连。",
+      "adaptation": "优先修复从内街到河岸的断点，再给长路段分配少量不同活动节点。",
+      "precondition": "有平行干路和至少一个可接入的横向公共廊道。",
+      "failureMode": "装饰岸线易重视觉而轻到达。",
+      "desktopVisuals": [
+        {
+          "url": "https://detroitriverfront.b-cdn.net/files/parks/gabrielrichardfromriver1.jpg",
+          "observation": "水边开放节点通过连续岸带衔接。"
+        },
+        {
+          "url": "https://detroitriverfront.b-cdn.net/files/parks/naliswgreenwayworkerappreciation-2712.jpg",
+          "observation": "旧基础设施的边缘处理允许绿道变为邻里入口。"
+        }
+      ]
+    },
+    {
+      "id": "boston",
+      "title": "波士顿 Rose Kennedy Greenway",
+      "category": "built-case",
+      "themes": [
+        "reuse",
+        "infrastructure",
+        "public-space",
+        "street"
+      ],
+      "url": "https://www.rosekennedygreenway.org/history/",
+      "observation": "旧高架交通走廊的城市地面空间被串为一系列不同用途的小公园。",
+      "adaptation": "把原走廊当若干段分别设计，过街做成公园的一部分，保持视线连贯。",
+      "precondition": "地面交通迁移已可用，跨街口距离能核算。",
+      "failureMode": "图面绿带连续时仍可能被车行干线切断。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "curitiba",
+      "title": "库里蒂巴 BRT",
+      "category": "built-case",
+      "themes": [
+        "station",
+        "street",
+        "infrastructure"
+      ],
+      "url": "https://www.curitiba.pr.gov.br/noticias/brt-completa-50-anos-em-curitiba-sistema-ganha-velocidade-e-veiculos-eletricos/75042",
+      "observation": "干线快速公交使用专用走廊与公交停靠设施，同城市走廊更新结合。",
+      "adaptation": "先定线路、专用段与发车停靠逻辑，再定道路断面、站台和周边密度。",
+      "precondition": "有足够公交需求与可供车辆折返或通过的空间。",
+      "failureMode": "给道路留出客车回转和服务入口后才能精简占地。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "medellin",
+      "title": "麦德林 Parques del Río",
+      "category": "built-case",
+      "themes": [
+        "waterfront",
+        "infrastructure",
+        "public-space",
+        "reuse"
+      ],
+      "url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-alcaldia-de-medellin-entrego-las-obras-de-parques-del-rio-que-albergaran-nuevos-espacios-de-ciudad/",
+      "observation": "部分道路置入地下，在河边重获公共空间和横向连接。",
+      "adaptation": "优先找一个断点做连通实验，选隧道、短跨或地面重分配中收益明确的方案。",
+      "precondition": "现状走廊确是阻隔且交通转移后有出入口空间。",
+      "failureMode": "引坡、通风、管线和施工成本都影响净收益。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "chicago",
+      "title": "芝加哥 Riverwalk",
+      "category": "built-case",
+      "themes": [
+        "waterfront",
+        "terrain",
+        "public-space"
+      ],
+      "url": "https://www.sasaki.com/projects/chicago-riverwalk/",
+      "observation": "桥与桥之间的滨河段以不同活动和临水标高形成连续公共步道。",
+      "adaptation": "顺岸排布静坐、台阶、亲水平台，桥下把通行坡度和净空作为几何先验。",
+      "precondition": "逐桥有可走净空和能接回街面的入口。",
+      "failureMode": "不能让浮台、岸坡和引桥挡断整条连续走线。",
+      "desktopVisuals": [
+        {
+          "url": "https://www.sasaki.com/wp-content/uploads/2019/10/0369-cpp-9693_large-1800x1198.jpg",
+          "observation": "临水阶梯、上层街道与桥下通行在一张照片里形成可读断面。"
+        }
+      ]
+    },
+    {
+      "id": "auckland",
+      "title": "奥克兰 Wynyard Quarter",
+      "category": "built-case",
+      "themes": [
+        "waterfront",
+        "reuse",
+        "street",
+        "neighborhood"
+      ],
+      "url": "https://ourauckland.aucklandcouncil.govt.nz/news/2021/06/wynyard-quarter-where-history-and-sustainability-walk-side-by-side/",
+      "observation": "港区更新保留工业身份，公共街巷、开放空间和沿岸界面串接。",
+      "adaptation": "把港区使用的硬边与社区步行的软边分开，保留可读的工业构筑物为街角锚点。",
+      "precondition": "既有遗迹可作为可见节点且服务活动有独立路径。",
+      "failureMode": "货运与公共岸线共用门口会产生高峰冲突。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "melbourne",
+      "title": "墨尔本 Federation Square",
+      "category": "built-case",
+      "themes": [
+        "station",
+        "public-space",
+        "terrain",
+        "infrastructure"
+      ],
+      "url": "https://www.batessmart.com/projects/fed-square/",
+      "observation": "在铁路设施上建设公共文化空间，用地形和围合组织城市广场。",
+      "adaptation": "站口人流朝街角广场汇入，边缘高差用短阶梯、坡道和可穿行建筑缝隙吸收。",
+      "precondition": "铁路盖板或地形底盘已经有明确范围和降落点。",
+      "failureMode": "过宽广场会拉长步行，跨越基础设施需单独验净空。",
+      "desktopVisuals": [
+        {
+          "url": "https://wp.batessmart.com/app/uploads/2025/04/Federation_Square_N7.jpg",
+          "observation": "围合的场地在夜间容纳聚集，建筑界面留出进入方向。"
+        },
+        {
+          "url": "https://wp.batessmart.com/app/uploads/2025/04/M9093_N178.jpg",
+          "observation": "室内阶梯形成可同时停留和观看的公共空间。"
+        }
+      ]
+    },
+    {
+      "id": "dallas",
+      "title": "达拉斯 Klyde Warren Park",
+      "category": "built-case",
+      "themes": [
+        "infrastructure",
+        "public-space",
+        "reuse",
+        "neighborhood"
+      ],
+      "url": "https://ojb-studios.com/work/klydewarrenpark/",
+      "observation": "在下沉高速上方修建公园以连接两侧城区，并用多种小尺度活动组织边缘。",
+      "adaptation": "追踪跨线需求的主轴，把开敞草地和小场地放在跨越点两侧。",
+      "precondition": "下部线路净空、结构概念、两端等高接入可核对。",
+      "failureMode": "大尺度盖板方案占用维护能力，要与短跨、轻量步桥比较。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "jurong",
+      "title": "新加坡裕廊创新区",
+      "category": "plan",
+      "themes": [
+        "industry",
+        "street",
+        "station",
+        "neighborhood"
+      ],
+      "url": "https://www.jtc.gov.sg/juronginnovationdistrict/connectivity",
+      "observation": "园区交通方案把公共交通、骑行步行与物流接入作为不同网络组织。",
+      "adaptation": "主货运口直接接集散路，工人入口向公交和绿廊；用一横一纵两条实测线路保证货运与通勤各自贯通。",
+      "precondition": "有独立货运出口及能核对的公交路线。",
+      "failureMode": "工业地标式街景无法代替卸货回转、工人可达与污染缓冲。",
+      "desktopVisuals": [
+        {
+          "url": "https://www.jtc.gov.sg/juronginnovationdistrict/-/media/Project/JTC-CX/JID/03_Connectivity/Desktop/jid-dt-connectivity-01.jpg?iar=0&hash=0CBB74B887F3C3D82956CB9423019C6F",
+          "observation": "方案表现图中，上层公共绿廊和地面空间错层组织。"
+        },
+        {
+          "url": "https://www.jtc.gov.sg/juronginnovationdistrict/-/media/Project/JTC-CX/JID/03_Connectivity/Desktop/jid-dt-connectivity-02.jpg?iar=0&hash=1BD8C26A65BE0763BC02A0D5DC77598A",
+          "observation": "物流隧道参考图说明货车空间与公共面可分层布置。"
+        }
+      ]
+    },
+    {
+      "id": "kalundborg",
+      "title": "丹麦 Kalundborg 工业共生",
+      "category": "built-case",
+      "themes": [
+        "industry",
+        "infrastructure"
+      ],
+      "url": "https://www.symbiosis.dk/en/okosystem-bag-kalundborg-symbiose/",
+      "observation": "多主体共享水、能源和材料流，区位关系服务于实际供需链。",
+      "adaptation": "按供需和运输构建厂区组合，并将净水、污水、电力和清运作为施工前置。",
+      "precondition": "先读游戏实际有的资源产销和服务指标。",
+      "failureMode": "真实副产品共生机制须在游戏中核验；可以先迁移布局与管线组织。",
+      "desktopVisuals": [
+        {
+          "url": "https://www.symbiosis.dk/wp-content/uploads/2025/03/Streams_WEB_EN-5-1.gif",
+          "observation": "产业流向图以线显示多个组织之间的资源联系。"
+        }
+      ]
+    },
+    {
+      "id": "maasvlakte",
+      "title": "鹿特丹港区货运",
+      "category": "built-case",
+      "themes": [
+        "industry",
+        "infrastructure",
+        "street"
+      ],
+      "url": "https://www.rotterdam.nl/en/maasvlakte-freight",
+      "observation": "港区为货车设定可识别的管控范围和货运入口。",
+      "adaptation": "圈定货车入口与内部循环，集中装卸；以独立通勤走廊和缓冲边界接住居民区。",
+      "precondition": "有可靠对外货运路径以及回车或循环空间。",
+      "failureMode": "入口限制或道路塞车会让排队回溢，须看装卸和外接方向。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "vauban",
+      "title": "弗赖堡 Vauban 小区",
+      "category": "built-case",
+      "themes": [
+        "neighborhood",
+        "street",
+        "station"
+      ],
+      "url": "https://www.freiburg.de/pb/%2CLen_US/208732.html",
+      "observation": "新区将电车与低车流街区、步行和骑行连接一同安排。",
+      "adaptation": "做外侧机动车、里面慢行的住区。检查服务车能到每个院落出口。",
+      "precondition": "有公交骨干、真实步行净距和可到达的沿街入口。",
+      "failureMode": "所谓慢行内部依然需要服务与应急到达，庭院不宜全封闭。",
+      "desktopVisuals": [
+        {
+          "url": "https://www.freiburg.de/pb/site/Freiburg/get/params_E2027972989/2210748/20210601frbpse001.jpg",
+          "observation": "住宅沿街连续，首层退让与建筑颜色变化分节控制尺度。"
+        }
+      ]
+    },
+    {
+      "id": "eighthouse",
+      "title": "哥本哈根 8 House 住区",
+      "category": "built-case",
+      "themes": [
+        "neighborhood",
+        "terrain",
+        "public-space"
+      ],
+      "url": "https://css.big.dk/projects/8-house-2021",
+      "observation": "连续坡道和高低变化把不同住宅、公用空间与院落沿一条步行脊线组织。",
+      "adaptation": "先用两层地面和口袋院落表达高差，按日照与入口把高体量放在合适一侧。",
+      "precondition": "存在可实现的坡道坡长、公共入口和有效围合。",
+      "failureMode": "不要依赖特殊资产实现功能；模拟中核对可走的地面旁路。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "punggol",
+      "title": "新加坡 Punggol 滨水规划",
+      "category": "plan",
+      "themes": [
+        "waterfront",
+        "neighborhood",
+        "station",
+        "industry",
+        "terrain"
+      ],
+      "url": "https://www.ura.gov.sg/guidelines/urban-design/punggol-digital-district/",
+      "observation": "设计导则要求开放界面、连续步骑系统和有高差变化的绿色空间。",
+      "adaptation": "以面水的人行通廊与街区缝隙建立可穿行岸线，站点、住区和创新用地由高处主路径连接。",
+      "precondition": "不同季节水位、站口和日常服务路径可测。",
+      "failureMode": "不要把连续河岸画成连续建筑墙；底部装卸、屋顶绿地皆按可达性判断。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "tottenham",
+      "title": "伦敦 Tottenham Hotspur 体育场",
+      "category": "built-case",
+      "themes": [
+        "sports",
+        "public-space",
+        "street"
+      ],
+      "url": "https://populous.com/showcases/tottenham-hotspur-football-club",
+      "observation": "可切换比赛用途的场馆和南看台的活动空间支持不同场景。",
+      "adaptation": "给主赛事馆、社区馆及沿街前厅独立入口，日常开放边缘，赛日可管理排队。",
+      "precondition": "清楚平日和赛日两套人流、公交、后勤。",
+      "failureMode": "高峰散场时长取决于接驳容量，建成几何本身无客流证明。",
+      "desktopVisuals": [
+        {
+          "url": "https://populous.com/uploads/2018/01/Populous_Tottenham-Hotspur-Stadium_Credit-Edward-Hill_3.jpg",
+          "observation": "室内视角可见连续看台围合与大跨度屋盖。"
+        }
+      ]
+    },
+    {
+      "id": "kallang",
+      "title": "新加坡 The Kallang 体育片区",
+      "category": "built-case",
+      "themes": [
+        "sports",
+        "waterfront",
+        "station",
+        "public-space"
+      ],
+      "url": "https://change.sportshub.com.sg/venues-facilities",
+      "observation": "多个体育设施与休闲场所分布在同一目的地，可分别使用。",
+      "adaptation": "共用公交、滨水和主步行网；泳馆、训练馆和大众球场在小尺度服务单元独立运行。",
+      "precondition": "主设施之间路线清晰，独立开放及后勤可核验。",
+      "failureMode": "各场馆可能同时使用，要体检集散节点和公共岸线的连续性。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "junction-basics",
+      "title": "平面路口：冲突点与转角",
+      "category": "road-pattern",
+      "themes": [
+        "street",
+        "interchange"
+      ],
+      "url": "https://nacto.org/publication/urban-street-design-guide/intersections/intersection-design-principles/",
+      "observation": "交叉、汇入、分流和过街共同决定冲突。收窄转弯与过街距离有助于降低速度和强化行人识别。",
+      "adaptation": "先画各方向的转向与过街，用 T 形、保留四向、分相位或限制低需求转向做比较。",
+      "precondition": "可查各方向需求、邻近路口、公交或货车转弯以及视距。",
+      "failureMode": "改后看等待与排队是否回溢；平面原理和本机路径行为分别验收。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "single-roundabout",
+      "title": "小型单车道环岛",
+      "category": "road-pattern",
+      "themes": [
+        "street",
+        "interchange"
+      ],
+      "url": "https://highways.fhwa.dot.gov/safety/proven-safety-countermeasures/roundabouts",
+      "observation": "进口偏转减速，进岛让行，用低速汇分流替代部分横向冲突。",
+      "adaptation": "低至中流量且需求较均时对比紧凑环岛和 T 形路口；布设分流岛与退后的过街。",
+      "precondition": "各入口可形成真实偏转，公交与货车回转包络放得下。",
+      "failureMode": "单方向流量偏置可能压住支路；环岛入口需看排队、速度与行人跨越。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "diamond",
+      "title": "菱形立交：高速接城市集散路",
+      "category": "road-pattern",
+      "themes": [
+        "interchange",
+        "street",
+        "infrastructure"
+      ],
+      "url": "https://www.txdot.gov/manuals/des/rdw/chapter-15-grade-separations-and-interchanges-/15-3-types-of-interchanges.html",
+      "observation": "四条匝道将高速转向集中到横向道路两侧的端点路口。",
+      "adaptation": "优先测试紧凑菱形。匝道沿主线收布，横向街道保留过街和公交，通过信号和车道管理端点。",
+      "precondition": "主线不受横向路口直接控制，端点有排队储存。",
+      "failureMode": "匝道排队回溢主线时重新分配功能、间距和转向。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "ddi",
+      "title": "变向菱形 DDI",
+      "category": "road-pattern",
+      "themes": [
+        "interchange",
+        "street",
+        "infrastructure"
+      ],
+      "url": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc-2/geometrics.cfm",
+      "observation": "横向道路在两端交叉换边，使部分进出高速转向无需穿越对向直行。",
+      "adaptation": "在传统菱形主要左转冲突明确时比较 DDI；精确复建双交叉和转向车道。",
+      "precondition": "能表达两处受控交叉、正确的车道方向和连续人行。",
+      "failureMode": "任何方向不连通即停止；换边需要真实路径与重载验证。",
+      "desktopVisuals": [
+        {
+          "url": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc-2/images/banner-intersection-interchange-geometrics.jpg",
+          "observation": "官方航拍能辨认横向道路两端的换边节点和匝道关系。"
+        }
+      ]
+    },
+    {
+      "id": "trumpet",
+      "title": "喇叭形：三岔终点",
+      "category": "road-pattern",
+      "themes": [
+        "interchange",
+        "infrastructure"
+      ],
+      "url": "https://www.txdot.gov/manuals/des/rdw/chapter-15-grade-separations-and-interchanges-/15-3-types-of-interchanges.html",
+      "observation": "三岔匝道可用直连和低速回环实现目标方向。",
+      "adaptation": "大流量转向使用半定向或定向匝道，小流量方向才考虑回环。",
+      "precondition": "确认主路线方向、地下管线、回环占地和纵坡。",
+      "failureMode": "小地块先测试紧凑 Y 形或单向定向连接；弯道视距、引坡长度及道路地图边界同时核查。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "directional",
+      "title": "定向 T 与多层定向互通",
+      "category": "road-pattern",
+      "themes": [
+        "interchange",
+        "infrastructure",
+        "terrain"
+      ],
+      "url": "https://www.txdot.gov/manuals/des/rdw/chapter-15-grade-separations-and-interchanges-/15-3-types-of-interchanges.html",
+      "observation": "优先高流向可减少小半径回环，代价是跨线结构和更长引坡。",
+      "adaptation": "按实际需求分配标高和优先匝道；先搭主线交叉，再逐条校核匝道端。",
+      "precondition": "主导转向交通量、净空和足够引坡距离明确。",
+      "failureMode": "高线位或全定向结构会拉大占地；回读各方向、桥墩、重叠道路和桥下净空。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "cloverleaf",
+      "title": "部分苜蓿叶与全苜蓿叶",
+      "category": "road-pattern",
+      "themes": [
+        "interchange",
+        "infrastructure"
+      ],
+      "url": "https://www.txdot.gov/manuals/des/rdw/chapter-15-grade-separations-and-interchanges-/15-3-types-of-interchanges.html",
+      "observation": "回环可实现多种转向，短距离相邻汇入与分出形成交织。",
+      "adaptation": "只有受约束的一侧设置回环时，比较半苜蓿叶；增加集散道前先量交织和并入空间。",
+      "precondition": "有可用象限、匝道足迹和充足的分合流空间。",
+      "failureMode": "在密集城区或短段条件下优先缩减回环；核对主线与集散车道的实际走行。",
+      "desktopVisuals": []
+    },
+    {
+      "id": "separation",
+      "title": "城市道路高架、地面与下穿",
+      "category": "road-pattern",
+      "themes": [
+        "interchange",
+        "terrain",
+        "infrastructure",
+        "street"
+      ],
+      "url": "https://www.txdot.gov/manuals/des/rdw/chapter-15-grade-separations-and-interchanges-/15-3-types-of-interchanges.html",
+      "observation": "分层可以保留交叉线路的连续性；上下两网络可以设计为互通或仅分离。",
+      "adaptation": "同时画俯视和纵断面，查坡脚、竖曲过渡、节点标高、桥墩和下方街道；只需解交叉且地面网络可用时先评估简单分离。",
+      "precondition": "调查高压线、轨道和水位，原生预览通过。",
+      "failureMode": "视觉叠放能掩盖断接；以实体和实际路径证据为准。",
+      "desktopVisuals": []
+    }
+  ]
+}

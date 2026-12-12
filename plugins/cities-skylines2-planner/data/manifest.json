@@ -1,0 +1,82 @@
+{
+  "plugin": "cities-skylines2-planner",
+  "displayName": "天际线2城市规划师",
+  "version": "0.8.24",
+  "installedTarget": "台式机 本地环境 的 Codex",
+  "knowledgeDate": "2026-11-19",
+  "architecture": "笔记本 Local 推理 → SSH → 台式机 Node MCP → 已有游戏回环桥接；无远程 AI 调用",
+  "counts": {
+    "guides": 208,
+    "toolbarFamilies": 18,
+    "uiLocalizationReferences": 1229,
+    "assets": 23160,
+    "uniqueAssetIds": 23156,
+    "modUiBundles": 29,
+    "examples": 4,
+    "sources": 111,
+    "skills": 9,
+    "modControlDeclarations": 162,
+    "compiledDefaultBindings": 27,
+    "availableTranscriptsReviewed": 10,
+    "studioCases": 5,
+    "studioReviewedPages": 16,
+    "visualCaseStudies": 34,
+    "roadDesignPatterns": 8,
+    "reviewedCaseImages": 26,
+    "roadInventoryEntries": 61,
+    "corridorDesignTypes": 5,
+    "corridorSiteConditions": 7,
+    "districtNetworkProfiles": 15,
+    "districtNetworkSources": 30,
+    "districtNetworkInterfaces": 10
+  },
+  "installedMods": {
+    "Move It": "0.5.16.0",
+    "Better Bulldozer": "1.3.19.0",
+    "Road Builder": "0.8.0.0",
+    "Traffic": "0.2.13.0",
+    "Map Texture Replacer": "3.0.1.0"
+  },
+  "bridge": {
+    "lastLoadedVersion": "0.10.1",
+    "uiProtocol": 2,
+    "gameStateAtDeployment": "Game",
+    "externalScriptSha256": "65823176261b66d713f98fcec9c312e4c7a6d567f208ec60aed92e9c67bd795f"
+  },
+  "evidenceLevels": [
+    "资料已核对",
+    "已实测",
+    "未验证",
+    "不支持"
+  ],
+  "limits": [
+    "未完成全部视频的字幕/画面学习；相关来源逐项标明。",
+    "底部功能家族与资产快照已编目，全部按钮和子界面尚需游戏内逐项核对。",
+    "0.7.1 已实测客运发车与出租车载客。Traffic 规则独立回读和完整 Mod 复现仍待完成。",
+    "既有道路示范证明同一测试地图中的建设和拓扑，不证明真实城市交通负荷表现。"
+  ],
+  "runtimeSession": {
+    "testSave": "CS2MCP-Lab-20261118-Runtime063",
+    "date": "2026-11-18",
+    "ping": {
+      "ok": true,
+      "mod": "CS2MCP",
+      "version": "0.10.1",
+      "gameMode": "Game",
+      "isLoading": false,
+      "uiProtocol": 2,
+      "uiVerification": "implementation present; native UI behavior requires runtime verification"
+    },
+    "panels": 62,
+    "completeCategories": 19,
+    "pages": 42,
+    "cardSlots": 558,
+    "linesCreated": 3,
+    "pending": [
+      "车辆实际发车",
+      "本批轨道保存重载",
+      "其余分页与按钮功能",
+      "四个 Mod 的完整操作"
+    ]
+  }
+}

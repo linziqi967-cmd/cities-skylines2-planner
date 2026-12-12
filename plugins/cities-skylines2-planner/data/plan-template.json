@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "cs2.city-plan/v1",
+  "name": "中国现代写实城市规划",
+  "style": "中国现代写实",
+  "map": {
+    "name": "待调查",
+    "targetSave": null,
+    "surveyedAt": null,
+    "bounds": {
+      "minX": -7168,
+      "maxX": 7168,
+      "minZ": -7168,
+      "maxZ": 7168
+    }
+  },
+  "assumptions": [
+    "先补充实际地图调查；模板不是已经通过放置校验的方案"
+  ],
+  "zones": [],
+  "corridors": [],
+  "stations": [],
+  "blocks": [],
+  "phases": [
+    {
+      "id": "survey",
+      "title": "调查与生态/交通预留",
+      "blockIds": []
+    },
+    {
+      "id": "ground",
+      "title": "分块整地",
+      "blockIds": []
+    },
+    {
+      "id": "trunk",
+      "title": "骨干道路与轨道",
+      "blockIds": []
+    },
+    {
+      "id": "district",
+      "title": "片区路网、站点与场段",
+      "blockIds": []
+    },
+    {
+      "id": "services",
+      "title": "必要市政与街区建筑",
+      "blockIds": []
+    },
+    {
+      "id": "landscape",
+      "title": "步行、景观与城市细节",
+      "blockIds": []
+    },
+    {
+      "id": "verify",
+      "title": "运行、保存与重载验收",
+      "blockIds": []
+    }
+  ],
+  "guide": {
+    "zones": "id,name,use,polygon:[{x,z}]",
+    "corridors": "id,name,mode:road|rail|metro|tram|walk|bus|ship|air,points:[{x,z,y?,elevation?}],maxGrade?:小数,geometryEvidence?",
+    "stations": "id,name,mode,position:{x,z},assetId?,corridorId,pedestrianAccess,depotConnection",
+    "blocks": "id,name,zoneId,polygon:[{x,z}],dependsOn:[blockId],assetIds:[],status:planned",
+    "heights": "y 是绝对海拔；elevation 是相对地面高度。只有绝对高程可用于离线纵坡计算。",
+    "calibration": "平坦区域近垂直截图；4 个点含 x,z 世界米和 u,v 原图像素。前三点配准，第四点独立检验。",
+    "utilities": "[{id,name,mode:electricity|water|sewage,points:[{x,z}]}]"
+  },
+  "design": {
+    "footprintReason": "",
+    "alternatives": [],
+    "calibration": []
+  },
+  "utilities": []
+}

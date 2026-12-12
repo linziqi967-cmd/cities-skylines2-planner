@@ -1,0 +1,638 @@
+[
+  {
+    "name": "cs2_asset_catalog",
+    "status": "已实测",
+    "scope": "帕拉蒂尼桥测试存档；运行读取或实体回读通过",
+    "offline": false
+  },
+  {
+    "name": "cs2_asset_index",
+    "status": "已实测",
+    "scope": "已安装 Codex 插件的离线 SSH/MCP 查询验证；不证明游戏内建设或 Mod 功能",
+    "offline": true
+  },
+  {
+    "name": "cs2_budget",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_build_road",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_buildings_near",
+    "status": "已实测",
+    "scope": "帕拉蒂尼桥测试存档；运行读取或实体回读通过",
+    "offline": false
+  },
+  {
+    "name": "cs2_buy_map_tiles",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_capabilities",
+    "status": "已实测",
+    "scope": "新桥接启动后通过本机 SSH/MCP 查询；主菜单状态",
+    "offline": true
+  },
+  {
+    "name": "cs2_city_overview",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_city_plan_template",
+    "status": "已实测",
+    "scope": "已安装 Codex 插件的离线 SSH/MCP 查询验证；不证明游戏内建设或 Mod 功能",
+    "offline": true
+  },
+  {
+    "name": "cs2_city_services",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_connect_road",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_construction_examples",
+    "status": "已实测",
+    "scope": "已安装 Codex 插件的离线 SSH/MCP 查询验证；不证明游戏内建设或 Mod 功能",
+    "offline": true
+  },
+  {
+    "name": "cs2_create_district",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_create_transit_line",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_delete_transit_line",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_demand",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_demolish",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_district_policies",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_find_prefabs",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_game_state",
+    "status": "已实测",
+    "scope": "新桥接启动后通过本机 SSH/MCP 查询；主菜单状态",
+    "offline": false
+  },
+  {
+    "name": "cs2_get_camera",
+    "status": "已实测",
+    "scope": "帕拉蒂尼桥测试存档；运行读取或实体回读通过",
+    "offline": false
+  },
+  {
+    "name": "cs2_get_fees",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_get_loan",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_get_taxes",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_gridmap",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_inspect",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_labor",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_learning_guide",
+    "status": "已实测",
+    "scope": "已安装 Codex 插件的离线 SSH/MCP 查询验证；不证明游戏内建设或 Mod 功能",
+    "offline": true
+  },
+  {
+    "name": "cs2_learning_sources",
+    "status": "已实测",
+    "scope": "已安装 Codex 插件的离线 SSH/MCP 查询验证；不证明游戏内建设或 Mod 功能",
+    "offline": true
+  },
+  {
+    "name": "cs2_left_road_card_guide",
+    "status": "未验证",
+    "scope": "存在实现，未完成当前游戏功能验收",
+    "offline": true
+  },
+  {
+    "name": "cs2_line_policies",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_line_vehicles",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_list_buildings",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_list_districts",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_list_map_tiles",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_list_objects",
+    "status": "已实测",
+    "scope": "帕拉蒂尼桥测试存档；运行读取或实体回读通过",
+    "offline": false
+  },
+  {
+    "name": "cs2_list_roads",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_list_transit_lines",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_list_transit_stops",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_list_zones",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_mod_control_index",
+    "status": "已实测",
+    "scope": "已安装 Codex 插件的离线 SSH/MCP 查询验证；不证明游戏内建设或 Mod 功能",
+    "offline": true
+  },
+  {
+    "name": "cs2_mod_inventory",
+    "status": "已实测",
+    "scope": "新桥接启动后通过本机 SSH/MCP 查询；主菜单状态",
+    "offline": true
+  },
+  {
+    "name": "cs2_mod_ui_catalog",
+    "status": "已实测",
+    "scope": "29 份安装脚本静态目录查询；不代表界面点击通过",
+    "offline": true
+  },
+  {
+    "name": "cs2_notifications",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_objects_near",
+    "status": "未验证",
+    "scope": "存在实现，未完成当前游戏功能验收",
+    "offline": false
+  },
+  {
+    "name": "cs2_operation_status",
+    "status": "未验证",
+    "scope": "存在实现，未完成当前游戏功能验收",
+    "offline": true
+  },
+  {
+    "name": "cs2_ping",
+    "status": "已实测",
+    "scope": "新桥接启动后通过本机 SSH/MCP 查询；主菜单状态",
+    "offline": false
+  },
+  {
+    "name": "cs2_place_building",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_place_roadside",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_place_shoreline",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_place_transit_stop",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_planner_status",
+    "status": "已实测",
+    "scope": "已安装 Codex 插件的离线 SSH/MCP 查询验证；不证明游戏内建设或 Mod 功能",
+    "offline": true
+  },
+  {
+    "name": "cs2_policies",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_prefab_info",
+    "status": "已实测",
+    "scope": "帕拉蒂尼桥测试存档；运行读取或实体回读通过",
+    "offline": false
+  },
+  {
+    "name": "cs2_replace_road",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_review_city_plan",
+    "status": "已实测",
+    "scope": "已安装 Codex 插件的离线 SSH/MCP 查询验证；不证明游戏内建设或 Mod 功能",
+    "offline": true
+  },
+  {
+    "name": "cs2_review_road_design",
+    "status": "已实测",
+    "scope": "本轮编译、行为测试及本机SSH/MCP调用通过；属于知识建议/调用者证据整理，不是游戏内设计自动验收",
+    "offline": true
+  },
+  {
+    "name": "cs2_road_design_brief",
+    "status": "已实测",
+    "scope": "本轮编译、行为测试及本机SSH/MCP调用通过；属于知识建议/调用者证据整理，不是游戏内设计自动验收",
+    "offline": true
+  },
+  {
+    "name": "cs2_road_design_knowledge",
+    "status": "已实测",
+    "scope": "本轮编译、行为测试及本机SSH/MCP调用通过；属于知识建议/调用者证据整理，不是游戏内设计自动验收",
+    "offline": true
+  },
+  {
+    "name": "cs2_road_graph",
+    "status": "已实测",
+    "scope": "帕拉蒂尼桥测试存档；运行读取或实体回读通过",
+    "offline": false
+  },
+  {
+    "name": "cs2_road_panel_guide",
+    "status": "未验证",
+    "scope": "存在实现，未完成当前游戏功能验收",
+    "offline": true
+  },
+  {
+    "name": "cs2_road_reference",
+    "status": "未验证",
+    "scope": "存在实现，未完成当前游戏功能验收",
+    "offline": true
+  },
+  {
+    "name": "cs2_run_simulation",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_runtime_assemblies",
+    "status": "已实测",
+    "scope": "新桥接启动后通过本机 SSH/MCP 查询；主菜单状态",
+    "offline": false
+  },
+  {
+    "name": "cs2_save_game",
+    "status": "已实测",
+    "scope": "当前会话直接调用桥接端点；非 MCP 客户端全链路验证",
+    "offline": false
+  },
+  {
+    "name": "cs2_screenshot",
+    "status": "已实测",
+    "scope": "帕拉蒂尼桥测试存档；运行读取或实体回读通过",
+    "offline": false
+  },
+  {
+    "name": "cs2_service_budgets",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_set_camera",
+    "status": "已实测",
+    "scope": "帕拉蒂尼桥测试存档；运行读取或实体回读通过",
+    "offline": false
+  },
+  {
+    "name": "cs2_set_district_policy",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_set_fee",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_set_junction_control",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_set_line_policy",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_set_line_vehicles",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_set_loan",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_set_policy",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_set_service_budget",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_set_simulation",
+    "status": "已实测",
+    "scope": "当前会话直接调用桥接端点；非 MCP 客户端全链路验证",
+    "offline": false
+  },
+  {
+    "name": "cs2_set_tax",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_statistics",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_structures_services_guide",
+    "status": "未验证",
+    "scope": "存在实现，未完成当前游戏功能验收",
+    "offline": true
+  },
+  {
+    "name": "cs2_terrain",
+    "status": "已实测",
+    "scope": "帕拉蒂尼桥测试存档；运行读取或实体回读通过",
+    "offline": false
+  },
+  {
+    "name": "cs2_tiles_info",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_tracked_build",
+    "status": "已实测",
+    "scope": "直路、曲线吸附、替换、临路消防站、树木、桥梁及坡道；去重与歧义拒绝通过。重载尚未验证。",
+    "offline": false
+  },
+  {
+    "name": "cs2_traffic",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_ui_action",
+    "status": "未验证",
+    "scope": "协议 2 的上下文/DOM/回执测试属于离线检查；需加载新桥接后在测试存档逐项验证",
+    "offline": false
+  },
+  {
+    "name": "cs2_ui_bindings",
+    "status": "未验证",
+    "scope": "协议 2 的上下文/DOM/回执测试属于离线检查；需加载新桥接后在测试存档逐项验证",
+    "offline": false
+  },
+  {
+    "name": "cs2_ui_guide",
+    "status": "已实测",
+    "scope": "新桥接启动后通过本机 SSH/MCP 查询；主菜单状态",
+    "offline": true
+  },
+  {
+    "name": "cs2_ui_learning_index",
+    "status": "已实测",
+    "scope": "已安装 Codex 插件的离线 SSH/MCP 查询验证；不证明游戏内建设或 Mod 功能",
+    "offline": true
+  },
+  {
+    "name": "cs2_ui_reference_index",
+    "status": "已实测",
+    "scope": "静态索引 1229 条引用；分类分页查询通过，不代表已验证全部按钮",
+    "offline": true
+  },
+  {
+    "name": "cs2_ui_snapshot",
+    "status": "未验证",
+    "scope": "协议 2 的上下文/DOM/回执测试属于离线检查；需加载新桥接后在测试存档逐项验证",
+    "offline": false
+  },
+  {
+    "name": "cs2_ui_trigger",
+    "status": "未验证",
+    "scope": "协议 2 的上下文/DOM/回执测试属于离线检查；需加载新桥接后在测试存档逐项验证",
+    "offline": false
+  },
+  {
+    "name": "cs2_upgrade_road",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_vehicles",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_zone_area",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_zoning",
+    "status": "未验证",
+    "scope": "源码存在；不能据此认定运行成功",
+    "offline": false
+  },
+  {
+    "name": "cs2_live_tool_options",
+    "status": "部分实测",
+    "scope": "在当前工具下检索可见控件；每次修改后需复查。",
+    "offline": false
+  },
+  {
+    "name": "cs2_selected_upgrades",
+    "status": "部分实测",
+    "scope": "按当前选中设施读取扩展卡和面板；以实际落地和重载确认购买结果。",
+    "offline": false
+  },
+  {
+    "name": "cs2_external_connections",
+    "status": "部分实测",
+    "scope": "按方式读取边界实体、位置和所属网络。来车和路网通达单独验收。",
+    "offline": false
+  },
+  {
+    "name": "cs2_site_service_check",
+    "status": "实机读回",
+    "scope": "按坐标回读问题图标和全市运营指标",
+    "offline": false
+  },
+  {
+    "name": "cs2_compare_access_routes",
+    "status": "离线路径量测",
+    "scope": "在同一对出入口比较三维折线，检查起终点误差和绕行",
+    "offline": true
+  },
+  {
+    "name": "cs2_visual_casebook",
+    "status": "可检索",
+    "scope": "图文案例、适用条件、道路与立交推演",
+    "offline": true
+  },
+  {
+    "name": "cs2_design_review_check",
+    "status": "审图覆盖检查",
+    "scope": "方案、视图、运营和换场取舍",
+    "offline": true
+  },
+  {
+    "name": "cs2_fiveway_site_plan",
+    "status": "地形概念图",
+    "scope": "五口线形俯视和斜视",
+    "offline": false
+  },
+  {
+    "name": "cs2_fiveway_geometry_check",
+    "status": "几何审查",
+    "scope": "占地、曲率、分合流、纵坡和跨越",
+    "offline": true
+  },
+  {
+    "name": "cs2_road_tool_inventory",
+    "status": "离线目录",
+    "scope": "本机道路工具与证据检索",
+    "offline": true
+  },
+  {
+    "name": "cs2_corridor_design",
+    "status": "离线规划与计算",
+    "scope": "五类道路、七类场地条件、断面及纵断面初筛",
+    "offline": true
+  }
+]

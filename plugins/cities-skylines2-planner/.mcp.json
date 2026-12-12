@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "cities2": {
+      "command": "node",
+      "args": [
+        "./mcp/dist/index.js"
+      ],
+      "env": {
+        "CS2_EXTENSION_DATA": "./journal",
+        "CS2_PLANNER_DATA": "./data",
+        "CS2_BRIDGE_INSTALL_REPORT": "./bridge-installation.json"
+      }
+    }
+  }
+}

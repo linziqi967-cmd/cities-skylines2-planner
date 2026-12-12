@@ -1,0 +1,1523 @@
+[
+  {
+    "id": "handclover",
+    "title": "手工四叶草立交",
+    "origin": [
+      -4800,
+      -1200
+    ],
+    "coreEnvelopeMeters": [
+      1040,
+      1040
+    ],
+    "steps": [
+      {
+        "label": "axis-ns-2-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4782,
+          "z1": -1920,
+          "x2": -4782,
+          "z2": -1720,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ns-2-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4782,
+          "z1": -1720,
+          "x2": -4782,
+          "z2": -1286,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ns-2-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4782,
+          "z1": -1286,
+          "x2": -4782,
+          "z2": -1114,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ns-2-3",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4782,
+          "z1": -1114,
+          "x2": -4782,
+          "z2": -680,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ns-2-4",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4782,
+          "z1": -680,
+          "x2": -4782,
+          "z2": -480,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ns-0-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4818,
+          "z1": -480,
+          "x2": -4818,
+          "z2": -680,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ns-0-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4818,
+          "z1": -680,
+          "x2": -4818,
+          "z2": -1114,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ns-0-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4818,
+          "z1": -1114,
+          "x2": -4818,
+          "z2": -1286,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ns-0-3",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4818,
+          "z1": -1286,
+          "x2": -4818,
+          "z2": -1720,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ns-0-4",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4818,
+          "z1": -1720,
+          "x2": -4818,
+          "z2": -1920,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ew-2-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -5520,
+          "z1": -1218,
+          "x2": -5320,
+          "z2": -1218,
+          "e1": 0,
+          "e2": 12,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ew-2-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -5320,
+          "z1": -1218,
+          "x2": -4886,
+          "z2": -1218,
+          "e1": 12,
+          "e2": 12,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ew-2-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4886,
+          "z1": -1218,
+          "x2": -4714,
+          "z2": -1218,
+          "e1": 12,
+          "e2": 12,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ew-2-3",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4714,
+          "z1": -1218,
+          "x2": -4280,
+          "z2": -1218,
+          "e1": 12,
+          "e2": 12,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ew-2-4",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4280,
+          "z1": -1218,
+          "x2": -4080,
+          "z2": -1218,
+          "e1": 12,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ew-0-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4080,
+          "z1": -1182,
+          "x2": -4280,
+          "z2": -1182,
+          "e1": 0,
+          "e2": 12,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ew-0-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4280,
+          "z1": -1182,
+          "x2": -4714,
+          "z2": -1182,
+          "e1": 12,
+          "e2": 12,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ew-0-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4714,
+          "z1": -1182,
+          "x2": -4886,
+          "z2": -1182,
+          "e1": 12,
+          "e2": 12,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ew-0-3",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4886,
+          "z1": -1182,
+          "x2": -5320,
+          "z2": -1182,
+          "e1": 12,
+          "e2": 12,
+          "snap": 3
+        }
+      },
+      {
+        "label": "axis-ew-0-4",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -5320,
+          "z1": -1182,
+          "x2": -5520,
+          "z2": -1182,
+          "e1": 12,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "loop-0-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4782,
+          "z1": -1114,
+          "x2": -4714,
+          "z2": -1046,
+          "e1": 0,
+          "e2": 4,
+          "snap": 3,
+          "cx": -4758,
+          "cz": -1046
+        }
+      },
+      {
+        "label": "loop-0-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4714,
+          "z1": -1046,
+          "x2": -4646,
+          "z2": -1114,
+          "e1": 4,
+          "e2": 8,
+          "snap": 3,
+          "cx": -4646,
+          "cz": -1046
+        }
+      },
+      {
+        "label": "loop-0-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4646,
+          "z1": -1114,
+          "x2": -4714,
+          "z2": -1182,
+          "e1": 8,
+          "e2": 12,
+          "snap": 3,
+          "cx": -4646,
+          "cz": -1158
+        }
+      },
+      {
+        "label": "loop-1-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4886,
+          "z1": -1182,
+          "x2": -4954,
+          "z2": -1114,
+          "e1": 12,
+          "e2": 8,
+          "snap": 3,
+          "cx": -4954,
+          "cz": -1158
+        }
+      },
+      {
+        "label": "loop-1-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4954,
+          "z1": -1114,
+          "x2": -4886,
+          "z2": -1046,
+          "e1": 8,
+          "e2": 4,
+          "snap": 3,
+          "cx": -4954,
+          "cz": -1046
+        }
+      },
+      {
+        "label": "loop-1-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4886,
+          "z1": -1046,
+          "x2": -4818,
+          "z2": -1114,
+          "e1": 4,
+          "e2": 0,
+          "snap": 3,
+          "cx": -4842,
+          "cz": -1046
+        }
+      },
+      {
+        "label": "loop-2-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4818,
+          "z1": -1286,
+          "x2": -4886,
+          "z2": -1354,
+          "e1": 0,
+          "e2": 4,
+          "snap": 3,
+          "cx": -4842,
+          "cz": -1354
+        }
+      },
+      {
+        "label": "loop-2-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4886,
+          "z1": -1354,
+          "x2": -4954,
+          "z2": -1286,
+          "e1": 4,
+          "e2": 8,
+          "snap": 3,
+          "cx": -4954,
+          "cz": -1354
+        }
+      },
+      {
+        "label": "loop-2-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4954,
+          "z1": -1286,
+          "x2": -4886,
+          "z2": -1218,
+          "e1": 8,
+          "e2": 12,
+          "snap": 3,
+          "cx": -4954,
+          "cz": -1242
+        }
+      },
+      {
+        "label": "loop-3-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4714,
+          "z1": -1218,
+          "x2": -4646,
+          "z2": -1286,
+          "e1": 12,
+          "e2": 8,
+          "snap": 3,
+          "cx": -4646,
+          "cz": -1242
+        }
+      },
+      {
+        "label": "loop-3-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4646,
+          "z1": -1286,
+          "x2": -4714,
+          "z2": -1354,
+          "e1": 8,
+          "e2": 4,
+          "snap": 3,
+          "cx": -4646,
+          "cz": -1354
+        }
+      },
+      {
+        "label": "loop-3-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4714,
+          "z1": -1354,
+          "x2": -4782,
+          "z2": -1286,
+          "e1": 4,
+          "e2": 0,
+          "snap": 3,
+          "cx": -4758,
+          "cz": -1354
+        }
+      },
+      {
+        "label": "rightturn-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4280,
+          "z1": -1182,
+          "x2": -4782,
+          "z2": -680,
+          "e1": 12,
+          "e2": 0,
+          "snap": 3,
+          "cx": -4670,
+          "cz": -1070
+        }
+      },
+      {
+        "label": "rightturn-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4818,
+          "z1": -680,
+          "x2": -5320,
+          "z2": -1182,
+          "e1": 0,
+          "e2": 12,
+          "snap": 3,
+          "cx": -4930,
+          "cz": -1070
+        }
+      },
+      {
+        "label": "rightturn-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -5320,
+          "z1": -1218,
+          "x2": -4818,
+          "z2": -1720,
+          "e1": 12,
+          "e2": 0,
+          "snap": 3,
+          "cx": -4930,
+          "cz": -1330
+        }
+      },
+      {
+        "label": "rightturn-3",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4782,
+          "z1": -1720,
+          "x2": -4280,
+          "z2": -1218,
+          "e1": 0,
+          "e2": 12,
+          "snap": 3,
+          "cx": -4670,
+          "cz": -1330
+        }
+      }
+    ],
+    "roads": 117,
+    "nominalRelativeLevels": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "runtimeStatus": "已实测",
+    "testSave": "CS2MCP-NetworkLab-20261118-Final-Compact",
+    "nativeStampUsed": false,
+    "movementConnectivity": {
+      "N->S": true,
+      "N->W": true,
+      "N->E": true,
+      "S->N": true,
+      "S->W": true,
+      "S->E": true,
+      "W->N": true,
+      "W->S": true,
+      "W->E": true,
+      "E->N": true,
+      "E->S": true,
+      "E->W": true
+    },
+    "maxApproxSegmentGradePercent": 6.13,
+    "reloadedGeometryPreserved": true,
+    "appearanceScreenshot": "evidence/handclover-built.png",
+    "limits": "同一测试地图中的单次建设与重载证据；原生校验、实体与拓扑已核对。未进行真实城市交通负荷测试。recipe 不是可在任意地图直接重放的施工命令。"
+  },
+  {
+    "id": "handy",
+    "title": "手工三层定向 Y 形立交",
+    "origin": [
+      -4800,
+      2450
+    ],
+    "coreEnvelopeMeters": [
+      1382,
+      1374
+    ],
+    "steps": [
+      {
+        "label": "arm-S-in-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4782,
+          "z1": 1350,
+          "x2": -4782,
+          "z2": 1600,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "arm-S-in-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4782,
+          "z1": 1600,
+          "x2": -4782,
+          "z2": 2050,
+          "e1": 0,
+          "e2": 24,
+          "snap": 3
+        }
+      },
+      {
+        "label": "arm-S-out-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4818,
+          "z1": 2050,
+          "x2": -4818,
+          "z2": 1600,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "arm-S-out-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4818,
+          "z1": 1600,
+          "x2": -4818,
+          "z2": 1350,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "arm-NW-in-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -5690.8,
+          "z1": 3095.6,
+          "x2": -5490.8,
+          "z2": 2945.6,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "arm-NW-in-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -5490.8,
+          "z1": 2945.6,
+          "x2": -5130.8,
+          "z2": 2675.6,
+          "e1": 0,
+          "e2": 12,
+          "snap": 3
+        }
+      },
+      {
+        "label": "arm-NW-out-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -5109.2,
+          "z1": 2704.4,
+          "x2": -5469.2,
+          "z2": 2974.4,
+          "e1": 24,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "arm-NW-out-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -5469.2,
+          "z1": 2974.4,
+          "x2": -5669.2,
+          "z2": 3124.4,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "arm-NE-in-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -3930.8,
+          "z1": 3124.4,
+          "x2": -4130.8,
+          "z2": 2974.4,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "arm-NE-in-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4130.8,
+          "z1": 2974.4,
+          "x2": -4490.8,
+          "z2": 2704.4,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "arm-NE-out-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4469.2,
+          "z1": 2675.6,
+          "x2": -4109.2,
+          "z2": 2945.6,
+          "e1": 12,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "arm-NE-out-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4109.2,
+          "z1": 2945.6,
+          "x2": -3909.2,
+          "z2": 3095.6,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3
+        }
+      },
+      {
+        "label": "directional-ground-NE-S",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4490.8,
+          "z1": 2704.4,
+          "x2": -4818,
+          "z2": 2050,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3,
+          "cx": -4818,
+          "cz": 2459
+        }
+      },
+      {
+        "label": "directional-mid-NW-NE",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -5130.8,
+          "z1": 2675.6,
+          "x2": -4469.2,
+          "z2": 2675.6,
+          "e1": 12,
+          "e2": 12,
+          "snap": 3,
+          "cx": -4800,
+          "cz": 2427.5
+        }
+      },
+      {
+        "label": "directional-upper-S-NW",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4782,
+          "z1": 2050,
+          "x2": -5109.2,
+          "z2": 2704.4,
+          "e1": 24,
+          "e2": 24,
+          "snap": 3,
+          "cx": -4782,
+          "cz": 2459
+        }
+      },
+      {
+        "label": "outer-right-S-NE-half-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4782,
+          "z1": 1600,
+          "x2": -4492.8,
+          "z2": 2236.4,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3,
+          "cx": -4661.0,
+          "cz": 1900.0
+        }
+      },
+      {
+        "label": "outer-right-S-NE-half-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4492.8,
+          "z1": 2236.4,
+          "x2": -4109.2,
+          "z2": 2945.6,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3,
+          "cx": -4324.6,
+          "cz": 2572.8
+        }
+      },
+      {
+        "label": "outer-right-NW-S-half-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -5490.8,
+          "z1": 2945.6,
+          "x2": -5107.2,
+          "z2": 2236.4,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3,
+          "cx": -5275.4,
+          "cz": 2572.8
+        }
+      },
+      {
+        "label": "outer-right-NW-S-half-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -5107.2,
+          "z1": 2236.4,
+          "x2": -4818,
+          "z2": 1600,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3,
+          "cx": -4939.0,
+          "cz": 1900.0
+        }
+      },
+      {
+        "label": "outer-right-NE-NW-half-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4130.8,
+          "z1": 2974.4,
+          "x2": -4800.0,
+          "z2": 2912.2,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3,
+          "cx": -4465.4,
+          "cz": 2912.2
+        }
+      },
+      {
+        "label": "outer-right-NE-NW-half-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4800.0,
+          "z1": 2912.2,
+          "x2": -5469.2,
+          "z2": 2974.4,
+          "e1": 0,
+          "e2": 0,
+          "snap": 3,
+          "cx": -5134.6,
+          "cz": 2912.2
+        }
+      }
+    ],
+    "roads": 92,
+    "nominalRelativeLevels": [
+      0,
+      12,
+      24
+    ],
+    "runtimeStatus": "已实测",
+    "testSave": "CS2MCP-NetworkLab-20261118-Final-Compact",
+    "nativeStampUsed": false,
+    "movementConnectivity": {
+      "S->NW": true,
+      "S->NE": true,
+      "NW->S": true,
+      "NW->NE": true,
+      "NE->S": true,
+      "NE->NW": true
+    },
+    "maxApproxSegmentGradePercent": 5.66,
+    "reloadedGeometryPreserved": true,
+    "appearanceScreenshot": "evidence/handy-built.png",
+    "limits": "同一测试地图中的单次建设与重载证据；原生校验、实体与拓扑已核对。未进行真实城市交通负荷测试。recipe 不是可在任意地图直接重放的施工命令。"
+  },
+  {
+    "id": "compact",
+    "title": "手工紧凑喇叭立交",
+    "origin": [
+      -4800,
+      -3350
+    ],
+    "coreEnvelopeMeters": [
+      560,
+      465
+    ],
+    "steps": [
+      {
+        "label": "eastbound-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -5230,
+          "z1": -3364,
+          "x2": -5100,
+          "z2": -3364,
+          "snap": 3,
+          "e1": 0,
+          "e2": 0
+        }
+      },
+      {
+        "label": "eastbound-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -5100,
+          "z1": -3364,
+          "x2": -5060,
+          "z2": -3364,
+          "snap": 3,
+          "e1": 0,
+          "e2": 0
+        }
+      },
+      {
+        "label": "eastbound-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -5060,
+          "z1": -3364,
+          "x2": -4540,
+          "z2": -3364,
+          "snap": 3,
+          "e1": 0,
+          "e2": 0
+        }
+      },
+      {
+        "label": "eastbound-3",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4540,
+          "z1": -3364,
+          "x2": -4370,
+          "z2": -3364,
+          "snap": 3,
+          "e1": 0,
+          "e2": 0
+        }
+      },
+      {
+        "label": "westbound-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4370,
+          "z1": -3336,
+          "x2": -4540,
+          "z2": -3336,
+          "snap": 3,
+          "e1": 0,
+          "e2": 0
+        }
+      },
+      {
+        "label": "westbound-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4540,
+          "z1": -3336,
+          "x2": -4866,
+          "z2": -3336,
+          "snap": 3,
+          "e1": 0,
+          "e2": 0
+        }
+      },
+      {
+        "label": "westbound-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4866,
+          "z1": -3336,
+          "x2": -5100,
+          "z2": -3336,
+          "snap": 3,
+          "e1": 0,
+          "e2": 0
+        }
+      },
+      {
+        "label": "westbound-3",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -5100,
+          "z1": -3336,
+          "x2": -5230,
+          "z2": -3336,
+          "snap": 3,
+          "e1": 0,
+          "e2": 0
+        }
+      },
+      {
+        "label": "south-in-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4786,
+          "z1": -3790,
+          "x2": -4786,
+          "z2": -3650,
+          "snap": 3,
+          "e1": 0,
+          "e2": 0
+        }
+      },
+      {
+        "label": "south-in-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4786,
+          "z1": -3650,
+          "x2": -4786,
+          "z2": -3470,
+          "snap": 3,
+          "e1": 0,
+          "e2": 10
+        }
+      },
+      {
+        "label": "south-in-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4786,
+          "z1": -3470,
+          "x2": -4786,
+          "z2": -3284,
+          "snap": 3,
+          "e1": 10,
+          "e2": 10
+        }
+      },
+      {
+        "label": "south-out-0",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4814,
+          "z1": -3284,
+          "x2": -4814,
+          "z2": -3470,
+          "snap": 3,
+          "e1": 10,
+          "e2": 10
+        }
+      },
+      {
+        "label": "south-out-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4814,
+          "z1": -3470,
+          "x2": -4814,
+          "z2": -3650,
+          "snap": 3,
+          "e1": 10,
+          "e2": 0
+        }
+      },
+      {
+        "label": "south-out-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 2 lanes",
+          "x1": -4814,
+          "z1": -3650,
+          "x2": -4814,
+          "z2": -3790,
+          "snap": 3,
+          "e1": 0,
+          "e2": 0
+        }
+      },
+      {
+        "label": "small-loop-1",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4866,
+          "z1": -3336,
+          "x2": -4918,
+          "z2": -3284,
+          "snap": 3,
+          "e1": 0,
+          "e2": 3.33,
+          "cx": -4918,
+          "cz": -3318
+        }
+      },
+      {
+        "label": "small-loop-2",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4918,
+          "z1": -3284,
+          "x2": -4866,
+          "z2": -3232,
+          "snap": 3,
+          "e1": 3.33,
+          "e2": 6.67,
+          "cx": -4918,
+          "cz": -3232
+        }
+      },
+      {
+        "label": "small-loop-3",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4866,
+          "z1": -3232,
+          "x2": -4814,
+          "z2": -3284,
+          "snap": 3,
+          "e1": 6.67,
+          "e2": 10,
+          "cx": -4814,
+          "cz": -3232
+        }
+      },
+      {
+        "label": "left-overpass-curve",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4786,
+          "z1": -3284,
+          "x2": -4880,
+          "z2": -3185,
+          "snap": 3,
+          "e1": 10,
+          "e2": 10,
+          "cx": -4786,
+          "cz": -3185
+        }
+      },
+      {
+        "label": "left-descent-curve",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4880,
+          "z1": -3185,
+          "x2": -4990,
+          "z2": -3260,
+          "snap": 3,
+          "e1": 10,
+          "e2": 5,
+          "cx": -4935,
+          "cz": -3185
+        }
+      },
+      {
+        "label": "left-merge-curve",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4990,
+          "z1": -3260,
+          "x2": -5100,
+          "z2": -3336,
+          "snap": 3,
+          "e1": 5,
+          "e2": 0,
+          "cx": -5040,
+          "cz": -3314
+        }
+      },
+      {
+        "label": "right-south-east",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -4786,
+          "z1": -3650,
+          "x2": -4540,
+          "z2": -3364,
+          "snap": 3,
+          "e1": 0,
+          "e2": 0,
+          "cx": -4720,
+          "cz": -3430
+        }
+      },
+      {
+        "label": "right-west-south",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Highway Oneway - 1 lane",
+          "x1": -5060,
+          "z1": -3364,
+          "x2": -4814,
+          "z2": -3650,
+          "snap": 3,
+          "e1": 0,
+          "e2": 0,
+          "cx": -4880,
+          "cz": -3430
+        }
+      }
+    ],
+    "roads": 40,
+    "nominalRelativeLevels": [
+      0,
+      10
+    ],
+    "runtimeStatus": "已实测",
+    "testSave": "CS2MCP-NetworkLab-20261118-Final-Compact",
+    "nativeStampUsed": false,
+    "movementConnectivity": {
+      "W->E": true,
+      "W->S": true,
+      "E->W": true,
+      "E->S": true,
+      "S->W": true,
+      "S->E": true
+    },
+    "maxApproxSegmentGradePercent": 5.7,
+    "reloadedGeometryPreserved": true,
+    "appearanceScreenshot": "evidence/compact-clear.png",
+    "limits": "同一测试地图中的单次建设与重载证据；原生校验、实体与拓扑已核对。未进行真实城市交通负荷测试。recipe 不是可在任意地图直接重放的施工命令。"
+  },
+  {
+    "id": "waterfront",
+    "title": "贴岸小型滨水街区",
+    "origin": [
+      -1900,
+      600
+    ],
+    "coreEnvelopeMeters": [
+      650,
+      400
+    ],
+    "steps": [
+      {
+        "label": "滨水弧线南段",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -1900,
+          "z1": 400,
+          "x2": -1800,
+          "z2": 600,
+          "snap": 4,
+          "cx": -1800,
+          "cz": 400
+        }
+      },
+      {
+        "label": "滨水弧线北段",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -1800,
+          "z1": 600,
+          "x2": -1900,
+          "z2": 800,
+          "snap": 4,
+          "cx": -1800,
+          "cz": 800
+        }
+      },
+      {
+        "label": "小型街区纵路",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -2250,
+          "z1": 400,
+          "x2": -2250,
+          "z2": 600,
+          "snap": 4
+        }
+      },
+      {
+        "label": "小型街区纵路",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -2250,
+          "z1": 600,
+          "x2": -2250,
+          "z2": 800,
+          "snap": 4
+        }
+      },
+      {
+        "label": "小型街区纵路",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -2075,
+          "z1": 400,
+          "x2": -2075,
+          "z2": 600,
+          "snap": 4
+        }
+      },
+      {
+        "label": "小型街区纵路",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -2075,
+          "z1": 600,
+          "x2": -2075,
+          "z2": 800,
+          "snap": 4
+        }
+      },
+      {
+        "label": "街区横路西段",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -2250,
+          "z1": 400,
+          "x2": -2075,
+          "z2": 400,
+          "snap": 4
+        }
+      },
+      {
+        "label": "街区横路东段",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -2075,
+          "z1": 400,
+          "x2": -1900,
+          "z2": 400,
+          "snap": 4
+        }
+      },
+      {
+        "label": "街区横路西段",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -2250,
+          "z1": 600,
+          "x2": -2075,
+          "z2": 600,
+          "snap": 4
+        }
+      },
+      {
+        "label": "街区横路东段",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -2075,
+          "z1": 600,
+          "x2": -1800,
+          "z2": 600,
+          "snap": 4
+        }
+      },
+      {
+        "label": "街区横路西段",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -2250,
+          "z1": 800,
+          "x2": -2075,
+          "z2": 800,
+          "snap": 4
+        }
+      },
+      {
+        "label": "街区横路东段",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -2075,
+          "z1": 800,
+          "x2": -1900,
+          "z2": 800,
+          "snap": 4
+        }
+      },
+      {
+        "label": "curve-south",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -1820,
+          "z1": 400,
+          "x2": -1650,
+          "z2": 600,
+          "cx": -1760,
+          "cz": 440,
+          "snap": 3
+        }
+      },
+      {
+        "label": "curve-north",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -1650,
+          "z1": 600,
+          "x2": -1620,
+          "z2": 800,
+          "cx": -1600,
+          "cz": 700,
+          "snap": 3
+        }
+      },
+      {
+        "label": "short-street-400",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -1900,
+          "z1": 400,
+          "x2": -1820,
+          "z2": 400,
+          "snap": 3
+        }
+      },
+      {
+        "label": "short-street-600",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -1800,
+          "z1": 600,
+          "x2": -1650,
+          "z2": 600,
+          "snap": 3
+        }
+      },
+      {
+        "label": "short-street-800",
+        "action": "connect",
+        "parameters": {
+          "prefab": "Small Road",
+          "x1": -1900,
+          "z1": 800,
+          "x2": -1620,
+          "z2": 800,
+          "snap": 3
+        }
+      }
+    ],
+    "roads": null,
+    "nominalRelativeLevels": [
+      0
+    ],
+    "runtimeStatus": "已实测",
+    "testSave": "CS2MCP-NetworkLab-20261118-Final-Compact",
+    "nativeStampUsed": false,
+    "movementConnectivity": null,
+    "maxApproxSegmentGradePercent": null,
+    "reloadedGeometryPreserved": true,
+    "appearanceScreenshot": "evidence/waterfront-built.png",
+    "limits": "同一测试地图中的单次建设与重载证据；原生校验、实体与拓扑已核对。未进行真实城市交通负荷测试。recipe 不是可在任意地图直接重放的施工命令。"
+  }
+]
